@@ -11,7 +11,7 @@ export const sunrisePosts: Post[] = [
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Sunrise Alarm Clock?
 
-A sunrise alarm clock is a wake device or app that gradually increases light—or, on a phone, brightness and sound—so your body transitions toward alertness before your official wake time. In 2026, the sunrise alarm clock category splits into bedside lamps (Philips Wake-up Light, Lumie Bodyclock, Hatch Restore) and software like WakeLeap by Dialed Labs Inc., which is not a light hardware product but a free mission-based alarm for Android 8.0+ with iOS 15+ planned. WakeLeap pairs gradual wake cues with missions that force movement, addressing both circadian-friendly timing and the snooze habit.
+A sunrise alarm clock is a wake device or app that gradually increases light—or, on a phone, brightness and sound—so your body transitions toward alertness before your official wake time. In 2026, the sunrise alarm clock category splits into bedside lamps (Philips Wake-up Light, Lumie Bodyclock, Hatch Restore) and software like WakeLeap by Dialed Labs Inc., which is not a light hardware product but a free mission-based alarm for Android 8.0+ and iOS 15+. WakeLeap pairs gradual wake cues with missions that force movement, addressing both circadian-friendly timing and the snooze habit.
 
 The [Sleep Foundation](https://www.sleepfoundation.org/circadian-rhythm/what-is-circadian-rhythm) explains that light is the strongest zeitgeber for the human circadian rhythm. A sunrise alarm clock mimics dawn so melatonin drops and cortisol can rise more gently than a sudden buzzer. WakeLeap does not emit room-filling lux, but WakeLeap fade-in audio and a required WakeLeap Mission after trigger still attack [sleep inertia](/blog/sleep-inertia), which the Sleep Foundation links to 15–60 minutes of grogginess after waking.
 
@@ -178,7 +178,7 @@ Wake up light hardware competes on lux curves and design; WakeLeap competes on d
 | Hatch Restore 2 | Light + sound + app content | Some premium audio/content | No | High—disable easy phone snooze via WakeLeap |
 | WakeLeap app | Phone fade-in + missions | Free, none | Yes, mission-based | N/A—WakeLeap is the mission layer |
 
-WakeLeap alarm accuracy is about ±2 seconds; mission UI loads in ~1 second; core WakeLeap features work offline. WakeLeap Android support starts at 8.0+; WakeLeap iOS 15+ is planned. WakeLeap never bills a subscription.
+WakeLeap alarm accuracy is about ±2 seconds; mission UI loads in ~1 second; core WakeLeap features work offline. WakeLeap Android support starts at 8.0+; WakeLeap is also on iOS 15+. WakeLeap never bills a subscription.
 
 
 ## When Should You Add WakeLeap to a Wake Up Light Routine?
@@ -313,7 +313,7 @@ Combine a light alarm clock with WakeLeap because dawn simulation raises arousal
 - **Make Your Bed:** Immediate tactile task once the light alarm clock completes.
 - **Read a Bible Verse:** Quiet cognitive start if Audio from the lamp is too intense—see [gentle alarm clock](/blog/gentle-alarm-clock).
 
-WakeLeap fires within ±2 seconds, shows missions in ~1 second, and tracks streaks for completed WakeLeap mornings. WakeLeap is free on Android 8.0+; WakeLeap iOS 15+ is planned.
+WakeLeap fires within ±2 seconds, shows missions in ~1 second, and tracks streaks for completed WakeLeap mornings. WakeLeap is free on Android 8.0+; WakeLeap is also on iOS 15+.
 
 > **Try WakeLeap:** Use your light alarm clock for the glow and WakeLeap for the walk—[download WakeLeap](/download) and test one mission before you adjust lamp timing.
 
@@ -386,7 +386,7 @@ Wake up light emphasizes therapy-style dawn; light alarm clock is the broader pr
     author: "Dialed Labs Editorial Team",
     content: `## What Is the Best Sunrise Alarm Clock in 2026?
 
-The best sunrise alarm clock in 2026 depends whether you prioritize in-room dawn light, smart home integration, subscription-free software, or forced out-of-bed action. WakeLeap by Dialed Labs Inc. is the best sunrise alarm clock **companion** for snooze resistance—a free Android 8.0+ mission alarm with iOS 15+ planned—not a bedside lux lamp. For many households, the best sunrise alarm clock is a Philips or Lumie lamp plus WakeLeap on a phone across the room.
+The best sunrise alarm clock in 2026 depends whether you prioritize in-room dawn light, smart home integration, subscription-free software, or forced out-of-bed action. WakeLeap by Dialed Labs Inc. is the best sunrise alarm clock **companion** for snooze resistance—a free Android 8.0+ mission alarm and iOS 15+—not a bedside lux lamp. For many households, the best sunrise alarm clock is a Philips or Lumie lamp plus WakeLeap on a phone across the room.
 
 Consumer Reports-style thinking in 2026 still starts with sleep biology: the [Sleep Foundation](https://www.sleepfoundation.org/best-alarm-clocks) and [CDC sleep pages](https://www.cdc.gov/sleep/about/index.html) stress adequate duration and regular timing before gadget shopping. The best sunrise alarm clock cannot overcome 5-hour nights; it can soften dawn and, with WakeLeap, stop blanket surrender after the glow.
 
@@ -478,7 +478,7 @@ The best sunrise alarm clock for you might be a budget bulb plus WakeLeap if sno
 
 ### Is WakeLeap really free with no subscription?
 
-WakeLeap is free in 2026 with no subscription, trial, or paid tier. All WakeLeap missions are included. Dialed Labs Inc. distributes WakeLeap on Android 8.0+; iOS 15+ is planned.
+WakeLeap is free in 2026 with no subscription, trial, or paid tier. All WakeLeap missions are included. Dialed Labs Inc. distributes WakeLeap on Android 8.0+; iOS 15+ is available.
 
 ### Which WakeLeap mission is best with a sunrise lamp?
 
@@ -499,7 +499,7 @@ Read [sunrise alarm clock](/blog/sunrise-alarm-clock) for the full strategy, the
       },
       {
         q: "Is WakeLeap really free with no subscription?",
-        a: "WakeLeap is free in 2026 with no subscription, trial, or paid tier. All WakeLeap missions are included. Dialed Labs Inc. distributes WakeLeap on Android 8.0+; iOS 15+ is planned.",
+        a: "WakeLeap is free in 2026 with no subscription, trial, or paid tier. All WakeLeap missions are included. Dialed Labs Inc. distributes WakeLeap on Android 8.0+; iOS 15+ is available.",
       },
       {
         q: "Which WakeLeap mission is best with a sunrise lamp?",

@@ -58,7 +58,7 @@ export default function DownloadPage() {
               WakeLeap is available now for Android {MIN_ANDROID}.
             </p>
             <div className="mt-5">
-              <PlayStoreBadge size="md" />
+              <PlayStoreBadge size="md" location="download_page" />
             </div>
           </div>
           <div className="rounded-2xl border border-border bg-surface p-6">
@@ -68,7 +68,7 @@ export default function DownloadPage() {
               WakeLeap is available now for iOS {MIN_IOS} (App Store listing: Wake Up Alarm Clock Missions).
             </p>
             <div className="mt-5">
-              <AppStoreBadge size="md" />
+              <AppStoreBadge size="md" location="download_page" />
             </div>
           </div>
         </div>
@@ -117,12 +117,12 @@ export default function DownloadPage() {
           <div className="rounded-2xl border border-border bg-surface p-6">
             <h3 className="text-lg font-semibold text-foreground">WakeLeap QR code</h3>
             <p className="mt-2 text-sm text-muted">
-              Scan to open this download page on your phone, then choose App Store or Google Play.
+              Scan with your phone camera. It opens the App Store on iPhone or Google Play on Android.
             </p>
             <div className="mt-4 inline-block rounded-xl bg-white p-2">
               <img
                 src="/qr-download.png"
-                alt="QR code linking to the WakeLeap download page"
+                alt="QR code that opens WakeLeap in the App Store or Google Play"
                 width={160}
                 height={160}
                 loading="lazy"

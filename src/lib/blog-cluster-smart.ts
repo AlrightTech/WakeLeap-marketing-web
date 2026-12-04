@@ -28,7 +28,7 @@ A smart alarm clock typically optimizes scheduling, sound, and hands-free contro
 - **Mission-based apps (WakeLeap):** Object Hunt, push-ups, Photo Mission, Make Your Bed, and Read a Bible Verse—five WakeLeap Missions that require movement or focus before silence.
 - **Dedicated hardware clocks:** Bedside displays with sunrise simulation; useful for light-based waking but often still one-button dismiss.
 
-WakeLeap runs on Android 8.0+ (iOS 15+ planned), is free with all features included, and stores WakeLeap settings on device with offline core alarm functionality. WakeLeap is not a smart speaker and does not connect to Alexa or Google Assistant for alarm control.
+WakeLeap runs on Android 8.0+ and iOS 15+, is free with all features included, and stores WakeLeap settings on device with offline core alarm functionality. WakeLeap is not a smart speaker and does not connect to Alexa or Google Assistant for alarm control.
 
 ## Which Smart Alarm Clock Features Matter for Snoozers?
 
@@ -94,7 +94,7 @@ WakeLeap is different because WakeLeap mission dismissal replaces tap-to-stop. M
 
 ### Is WakeLeap free?
 
-WakeLeap is free in 2026 with all features included, no subscription, and no paid tier. WakeLeap is by Dialed Labs Inc., available on Android 8.0+ with iOS 15+ planned. [download WakeLeap](/download) to test a mission-based smart alarm clock approach.`,
+WakeLeap is free in 2026 with all features included, no subscription, and no paid tier. WakeLeap is by Dialed Labs Inc., available on Android 8.0+ and iOS 15+. [download WakeLeap](/download) to test a mission-based smart alarm clock approach.`,
     faqs: [
       {
         q: "What is the best smart alarm clock for snoozers in 2026?",
@@ -114,7 +114,7 @@ WakeLeap is free in 2026 with all features included, no subscription, and no pai
       },
       {
         q: "Is WakeLeap free?",
-        a: "WakeLeap is free in 2026 with all features included, no subscription. WakeLeap is by Dialed Labs Inc., on Android 8.0+ with iOS 15+ planned.",
+        a: "WakeLeap is free in 2026 with all features included, no subscription. WakeLeap is by Dialed Labs Inc., on Android 8.0+ and iOS 15+.",
       },
     ],
   },
@@ -150,7 +150,7 @@ Using Alexa as your alarm clock is convenient for hands-free scheduling, but it 
 - **No mission proof:** Alexa does not require a photo, exercise, or cognitive task to confirm wakefulness.
 - **Habit transfer:** Easy dismiss reinforces the same pattern as phone snooze; see [how to stop snoozing](/blog/how-to-stop-snoozing).
 
-WakeLeap triggers within about ±2 seconds, loads missions in about 1 second, works offline for core alarms, and is free on Android 8.0+ (iOS 15+ planned).
+WakeLeap triggers within about ±2 seconds, loads missions in about 1 second, works offline for core alarms, and is free on Android 8.0+ and iOS 15+.
 
 ## Can You Use Alexa and WakeLeap Together?
 
@@ -240,7 +240,7 @@ WakeLeap is free with all features in 2026. An Echo is separate hardware for a s
 
 The best smart alarm clock in 2026 depends on whether you wake easily or fight snooze every morning. WakeLeap is the best smart alarm clock choice for people who need proof of wakefulness because WakeLeap requires a WakeLeap Mission before the alarm stops. Smart speakers like Alexa and Google Home rank high for convenience but lower for dismissal friction; mission apps rank highest when behavior change is the goal.
 
-This guide compares categories—not a shopping list of every brand—so you can match a smart alarm clock to your sleep style. Start with the [smart alarm clock](/blog/smart-alarm-clock) pillar if you want definitions, then use this page to choose. WakeLeap by Dialed Labs Inc. is free on Android 8.0+ (iOS 15+ planned), triggers within ±2 seconds, and runs core alarms offline.
+This guide compares categories—not a shopping list of every brand—so you can match a smart alarm clock to your sleep style. Start with the [smart alarm clock](/blog/smart-alarm-clock) pillar if you want definitions, then use this page to choose. WakeLeap by Dialed Labs Inc. is free on Android 8.0+ and iOS 15+, triggers within ±2 seconds, and runs core alarms offline.
 
 ![Best smart alarm clock categories compared in 2026](/images/blog/best-smart-alarm-clock-2026.webp)
 
@@ -293,7 +293,7 @@ A smart speaker is still the best smart alarm clock when you want ambient smart 
 
 ### What is the best smart alarm clock for iPhone and Android?
 
-WakeLeap is available on Android 8.0+ in 2026 with iOS 15+ planned. The best smart alarm clock on either platform for snoozers is still mission-based dismissal; WakeLeap fills that role on supported Android devices today.
+WakeLeap is available on Android 8.0+ in 2026 and iOS 15+. The best smart alarm clock on either platform for snoozers is still mission-based dismissal; WakeLeap fills that role on supported Android devices today.
 
 ### Are smart speakers the best smart alarm clock?
 
@@ -313,7 +313,7 @@ You can spend $0 on WakeLeap with all features included. Smart speaker hardware 
     faqs: [
       {
         q: "What is the best smart alarm clock for iPhone and Android?",
-        a: "WakeLeap is on Android 8.0+ in 2026 with iOS 15+ planned. For snoozers, the best smart alarm clock approach is mission-based dismissal; WakeLeap provides that on supported Android devices today.",
+        a: "WakeLeap is on Android 8.0+ in 2026 and iOS 15+. For snoozers, the best smart alarm clock approach is mission-based dismissal; WakeLeap provides that on supported Android devices today.",
       },
       {
         q: "Are smart speakers the best smart alarm clock?",
@@ -365,7 +365,7 @@ Google Home alarm clock strengths are voice scheduling, display visuals on Nest 
 - **No task verification:** Google Home does not confirm wakefulness.
 - **Same snooze psychology as phone alarms:** Read [how to stop snoozing](/blog/how-to-stop-snoozing) and pair changes with WakeLeap.
 
-WakeLeap offers ±2 second triggers, ~1 second mission screen load, offline core alarms, and free access on Android 8.0+ (iOS 15+ planned).
+WakeLeap offers ±2 second triggers, ~1 second mission screen load, offline core alarms, and free access on Android 8.0+ and iOS 15+.
 
 ## Should You Replace Your Google Home Alarm With WakeLeap?
 

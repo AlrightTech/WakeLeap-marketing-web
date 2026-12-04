@@ -17,7 +17,7 @@ export const comparisons: Comparison[] = [
     description:
       "Compare WakeLeap and Alarmy mission-based alarm clocks: mission types, snooze control, pricing, and offline support.",
     intro: [
-      "WakeLeap and Alarmy are both mission-based alarm clock apps that require a task to dismiss the alarm. WakeLeap is built by Dialed Labs Inc. for Android, with an iOS version planned. This page compares the two on mission types, snooze control, pricing, and offline behavior.",
+      "WakeLeap and Alarmy are both mission-based alarm clock apps that require a task to dismiss the alarm. WakeLeap is built by Dialed Labs Inc. for Android, and iOS 15+. This page compares the two on mission types, snooze control, pricing, and offline behavior.",
       "WakeLeap focuses on a small set of high-intent missions: Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap also offers a configurable snooze with count limits and the option to disable snooze entirely.",
     ],
     rows: [
@@ -27,7 +27,7 @@ export const comparisons: Comparison[] = [
       ["Offline core alarm", "Yes", "Partial"],
       ["Free tier", "Yes", "Yes"],
       ["Annual price", "free", "Subscription (varies)"],
-      ["Platform", "Android + iOS planned", "Android + iOS"],
+      ["Platform", "Android + iOS", "Android + iOS"],
     ],
     verdict:
       "WakeLeap suits users who want a focused mission set, strong snooze control, and a simple price. Alarmy suits users who want a large library of mission types.",
@@ -59,10 +59,10 @@ export const comparisons: Comparison[] = [
       ["Disable snooze", "Yes", "Yes"],
       ["Offline core alarm", "Yes", "Yes"],
       ["Price", "Free", "Free"],
-      ["Platform", "Android + iOS planned", "Android only"],
+      ["Platform", "Android + iOS", "Android only"],
     ],
     verdict:
-      "Choose WakeLeap if you want a focused mission alarm with a simple price and iOS support planned. Choose Sleep as Android if you want deep sleep tracking on Android.",
+      "Choose WakeLeap if you want a focused mission alarm with a simple price and iOS 15+ support. Choose Sleep as Android if you want deep sleep tracking on Android.",
     faqs: [
       {
         q: "Does WakeLeap track sleep?",
@@ -70,7 +70,7 @@ export const comparisons: Comparison[] = [
       },
       {
         q: "Is Sleep as Android available on iOS?",
-        a: "Sleep as Android is Android only. WakeLeap supports Android with an iOS version planned.",
+        a: "Sleep as Android is Android only. WakeLeap supports Android and iOS 15+.",
       },
     ],
   },
@@ -91,7 +91,7 @@ export const comparisons: Comparison[] = [
       ["Streak tracking", "Yes", "No"],
       ["Built-in sounds", "Yes", "Yes"],
       ["Price", "Free", "Free"],
-      ["Platform", "Android + iOS planned", "Built into OS"],
+      ["Platform", "Android + iOS", "Built into OS"],
     ],
     verdict:
       "The default alarm is free and simple. WakeLeap is for people who snooze through the default alarm and need a Mission to get out of bed.",

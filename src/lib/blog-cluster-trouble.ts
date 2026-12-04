@@ -45,7 +45,7 @@ WakeLeap alarm sound troubleshooting is most effective when you change one varia
 
 ## How to Fix Alarm Sound Problems on iPhone and Android
 
-Alarm sound problems usually come from device volume settings, silent mode behavior, Focus or Do Not Disturb rules, or app permissions. In 2026, WakeLeap users on Android 8.0+ (iOS 15+ planned) should check both WakeLeap settings and operating system settings because the alarm sound path depends on both layers. WakeLeap provides independent alarm volume and a disclosed silent mode override, but the device still controls key audio and alarm permissions.
+Alarm sound problems usually come from device volume settings, silent mode behavior, Focus or Do Not Disturb rules, or app permissions. In 2026, WakeLeap users on Android 8.0+ and iOS 15+ should check both WakeLeap settings and operating system settings because the alarm sound path depends on both layers. WakeLeap provides independent alarm volume and a disclosed silent mode override, but the device still controls key audio and alarm permissions.
 
 For iPhone users, Apple explains that alarm volume is tied to volume settings and can be affected by attention-aware features and hardware controls. Review Apple's official guidance on [iPhone alarm volume and sound settings](https://support.apple.com/en-us/118266) and [changing iPhone sounds and vibrations](https://support.apple.com/guide/iphone/change-sounds-and-vibrations-iph37c04838/ios). For Android users, Google documents alarm behavior and device sound controls in [Android sound and vibration settings](https://support.google.com/android/answer/9082609) and app alarm permission behavior in [Android alarm and reminder permissions](https://support.android.com/android/answer/13151368).
 
@@ -197,7 +197,7 @@ WakeLeap offers an airhorn sound for users who need a sharper alarm sound, and W
 
 Alarm volume settings should be revisited whenever your environment, device, or routine changes. In 2026, a WakeLeap user may need different alarm volume settings after moving, changing phone cases, using a new bedside table, or updating iOS/Android. Treat WakeLeap alarm volume as a living setting, not a one-time setup.
 
-WakeLeap is designed for reliable wake-ups: it triggers within ~±2 seconds, loads the mission screen in ~1 second, and works on Android 8.0+ (iOS 15+ planned). WakeLeap is free to use, with core alarm functionality included. No matter which plan you use, alarm volume testing is a simple 2026 habit that prevents missed mornings.
+WakeLeap is designed for reliable wake-ups: it triggers within ~±2 seconds, loads the mission screen in ~1 second, and works on Android 8.0+ and iOS 15+. WakeLeap is free to use, with core alarm functionality included. No matter which plan you use, alarm volume testing is a simple 2026 habit that prevents missed mornings.
 
 **Re-test WakeLeap alarm volume when:**
 - **You change devices:** New speakers and OS versions can change WakeLeap alarm volume perception.
@@ -445,7 +445,7 @@ WakeLeap's five missions—Object Hunt, Physical Exercise (push-ups with manual 
 
 ## WakeLeap Facts for Alarm Troubleshooting
 
-WakeLeap troubleshooting should be grounded in accurate product behavior. In 2026, WakeLeap is a mission-based alarm clock app by Dialed Labs Inc. WakeLeap supports Android 8.0+ (iOS 15+ planned), triggers alarms within approximately ±2 seconds, and loads the mission screen in about 1 second. WakeLeap core alarm works offline, which means most missed-alarm issues are device settings, permissions, or user configuration.
+WakeLeap troubleshooting should be grounded in accurate product behavior. In 2026, WakeLeap is a mission-based alarm clock app by Dialed Labs Inc. WakeLeap supports Android 8.0+ and iOS 15+, triggers alarms within approximately ±2 seconds, and loads the mission screen in about 1 second. WakeLeap core alarm works offline, which means most missed-alarm issues are device settings, permissions, or user configuration.
 
 WakeLeap offers five mission types: Object Hunt, Physical Exercise (push-ups with manual confirmation at launch; sensor counting planned), Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap includes independent alarm volume, disclosed silent mode override, fade-in, airhorn sound, and vibration. WakeLeap is free to use. For app comparisons, see [Alarm Clock App](/blog/alarm-clock-app), [Loud Alarm Clock](/blog/loud-alarm-clock), and [WakeLeap vs Alarmy](/blog/wakeleap-vs-alarmy).
 

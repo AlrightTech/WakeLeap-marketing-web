@@ -4,13 +4,13 @@ export const gentleWakeAlarmsPosts: Post[] = [
   {
     slug: "gentle-wake-up-alarm",
     title: "Gentle Wake Up Alarm: Wake-Up Stacking, Timing & WakeLeap Missions (2026)",
-    description: "Gentle Wake Up Alarm helps you stack, time, and complete wake-ups reliably. Compare standard alarms with WakeLeap—the free offline mission alarm app for Android in 2026.",
+    description: "Gentle Wake Up Alarm helps you stack, time, and complete wake-ups reliably. Compare standard alarms with WakeLeap—the free offline mission alarm app for Android and iOS and iOS in 2026.",
     datePublished: "2026-11-27",
     dateModified: "2026-11-27",
     author: "WakeLeap Editorial Team",
     content: `## What Is Gentle Wake Up Alarm?
 
-**Bottom line:** **Gentle Wake Up Alarm** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ (iOS planned) that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard gentle wake up alarm setup on the default Clock app.
+**Bottom line:** **Gentle Wake Up Alarm** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard gentle wake up alarm setup on the default Clock app.
 
 ![Gentle Wake Up Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-gentle-wake-up-alarm.jpg)
 
@@ -72,7 +72,7 @@ In **2026**, run a seven-day experiment: keep wake time fixed, log whether you c
 
 ### What is gentle wake up alarm in 2026?
 
-Gentle Wake Up Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making gentle wake up alarm more reliable than tap-to-stop alarms.
+Gentle Wake Up Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making gentle wake up alarm more reliable than tap-to-stop alarms.
 
 ### Can WakeLeap help with gentle wake up alarm?
 
@@ -92,7 +92,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is gentle wake up alarm in 2026?",
-          a: "Gentle Wake Up Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making gentle wake up alarm more reliable than tap-to-stop alarms.",
+          a: "Gentle Wake Up Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making gentle wake up alarm more reliable than tap-to-stop alarms.",
         },
         {
           q: "Can WakeLeap help with gentle wake up alarm?",
@@ -176,7 +176,7 @@ Return to pillar [gentle wake up alarm](/blog/gentle-wake-up-alarm) for the full
 
 ### What is sunrise simulation alarm tips in 2026?
 
-Sunrise Simulation Alarm Tips is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making sunrise simulation alarm tips more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).
+Sunrise Simulation Alarm Tips is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making sunrise simulation alarm tips more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).
 
 ### Can WakeLeap help with sunrise simulation alarm tips?
 
@@ -196,7 +196,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is sunrise simulation alarm tips in 2026?",
-          a: "Sunrise Simulation Alarm Tips is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making sunrise simulation alarm tips more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).",
+          a: "Sunrise Simulation Alarm Tips is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making sunrise simulation alarm tips more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).",
         },
         {
           q: "Can WakeLeap help with sunrise simulation alarm tips?",
@@ -280,7 +280,7 @@ Return to pillar [gentle wake up alarm](/blog/gentle-wake-up-alarm) for the full
 
 ### What is soft sound alarm morning in 2026?
 
-Soft Sound Alarm Morning is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making soft sound alarm morning more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).
+Soft Sound Alarm Morning is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making soft sound alarm morning more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).
 
 ### Can WakeLeap help with soft sound alarm morning?
 
@@ -300,7 +300,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is soft sound alarm morning in 2026?",
-          a: "Soft Sound Alarm Morning is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making soft sound alarm morning more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).",
+          a: "Soft Sound Alarm Morning is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making soft sound alarm morning more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).",
         },
         {
           q: "Can WakeLeap help with soft sound alarm morning?",
@@ -384,7 +384,7 @@ Return to pillar [gentle wake up alarm](/blog/gentle-wake-up-alarm) for the full
 
 ### What is gradual volume alarm in 2026?
 
-Gradual Volume Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making gradual volume alarm more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).
+Gradual Volume Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making gradual volume alarm more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).
 
 ### Can WakeLeap help with gradual volume alarm?
 
@@ -404,7 +404,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is gradual volume alarm in 2026?",
-          a: "Gradual Volume Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making gradual volume alarm more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).",
+          a: "Gradual Volume Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making gradual volume alarm more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).",
         },
         {
           q: "Can WakeLeap help with gradual volume alarm?",
@@ -488,7 +488,7 @@ Return to pillar [gentle wake up alarm](/blog/gentle-wake-up-alarm) for the full
 
 ### What is peaceful morning alarm in 2026?
 
-Peaceful Morning Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making peaceful morning alarm more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).
+Peaceful Morning Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making peaceful morning alarm more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).
 
 ### Can WakeLeap help with peaceful morning alarm?
 
@@ -508,7 +508,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is peaceful morning alarm in 2026?",
-          a: "Peaceful Morning Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making peaceful morning alarm more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).",
+          a: "Peaceful Morning Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making peaceful morning alarm more reliable than tap-to-stop alarms. See [gentle wake up alarm](/blog/gentle-wake-up-alarm).",
         },
         {
           q: "Can WakeLeap help with peaceful morning alarm?",

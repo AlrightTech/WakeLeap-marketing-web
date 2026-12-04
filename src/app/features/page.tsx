@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "Which devices support WakeLeap?",
-    a: "WakeLeap supports Android 8.0 (API 26) and above. An iOS version of WakeLeap supporting iOS 15 and above is planned.",
+    a: "WakeLeap supports Android 8.0 (API 26) and above. WakeLeap is also available on iOS 15 and above from the App Store.",
   },
   {
     q: "Can WakeLeap disable snooze entirely?",

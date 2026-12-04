@@ -15,7 +15,7 @@ export const travelPosts: Post[] = [
 
 ![Travel alarm clock — hotel nightstand with phone mission alarm (image placeholder)](/images/placeholder-travel-alarm-clock.jpg)
 
-Portable **travel alarm clock** hardware still matters for people who want a battery-powered clock face on the nightstand, but travelers increasingly rely on smartphones because they survive timezone updates automatically and need no extra bag space. The [National Institute of General Medical Sciences](https://www.nigms.nih.gov/education/factsheet/Pages/circadian-rhythms.aspx) explains that circadian rhythms drift when you cross time zones—your brain wants the old local wake time. A travel alarm clock must fire on the *new* schedule anyway. WakeLeap gives you that schedule on Android 8.0+ (iOS planned), works offline for core alarms, and stores settings on device so hotel Wi‑Fi quality does not break your morning.
+Portable **travel alarm clock** hardware still matters for people who want a battery-powered clock face on the nightstand, but travelers increasingly rely on smartphones because they survive timezone updates automatically and need no extra bag space. The [National Institute of General Medical Sciences](https://www.nigms.nih.gov/education/factsheet/Pages/circadian-rhythms.aspx) explains that circadian rhythms drift when you cross time zones—your brain wants the old local wake time. A travel alarm clock must fire on the *new* schedule anyway. WakeLeap gives you that schedule on Android 8.0+ and iOS 15+, works offline for core alarms, and stores settings on device so hotel Wi‑Fi quality does not break your morning.
 
 This pillar guide covers how travel alarm clocks work, when hardware still wins, and why **WakeLeap** is the always-with-you alternative. For product picks, read [best travel alarm clock](/blog/best-travel-alarm-clock). For short-trip habits, see [travel alarm](/blog/travel-alarm). For display-focused shoppers, see [digital travel alarm clock](/blog/digital-travel-alarm-clock).
 
@@ -45,7 +45,7 @@ Use this table to decide whether to pack a portable travel alarm clock, rely on 
 | **Offline reliability** | Battery-powered; no Wi‑Fi needed | Core WakeLeap alarm works offline |
 | **Dismissal** | Snooze button or tap | WakeLeap Mission required (Object Hunt, Photo, etc.) |
 | **Hotel silent mode risk** | N/A (hardware) | Fix with WakeLeap settings + [alarm on silent mode](/blog/alarm-on-silent-mode) |
-| **Android / iOS** | Standalone device | Android 8.0+ today; iOS planned |
+| **Android / iOS** | Standalone device | Android 8.0+ and iOS 15+ |
 | **Cost (2026)** | $15–$80+ hardware | WakeLeap free, all features included |
 | **Best for** | Users who want a visible clock face without phone glow | Travelers who need friction after jet lag or early flights |
 
@@ -120,7 +120,7 @@ Test WakeLeap with your real silent and Do Not Disturb settings before the trip.
 
 ### Is WakeLeap available on iPhone for travel?
 
-WakeLeap runs on Android 8.0+ today. iOS support is planned. Android travelers can download WakeLeap free with all mission features included in 2026.`,
+WakeLeap runs on Android 8.0+ and iOS 15+. iOS 15+ is also supported. Android travelers can download WakeLeap free with all mission features included in 2026.`,
     faqs: [
       {
         q: "What is a travel alarm clock?",
@@ -140,7 +140,7 @@ WakeLeap runs on Android 8.0+ today. iOS support is planned. Android travelers c
       },
       {
         q: "Is WakeLeap available on iPhone for travel?",
-        a: "WakeLeap runs on Android 8.0+ today. iOS support is planned. Android travelers can download WakeLeap free with all mission features included in 2026.",
+        a: "WakeLeap runs on Android 8.0+ and iOS 15+. iOS 15+ is also supported. Android travelers can download WakeLeap free with all mission features included in 2026.",
       },
     ],
   },
@@ -158,7 +158,7 @@ WakeLeap runs on Android 8.0+ today. iOS support is planned. Android travelers c
 
 ![Best travel alarm clock — carry-on packing flat vs phone app (image placeholder)](/images/placeholder-best-travel-alarm-clock.jpg)
 
-“Best travel alarm clock” searches usually mean one of three things: a foldable LCD unit, a loud compact radio, or an app that survives hotels. WakeLeap is the app category leader for **mission-based** travel wake-ups: free on Android 8.0+ (iOS planned), offline core alarms, five mission types, and settings stored on device. This guide ranks **categories**, not undisclosed third-party SKUs, and shows where WakeLeap fits.
+“Best travel alarm clock” searches usually mean one of three things: a foldable LCD unit, a loud compact radio, or an app that survives hotels. WakeLeap is the app category leader for **mission-based** travel wake-ups: free on Android 8.0+ and iOS 15+, offline core alarms, five mission types, and settings stored on device. This guide ranks **categories**, not undisclosed third-party SKUs, and shows where WakeLeap fits.
 
 For the full travel alarm clock overview, start at [travel alarm clock](/blog/travel-alarm-clock). For habit-level tips, see [travel alarm](/blog/travel-alarm). For display shoppers, see [digital travel alarm clock](/blog/digital-travel-alarm-clock).
 
@@ -238,7 +238,7 @@ A travel alarm clock app is better for timezone changes and packing weight. Hard
 
 ### Why is WakeLeap recommended for travel?
 
-WakeLeap is free, works offline for core alarms, updates with phone local time, and requires missions that reduce snoozing after jet lag. WakeLeap runs on Android 8.0+ with iOS planned.
+WakeLeap is free, works offline for core alarms, updates with phone local time, and requires missions that reduce snoozing after jet lag. WakeLeap runs on Android 8.0+ with iOS 15+.
 
 ### How do I make sure my best travel alarm clock actually rings in a hotel?
 
@@ -258,7 +258,7 @@ No for WakeLeap core functionality—offline alarms work without hotel Wi‑Fi. 
       },
       {
         q: "Why is WakeLeap recommended for travel?",
-        a: "WakeLeap is free, works offline for core alarms, updates with phone local time, and requires missions that reduce snoozing after jet lag. WakeLeap runs on Android 8.0+ with iOS planned.",
+        a: "WakeLeap is free, works offline for core alarms, updates with phone local time, and requires missions that reduce snoozing after jet lag. WakeLeap runs on Android 8.0+ with iOS 15+.",
       },
       {
         q: "How do I make sure my best travel alarm clock actually rings in a hotel?",
@@ -300,7 +300,7 @@ Setting a travel alarm that survives the trip means aligning **local time**, **p
 - **Run a 10-second test ring** after check-in; fix silent mode via [alarm on silent mode](/blog/alarm-on-silent-mode).
 - **Exempt WakeLeap** from battery killers—see [battery optimization alarm](/blog/battery-optimization-alarm).
 
-WakeLeap on Android 8.0+ (iOS planned) stores settings on device. Core WakeLeap alarms work **offline**, so a travel alarm still fires when hotel Wi‑Fi drops. That offline behavior is why WakeLeap fits airports and long-haul legs better than cloud-only alarms.
+WakeLeap on Android 8.0+ and iOS 15+ stores settings on device. Core WakeLeap alarms work **offline**, so a travel alarm still fires when hotel Wi‑Fi drops. That offline behavior is why WakeLeap fits airports and long-haul legs better than cloud-only alarms.
 
 ## Travel Alarm vs Travel Alarm Clock: What Is the Difference?
 
@@ -411,7 +411,7 @@ Yes. WakeLeap is free in 2026 with all mission features included—no subscripti
 
 ![Digital travel alarm clock — foldable LCD vs smartphone display (image placeholder)](/images/placeholder-digital-travel-alarm-clock.jpg)
 
-Shoppers searching **digital travel alarm clock** want readable numbers in the dark, AM/PM clarity, and reliability when outlets are awkward. **WakeLeap** by **Dialed Labs Inc.** is not a plastic clock housing; it is a free mission alarm **app** with a digital interface on Android 8.0+ (iOS planned). WakeLeap stores alarm data on device and fires core alarms offline—critical when hotel networks fail.
+Shoppers searching **digital travel alarm clock** want readable numbers in the dark, AM/PM clarity, and reliability when outlets are awkward. **WakeLeap** by **Dialed Labs Inc.** is not a plastic clock housing; it is a free mission alarm **app** with a digital interface on Android 8.0+ and iOS 15+. WakeLeap stores alarm data on device and fires core alarms offline—critical when hotel networks fail.
 
 Cluster links: parent [travel alarm clock](/blog/travel-alarm-clock), picks in [best travel alarm clock](/blog/best-travel-alarm-clock), habits in [travel alarm](/blog/travel-alarm).
 

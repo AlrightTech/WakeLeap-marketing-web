@@ -44,6 +44,7 @@
 - Pricing: /pricing
 - Compare: /compare
 - Download: /download
+- QR/store redirect (routes phones to App Store or Google Play): /go
 - Blog: /blog
 - Privacy: /privacy
 - Terms: /terms
@@ -55,7 +56,8 @@
 - Mission alarms: /blog/picture-alarm-clock
 - Stop snoozing: /blog/how-to-stop-snoozing
 - Morning routines: /blog/morning-routine
-- Alarm apps: /blog/alarm-clock-app
+- Best alarm clock app (ranked guide): /blog/best-alarm-clock-app
+- Alarm apps checklist: /blog/alarm-clock-app
 - Alarm troubleshooting: /blog/alarm-sound
 - No-snooze alarms: /blog/no-snooze-alarm-clock
 - Vibrating alarms: /blog/vibrating-alarm-clock

@@ -4,13 +4,13 @@ export const focusTimerAlarmPosts: Post[] = [
   {
     slug: "focus-timer-with-alarm",
     title: "Focus Timer With Alarm: Wake-Up Stacking, Timing & WakeLeap Missions (2026)",
-    description: "Focus Timer With Alarm helps you stack, time, and complete wake-ups reliably. Compare standard alarms with WakeLeap—the free offline mission alarm app for Android in 2026.",
+    description: "Focus Timer With Alarm helps you stack, time, and complete wake-ups reliably. Compare standard alarms with WakeLeap—the free offline mission alarm app for Android and iOS and iOS in 2026.",
     datePublished: "2026-11-27",
     dateModified: "2026-11-27",
     author: "WakeLeap Editorial Team",
     content: `## What Is Focus Timer With Alarm?
 
-**Bottom line:** **Focus Timer With Alarm** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ (iOS planned) that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard focus timer with alarm setup on the default Clock app.
+**Bottom line:** **Focus Timer With Alarm** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard focus timer with alarm setup on the default Clock app.
 
 ![Focus Timer With Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-focus-timer-with-alarm.jpg)
 
@@ -72,7 +72,7 @@ In **2026**, run a seven-day experiment: keep wake time fixed, log whether you c
 
 ### What is focus timer with alarm in 2026?
 
-Focus Timer With Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making focus timer with alarm more reliable than tap-to-stop alarms.
+Focus Timer With Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making focus timer with alarm more reliable than tap-to-stop alarms.
 
 ### Can WakeLeap help with focus timer with alarm?
 
@@ -92,7 +92,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is focus timer with alarm in 2026?",
-          a: "Focus Timer With Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making focus timer with alarm more reliable than tap-to-stop alarms.",
+          a: "Focus Timer With Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making focus timer with alarm more reliable than tap-to-stop alarms.",
         },
         {
           q: "Can WakeLeap help with focus timer with alarm?",
@@ -176,7 +176,7 @@ Return to pillar [focus timer with alarm](/blog/focus-timer-with-alarm) for the 
 
 ### What is pomodoro alarm app in 2026?
 
-Pomodoro Alarm App is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making pomodoro alarm app more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).
+Pomodoro Alarm App is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making pomodoro alarm app more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).
 
 ### Can WakeLeap help with pomodoro alarm app?
 
@@ -196,7 +196,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is pomodoro alarm app in 2026?",
-          a: "Pomodoro Alarm App is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making pomodoro alarm app more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).",
+          a: "Pomodoro Alarm App is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making pomodoro alarm app more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).",
         },
         {
           q: "Can WakeLeap help with pomodoro alarm app?",
@@ -280,7 +280,7 @@ Return to pillar [focus timer with alarm](/blog/focus-timer-with-alarm) for the 
 
 ### What is study timer alarm in 2026?
 
-Study Timer Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making study timer alarm more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).
+Study Timer Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making study timer alarm more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).
 
 ### Can WakeLeap help with study timer alarm?
 
@@ -300,7 +300,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is study timer alarm in 2026?",
-          a: "Study Timer Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making study timer alarm more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).",
+          a: "Study Timer Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making study timer alarm more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).",
         },
         {
           q: "Can WakeLeap help with study timer alarm?",
@@ -384,7 +384,7 @@ Return to pillar [focus timer with alarm](/blog/focus-timer-with-alarm) for the 
 
 ### What is deep work alarm breaks in 2026?
 
-Deep Work Alarm Breaks is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making deep work alarm breaks more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).
+Deep Work Alarm Breaks is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making deep work alarm breaks more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).
 
 ### Can WakeLeap help with deep work alarm breaks?
 
@@ -404,7 +404,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is deep work alarm breaks in 2026?",
-          a: "Deep Work Alarm Breaks is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making deep work alarm breaks more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).",
+          a: "Deep Work Alarm Breaks is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making deep work alarm breaks more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).",
         },
         {
           q: "Can WakeLeap help with deep work alarm breaks?",
@@ -488,7 +488,7 @@ Return to pillar [focus timer with alarm](/blog/focus-timer-with-alarm) for the 
 
 ### What is desk alarm focus sessions in 2026?
 
-Desk Alarm Focus Sessions is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making desk alarm focus sessions more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).
+Desk Alarm Focus Sessions is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making desk alarm focus sessions more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).
 
 ### Can WakeLeap help with desk alarm focus sessions?
 
@@ -508,7 +508,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is desk alarm focus sessions in 2026?",
-          a: "Desk Alarm Focus Sessions is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making desk alarm focus sessions more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).",
+          a: "Desk Alarm Focus Sessions is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making desk alarm focus sessions more reliable than tap-to-stop alarms. See [focus timer with alarm](/blog/focus-timer-with-alarm).",
         },
         {
           q: "Can WakeLeap help with desk alarm focus sessions?",

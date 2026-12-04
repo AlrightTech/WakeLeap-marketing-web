@@ -77,7 +77,7 @@ The table below compares a typical unstructured morning with an externally struc
 | Internet dependency | Varies | WakeLeap core alarm works offline |
 | Clinical claim | N/A | WakeLeap does not diagnose or treat ADHD |
 
-WakeLeap is free to use in 2026—all mission types included, no subscription. WakeLeap supports Android 8.0+; iOS 15+ is planned.
+WakeLeap is free to use in 2026—all mission types included, no subscription. WakeLeap supports Android 8.0+; iOS 15+ is available.
 
 
 ## How WakeLeap Fits Without Replacing Professional Care
@@ -321,7 +321,7 @@ Use this checklist when evaluating the best alarm clock app for ADHD in 2026:
 - **Fast mission UI** after trigger
 - **No false medical claims** about ADHD
 
-WakeLeap checks these: missions on all types, configurable snooze, offline core alarm, ~±2 second trigger and ~1 second mission load, free access to features on Android 8.0+ (iOS 15+ planned). Explore [features](/features) and [Object Hunt](/features/object-hunt).
+WakeLeap checks these: missions on all types, configurable snooze, offline core alarm, ~±2 second trigger and ~1 second mission load, free access to features on Android 8.0+ and iOS 15+. Explore [features](/features) and [Object Hunt](/features/object-hunt).
 
 
 ## Comparison Table: Alarm Styles for ADHD Mornings

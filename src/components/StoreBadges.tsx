@@ -16,14 +16,18 @@ const sizes: Record<Size, { box: string; playScale: string }> = {
 export function AppStoreBadge({
   size = "lg",
   className = "",
+  location = "unknown",
 }: {
   size?: Size;
   className?: string;
+  location?: string;
 }) {
   const s = sizes[size];
   return (
     <a
       href={APP_STORE_URL}
+      data-store="app_store"
+      data-location={location}
       target="_blank"
       rel="noopener noreferrer"
       className={`inline-flex transition hover:scale-105 hover:opacity-90 ${className}`}
@@ -47,14 +51,18 @@ export function AppStoreBadge({
 export function PlayStoreBadge({
   size = "lg",
   className = "",
+  location = "unknown",
 }: {
   size?: Size;
   className?: string;
+  location?: string;
 }) {
   const s = sizes[size];
   return (
     <a
       href={PLAY_STORE_URL}
+      data-store="play"
+      data-location={location}
       target="_blank"
       rel="noopener noreferrer"
       className={`inline-flex transition hover:scale-105 hover:opacity-90 ${className}`}
@@ -79,16 +87,18 @@ export function PlayStoreBadge({
 export default function StoreBadges({
   size = "lg",
   className = "",
+  location = "unknown",
 }: {
   size?: Size;
   className?: string;
+  location?: string;
 }) {
   return (
     <div
       className={`flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-3 ${className}`}
     >
-      <AppStoreBadge size={size} />
-      <PlayStoreBadge size={size} />
+      <AppStoreBadge size={size} location={location} />
+      <PlayStoreBadge size={size} location={location} />
     </div>
   );
 }

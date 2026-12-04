@@ -6,7 +6,7 @@
 - **Developer:** Dialed Labs Inc. (Product Owner & Developer)
 - **Type:** Mission-based alarm clock mobile app
 - **Core differentiator:** Users must complete a pre-configured physical or cognitive task ("Mission") before the alarm is silenced, addressing habitual snoozing and promoting purposeful morning routines.
-- **Platforms:** Android (Google Play) live; iOS planned (iOS 15+).
+- **Platforms:** Android (Google Play) and iOS (App Store, iOS 15+) both live.
 - **Android support:** Android 8.0 (API 26) and above.
 - **Store URLs:**
   - Google Play: https://play.google.com/store/apps/details?id=com.alrighttech.wayk

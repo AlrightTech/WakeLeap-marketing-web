@@ -4,13 +4,13 @@ export const nightShiftAlarmPosts: Post[] = [
   {
     slug: "alarm-for-night-shift",
     title: "Alarm For Night Shift: Wake-Up Stacking, Timing & WakeLeap Missions (2026)",
-    description: "Alarm For Night Shift helps you stack, time, and complete wake-ups reliably. Compare standard alarms with WakeLeap—the free offline mission alarm app for Android in 2026.",
+    description: "Alarm For Night Shift helps you stack, time, and complete wake-ups reliably. Compare standard alarms with WakeLeap—the free offline mission alarm app for Android and iOS and iOS in 2026.",
     datePublished: "2026-11-27",
     dateModified: "2026-11-27",
     author: "WakeLeap Editorial Team",
     content: `## What Is Alarm For Night Shift?
 
-**Bottom line:** **Alarm For Night Shift** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ (iOS planned) that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard alarm for night shift setup on the default Clock app.
+**Bottom line:** **Alarm For Night Shift** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard alarm for night shift setup on the default Clock app.
 
 ![Alarm For Night Shift — WakeLeap mission alarm context (image placeholder)](/images/placeholder-alarm-for-night-shift.jpg)
 
@@ -72,7 +72,7 @@ In **2026**, run a seven-day experiment: keep wake time fixed, log whether you c
 
 ### What is alarm for night shift in 2026?
 
-Alarm For Night Shift is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making alarm for night shift more reliable than tap-to-stop alarms.
+Alarm For Night Shift is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making alarm for night shift more reliable than tap-to-stop alarms.
 
 ### Can WakeLeap help with alarm for night shift?
 
@@ -92,7 +92,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is alarm for night shift in 2026?",
-          a: "Alarm For Night Shift is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making alarm for night shift more reliable than tap-to-stop alarms.",
+          a: "Alarm For Night Shift is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making alarm for night shift more reliable than tap-to-stop alarms.",
         },
         {
           q: "Can WakeLeap help with alarm for night shift?",
@@ -176,7 +176,7 @@ Return to pillar [alarm for night shift](/blog/alarm-for-night-shift) for the fu
 
 ### What is night shift wake up tips in 2026?
 
-Night Shift Wake Up Tips is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making night shift wake up tips more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).
+Night Shift Wake Up Tips is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making night shift wake up tips more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).
 
 ### Can WakeLeap help with night shift wake up tips?
 
@@ -196,7 +196,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is night shift wake up tips in 2026?",
-          a: "Night Shift Wake Up Tips is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making night shift wake up tips more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).",
+          a: "Night Shift Wake Up Tips is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making night shift wake up tips more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).",
         },
         {
           q: "Can WakeLeap help with night shift wake up tips?",
@@ -280,7 +280,7 @@ Return to pillar [alarm for night shift](/blog/alarm-for-night-shift) for the fu
 
 ### What is sleep schedule night shift alarm in 2026?
 
-Sleep Schedule Night Shift Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making sleep schedule night shift alarm more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).
+Sleep Schedule Night Shift Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making sleep schedule night shift alarm more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).
 
 ### Can WakeLeap help with sleep schedule night shift alarm?
 
@@ -300,7 +300,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is sleep schedule night shift alarm in 2026?",
-          a: "Sleep Schedule Night Shift Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making sleep schedule night shift alarm more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).",
+          a: "Sleep Schedule Night Shift Alarm is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making sleep schedule night shift alarm more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).",
         },
         {
           q: "Can WakeLeap help with sleep schedule night shift alarm?",
@@ -384,7 +384,7 @@ Return to pillar [alarm for night shift](/blog/alarm-for-night-shift) for the fu
 
 ### What is alarm after night shift in 2026?
 
-Alarm After Night Shift is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making alarm after night shift more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).
+Alarm After Night Shift is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making alarm after night shift more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).
 
 ### Can WakeLeap help with alarm after night shift?
 
@@ -404,7 +404,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is alarm after night shift in 2026?",
-          a: "Alarm After Night Shift is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making alarm after night shift more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).",
+          a: "Alarm After Night Shift is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making alarm after night shift more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).",
         },
         {
           q: "Can WakeLeap help with alarm after night shift?",
@@ -488,7 +488,7 @@ Return to pillar [alarm for night shift](/blog/alarm-for-night-shift) for the fu
 
 ### What is rotating shift alarm plan in 2026?
 
-Rotating Shift Alarm Plan is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making rotating shift alarm plan more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).
+Rotating Shift Alarm Plan is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making rotating shift alarm plan more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).
 
 ### Can WakeLeap help with rotating shift alarm plan?
 
@@ -508,7 +508,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is rotating shift alarm plan in 2026?",
-          a: "Rotating Shift Alarm Plan is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making rotating shift alarm plan more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).",
+          a: "Rotating Shift Alarm Plan is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making rotating shift alarm plan more reliable than tap-to-stop alarms. See [alarm for night shift](/blog/alarm-for-night-shift).",
         },
         {
           q: "Can WakeLeap help with rotating shift alarm plan?",

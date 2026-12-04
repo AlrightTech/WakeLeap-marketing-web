@@ -97,7 +97,7 @@ export default function PricingPage() {
         </div>
 
         <div className="mt-10">
-          <StoreBadges size="lg" />
+          <StoreBadges size="lg" location="pricing_hero" />
         </div>
       </Section>
 

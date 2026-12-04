@@ -2,6 +2,10 @@ export type Post = {
   slug: string;
   title: string;
   description: string;
+  /** Derived in normalizePost: <title> text, kept within ~48 chars. */
+  seoTitle?: string;
+  /** Derived in normalizePost: meta description, kept within 155 chars. */
+  seoDescription?: string;
   datePublished: string;
   dateModified: string;
   author: string;
@@ -40,7 +44,7 @@ import { weekendAlarmHabitsPosts } from "./blog-cluster-weekend-alarm-habits";
 import { travelTimezoneAlarmPosts } from "./blog-cluster-travel-timezone-alarms";
 import { alarmSoundPsychologyPosts } from "./blog-cluster-alarm-sound-psychology";
 
-export const posts: Post[] = [
+const rawPosts: Post[] = [
   ...missionPosts,
   ...snoozePosts,
   ...routinePosts,
@@ -76,3 +80,41 @@ export const posts: Post[] = [
 export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);
 }
+
+const SEO_TITLE_MAX = 48;
+const SEO_DESC_MAX = 155;
+
+/** Shorten a title for <title> tags. The on-page H1 keeps the full title. */
+export function toSeoTitle(title: string): string {
+  if (title.length <= SEO_TITLE_MAX) return title;
+  const prefix = title.split(/[:—–]/)[0].trim();
+  if (prefix.length >= 25 && prefix.length <= SEO_TITLE_MAX) return prefix;
+  let out = "";
+  for (const word of title.split(/\s+/)) {
+    const next = out ? `${out} ${word}` : word;
+    if (next.length > SEO_TITLE_MAX) break;
+    out = next;
+  }
+  return out;
+}
+
+/** Cut a description at the last sentence end that fits, else the last word. */
+export function toSeoDescription(desc: string): string {
+  const d = desc.trim();
+  if (d.length <= SEO_DESC_MAX) return d;
+  const window = d.slice(0, SEO_DESC_MAX + 1);
+  const sentence = Math.max(window.lastIndexOf(". "), window.lastIndexOf("! "), window.lastIndexOf("? "));
+  if (sentence >= 80) return window.slice(0, sentence + 1).trim();
+  const cut = d.slice(0, SEO_DESC_MAX - 1).lastIndexOf(" ");
+  return d.slice(0, cut).replace(/[,;:\-–—]+$/, "").trim() + ".";
+}
+
+function normalizePost(p: Post): Post {
+  return {
+    ...p,
+    seoTitle: toSeoTitle(p.title),
+    seoDescription: toSeoDescription(p.description),
+  };
+}
+
+export const posts: Post[] = rawPosts.map(normalizePost);

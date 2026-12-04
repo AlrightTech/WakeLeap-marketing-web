@@ -13,7 +13,7 @@ export const miraclePosts: Post[] = [
 
 The Miracle Morning is a personal-development morning routine popularized by author Hal Elrod, built around a structured sequence often summarized as **SAVERS** (Silence, Affirmations, Visualization, Exercise, Reading, and Scribing). In 2026, the Miracle Morning still works when you reach it—but most people never get past the alarm. WakeLeap, a free mission-based alarm clock app by Dialed Labs Inc., is the accountability layer that starts your Miracle Morning only after you are physically up, not after another snooze.
 
-Hal Elrod's Miracle Morning concept is about owning the first hour with intentional habits. WakeLeap does not replace that philosophy; WakeLeap solves the step before it: getting out of bed reliably on Android 8.0+ (iOS 15+ planned). When WakeLeap requires a Mission before silence, SAVERS can begin on a real clock, not on a delayed one.
+Hal Elrod's Miracle Morning concept is about owning the first hour with intentional habits. WakeLeap does not replace that philosophy; WakeLeap solves the step before it: getting out of bed reliably on Android 8.0+ and iOS 15+. When WakeLeap requires a Mission before silence, SAVERS can begin on a real clock, not on a delayed one.
 
 ![Hal Elrod Miracle Morning SAVERS overview — image placeholder](/images/blog/the-miracle-morning-placeholder.png)
 
@@ -198,7 +198,7 @@ WakeLeap missions map to SAVERS by supplying movement, order, or reading before 
 - **Physical Exercise Mission:** Push-ups (manual confirmation at launch; sensor counting planned).
 - **Read a Bible Verse Mission:** Reading anchor; swap your own book after the mission.
 
-WakeLeap supports configurable snooze limits or disabled snooze, a streak counter, offline core alarms, and Android 8.0+ (iOS 15+ planned). See [features](/features) for the full list.
+WakeLeap supports configurable snooze limits or disabled snooze, a streak counter, offline core alarms, and Android 8.0+ and iOS 15+. See [features](/features) for the full list.
 
 
 ## Miracle Morning Routine vs Snooze-Heavy Morning
@@ -321,7 +321,7 @@ Bedtime guidance lives in [wake up early](/blog/wake-up-early). Habit scaffoldin
 | Move block | Skipped when tired | WakeLeap Exercise or hunt starts it |
 | Reflect / grow | Easy to skip in bed | Begins after vertical mission |
 | Accountability | None | WakeLeap streak counter |
-| Platform | Varies | Android 8.0+; iOS 15+ planned; offline core |
+| Platform | Varies | Android 8.0+; iOS 15+; offline core |
 
 Compare with a spiritual or minimalist start in [morning ritual](/blog/morning-ritual). For SAVERS-heavy plans, use [miracle morning routine](/blog/miracle-morning-routine).
 

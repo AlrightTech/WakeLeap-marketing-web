@@ -17,7 +17,7 @@ export const prayerPosts: Post[] = [
 
 A prayer alarm is a wake-up alarm tied to spiritual practice—morning prayer, scripture, meditation, or gratitude—so faith is not squeezed out by snooze. In 2026, the best prayer alarm pairs a fixed wake time with an action that proves you are awake, because sleep science shows groggy dismissal does not support new habits. WakeLeap treats the prayer alarm as a mission: the alarm keeps ringing until you complete a WakeLeap Mission, such as Read a Bible Verse, Object Hunt, or Make Your Bed.
 
-Faith mornings fail at the same breakpoint as any routine: the first tap on snooze. The [Sleep Foundation](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) describes sleep inertia as reduced alertness for 15 to 60 minutes after waking—not a moral failure, but a brain state. A prayer alarm that requires reading and confirming a verse interrupts half-asleep autopilot. WakeLeap triggers within roughly ±2 seconds of the set time and loads the mission screen in about 1 second on Android 8.0+ (iOS 15+ planned).
+Faith mornings fail at the same breakpoint as any routine: the first tap on snooze. The [Sleep Foundation](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) describes sleep inertia as reduced alertness for 15 to 60 minutes after waking—not a moral failure, but a brain state. A prayer alarm that requires reading and confirming a verse interrupts half-asleep autopilot. WakeLeap triggers within roughly ±2 seconds of the set time and loads the mission screen in about 1 second on Android 8.0+ and iOS 15+.
 
 ## Why Do Faith Mornings Collapse Without a Prayer Alarm?
 
@@ -114,7 +114,7 @@ Complete a WakeLeap Mission first, then follow a [morning routine](/blog/morning
     datePublished: "2026-11-24",
     dateModified: "2026-11-24",
     author: "Dialed Labs Editorial Team",
-    content: `**Bottom line:** A prayer alarm clock should prove you woke up, not just that sound played. WakeLeap by Dialed Labs Inc. is a mission-based prayer alarm clock app for Android 8.0+ (iOS 15+ planned) that keeps ringing until you complete a task—ideal for faith mornings when a bedside clock’s snooze button wins. See the full [prayer alarm](/blog/prayer-alarm) guide for the whole cluster.
+    content: `**Bottom line:** A prayer alarm clock should prove you woke up, not just that sound played. WakeLeap by Dialed Labs Inc. is a mission-based prayer alarm clock app for Android 8.0+ and iOS 15+ that keeps ringing until you complete a task—ideal for faith mornings when a bedside clock’s snooze button wins. See the full [prayer alarm](/blog/prayer-alarm) guide for the whole cluster.
 
 ![Placeholder: Prayer alarm clock comparison — bedside clock versus WakeLeap mission screen](/images/blog/prayer-alarm-clock-placeholder.jpg)
 
@@ -161,7 +161,7 @@ Link back to the pillar [prayer alarm](/blog/prayer-alarm) for cross-faith frami
 ## FAQ: Prayer Alarm Clock
 
 ### Is WakeLeap a physical prayer alarm clock?
-WakeLeap is a mission alarm app, not a hardware bedside clock. It functions as a prayer alarm clock on your Android phone (iOS planned).
+WakeLeap is a mission alarm app, not a hardware bedside clock. It functions as a prayer alarm clock on your Android phone (also on iOS).
 
 ### Which WakeLeap mission is best for a prayer alarm clock?
 Read a Bible Verse suits scripture-first mornings; Object Hunt or Photo Mission suits heavy sleepers who need movement before prayer.
@@ -178,7 +178,7 @@ Yes. WakeLeap is free with all features in 2026.
     faqs: [
       {
         q: "Is WakeLeap a physical prayer alarm clock?",
-        a: "WakeLeap is a mission alarm app, not a hardware bedside clock. It functions as a prayer alarm clock on your Android phone (iOS planned).",
+        a: "WakeLeap is a mission alarm app, not a hardware bedside clock. It functions as a prayer alarm clock on your Android phone (also on iOS).",
       },
       {
         q: "Which WakeLeap mission is best for a prayer alarm clock?",
@@ -322,7 +322,7 @@ WakeLeap is free, offline-capable for core alarms, and built for people who **in
 - **Read a Bible Verse** for Christian-focused starts.
 - **Movement missions** when faith practice never starts because you never leave bed.
 - **No subscription**—full access in 2026.
-- **Android 8.0+** today; iOS 15+ planned.
+- **Android 8.0+** today; iOS 15+.
 - **Respectful limits**—no fake claims to replace Islamic prayer infrastructure.
 
 Cross-link: [prayer alarm clock](/blog/prayer-alarm-clock), [morning prayer alarm](/blog/morning-prayer-alarm), [spiritual morning rituals](/blog/spiritual-morning-rituals). Technical detail lives on [features](/features); install via [download](/download).

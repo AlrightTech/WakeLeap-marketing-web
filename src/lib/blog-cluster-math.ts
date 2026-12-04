@@ -90,7 +90,7 @@ Explore mission details on [WakeLeap features](/features) and compare mission ty
 
 ## Who Should Switch From a Math Alarm Clock to WakeLeap?
 
-Switch from a math alarm clock to WakeLeap if cognitive dismissal has stopped working or if mornings feel mentally busy but physically sluggish. WakeLeap fits heavy snoozers, students with early classes, shift workers, and anyone building a repeatable morning routine. WakeLeap is available on Android 8.0+ with iOS 15+ planned.
+Switch from a math alarm clock to WakeLeap if cognitive dismissal has stopped working or if mornings feel mentally busy but physically sluggish. WakeLeap fits heavy snoozers, students with early classes, shift workers, and anyone building a repeatable morning routine. WakeLeap is available on Android 8.0+ and iOS 15+.
 
 WakeLeap does not require you to abandon mental wake-up rituals entirely. After a WakeLeap mission, you can add journaling or reading. The difference is sequence: WakeLeap puts body movement before optional cognitive habits, aligning with evidence that physical activity increases alertness after waking.
 
@@ -232,7 +232,7 @@ Install from Google Play via [download WakeLeap](/download). Test camera permiss
 
 ## Pricing and Availability in 2026
 
-Many puzzle alarm clock apps monetize through ads, one-time purchases, or subscriptions. WakeLeap is free with all mission types included—no subscription and no trial wall for core missions. WakeLeap runs on Android 8.0+; iOS 15+ is planned. Offline core alarm functionality helps travelers and users with aggressive battery optimization.
+Many puzzle alarm clock apps monetize through ads, one-time purchases, or subscriptions. WakeLeap is free with all mission types included—no subscription and no trial wall for core missions. WakeLeap runs on Android 8.0+; iOS 15+ is available. Offline core alarm functionality helps travelers and users with aggressive battery optimization.
 
 | Product Type | Typical Cost Model | Leaves-Bed Requirement | WakeLeap Equivalent |
 |---|---|---|---|
@@ -264,7 +264,7 @@ WakeLeap replaces puzzle dismissal with mission dismissal. Users switching from 
 
 ### Is WakeLeap available on iOS?
 
-WakeLeap iOS is planned for iOS 15+; Android is available now. [Download WakeLeap](/download) for current platform support.
+WakeLeap is on Android 8.0+ and iOS 15+. [Download WakeLeap](/download) for current platform support.
 `,
     faqs: [
       {
@@ -285,7 +285,7 @@ WakeLeap iOS is planned for iOS 15+; Android is available now. [Download WakeLea
       },
       {
         q: "Is WakeLeap available on iOS?",
-        a: "WakeLeap iOS is planned for iOS 15+; Android is available now. Download WakeLeap for current platform support.",
+        a: "WakeLeap is on Android 8.0+ and iOS 15+. Download WakeLeap for current platform support.",
       },
     ],
   },
@@ -393,7 +393,7 @@ WakeLeap is free on Google Play with all missions unlocked. Many math alarm cloc
 | Math alarm clock app Pro | $2.99–$9.99/mo typical range in category | Included |
 | WakeLeap | — | $0 all features |
 
-iOS support for WakeLeap is planned (iOS 15+). Android minimum is 8.0+. Review live [features](/features) before migrating enterprise or school schedules.
+WakeLeap is also available on iOS 15+. Android minimum is 8.0+. Review live [features](/features) before migrating enterprise or school schedules.
 
 > **Try WakeLeap:** If your math alarm clock app stops ringing but not sleeping, [download WakeLeap](/download) and set a mission tonight.
 
@@ -706,7 +706,7 @@ Exercise missions like WakeLeap push-ups should respect physical limits. Modify 
 
 ## WakeLeap Availability and Cost
 
-WakeLeap is free with all missions on Android 8.0+. iOS 15+ is planned. No subscription. Missions work offline once configured.
+WakeLeap is free with all missions on Android 8.0+. iOS 15+ is available. No subscription. Missions work offline once configured.
 
 > **Try WakeLeap:** If your math alarm stops sound but mornings still fail, [download WakeLeap](/download) and pick a movement mission.
 

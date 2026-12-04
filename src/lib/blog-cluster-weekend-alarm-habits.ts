@@ -4,13 +4,13 @@ export const weekendAlarmHabitsPosts: Post[] = [
   {
     slug: "weekend-alarm-schedule",
     title: "Weekend Alarm Schedule: Wake-Up Stacking, Timing & WakeLeap Missions (2026)",
-    description: "Weekend Alarm Schedule helps you stack, time, and complete wake-ups reliably. Compare standard alarms with WakeLeap—the free offline mission alarm app for Android in 2026.",
+    description: "Weekend Alarm Schedule helps you stack, time, and complete wake-ups reliably. Compare standard alarms with WakeLeap—the free offline mission alarm app for Android and iOS and iOS in 2026.",
     datePublished: "2026-11-27",
     dateModified: "2026-11-27",
     author: "WakeLeap Editorial Team",
     content: `## What Is Weekend Alarm Schedule?
 
-**Bottom line:** **Weekend Alarm Schedule** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ (iOS planned) that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard weekend alarm schedule setup on the default Clock app.
+**Bottom line:** **Weekend Alarm Schedule** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard weekend alarm schedule setup on the default Clock app.
 
 ![Weekend Alarm Schedule — WakeLeap mission alarm context (image placeholder)](/images/placeholder-weekend-alarm-schedule.jpg)
 
@@ -72,7 +72,7 @@ In **2026**, run a seven-day experiment: keep wake time fixed, log whether you c
 
 ### What is weekend alarm schedule in 2026?
 
-Weekend Alarm Schedule is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making weekend alarm schedule more reliable than tap-to-stop alarms.
+Weekend Alarm Schedule is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making weekend alarm schedule more reliable than tap-to-stop alarms.
 
 ### Can WakeLeap help with weekend alarm schedule?
 
@@ -92,7 +92,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is weekend alarm schedule in 2026?",
-          a: "Weekend Alarm Schedule is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making weekend alarm schedule more reliable than tap-to-stop alarms.",
+          a: "Weekend Alarm Schedule is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making weekend alarm schedule more reliable than tap-to-stop alarms.",
         },
         {
           q: "Can WakeLeap help with weekend alarm schedule?",
@@ -176,7 +176,7 @@ Return to pillar [weekend alarm schedule](/blog/weekend-alarm-schedule) for the 
 
 ### What is social jet lag alarms in 2026?
 
-Social Jet Lag Alarms is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making social jet lag alarms more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).
+Social Jet Lag Alarms is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making social jet lag alarms more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).
 
 ### Can WakeLeap help with social jet lag alarms?
 
@@ -196,7 +196,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is social jet lag alarms in 2026?",
-          a: "Social Jet Lag Alarms is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making social jet lag alarms more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).",
+          a: "Social Jet Lag Alarms is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making social jet lag alarms more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).",
         },
         {
           q: "Can WakeLeap help with social jet lag alarms?",
@@ -280,7 +280,7 @@ Return to pillar [weekend alarm schedule](/blog/weekend-alarm-schedule) for the 
 
 ### What is weekend wake time consistency in 2026?
 
-Weekend Wake Time Consistency is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making weekend wake time consistency more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).
+Weekend Wake Time Consistency is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making weekend wake time consistency more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).
 
 ### Can WakeLeap help with weekend wake time consistency?
 
@@ -300,7 +300,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is weekend wake time consistency in 2026?",
-          a: "Weekend Wake Time Consistency is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making weekend wake time consistency more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).",
+          a: "Weekend Wake Time Consistency is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making weekend wake time consistency more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).",
         },
         {
           q: "Can WakeLeap help with weekend wake time consistency?",
@@ -384,7 +384,7 @@ Return to pillar [weekend alarm schedule](/blog/weekend-alarm-schedule) for the 
 
 ### What is alarm free weekend myth in 2026?
 
-Alarm Free Weekend Myth is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making alarm free weekend myth more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).
+Alarm Free Weekend Myth is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making alarm free weekend myth more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).
 
 ### Can WakeLeap help with alarm free weekend myth?
 
@@ -404,7 +404,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is alarm free weekend myth in 2026?",
-          a: "Alarm Free Weekend Myth is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making alarm free weekend myth more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).",
+          a: "Alarm Free Weekend Myth is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making alarm free weekend myth more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).",
         },
         {
           q: "Can WakeLeap help with alarm free weekend myth?",
@@ -488,7 +488,7 @@ Return to pillar [weekend alarm schedule](/blog/weekend-alarm-schedule) for the 
 
 ### What is monday alarm recovery in 2026?
 
-Monday Alarm Recovery is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making monday alarm recovery more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).
+Monday Alarm Recovery is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making monday alarm recovery more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).
 
 ### Can WakeLeap help with monday alarm recovery?
 
@@ -508,7 +508,7 @@ WakeLeap is free in 2026 with all mission types and alarm features included—us
     faqs: [
         {
           q: "What is monday alarm recovery in 2026?",
-          a: "Monday Alarm Recovery is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ (iOS planned) that keeps ringing until you complete a WakeLeap Mission—making monday alarm recovery more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).",
+          a: "Monday Alarm Recovery is a wake-up strategy that uses scheduled alarms, consistent timing, and dismissal habits so you actually get out of bed. WakeLeap is a free mission-based alarm app on Android 8.0+ and iOS 15+ that keeps ringing until you complete a WakeLeap Mission—making monday alarm recovery more reliable than tap-to-stop alarms. See [weekend alarm schedule](/blog/weekend-alarm-schedule).",
         },
         {
           q: "Can WakeLeap help with monday alarm recovery?",

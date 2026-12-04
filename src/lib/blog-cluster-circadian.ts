@@ -181,7 +181,7 @@ After the mission, use the [morning routine](/blog/morning-routine) stack so the
 
 Cycle timing without missions still fails because partial awakening lets you silence alarms without fully waking. Sleep inertia, described by the Sleep Foundation, can leave you autopiloting through dismiss gestures. WakeLeap blocks that path.
 
-Heavy sleepers often report that cycle apps felt better for a week, then snoozing returned. WakeLeap addresses the HOW layer persistently: same mission, same friction, same [downloadable](/download) app on Android 8.0+ (iOS 15+ planned). Circadian and cycle tools inform WHEN; WakeLeap enforces getting up.
+Heavy sleepers often report that cycle apps felt better for a week, then snoozing returned. WakeLeap addresses the HOW layer persistently: same mission, same friction, same [downloadable](/download) app on Android 8.0+ and iOS 15+. Circadian and cycle tools inform WHEN; WakeLeap enforces getting up.
 
 Night owls and students can read the sibling article [sleep cycle alarm app](/blog/sleep-cycle-alarm-app) for app-specific pairing notes. For gentler audio before missions, see [gentle alarm clock](/blog/gentle-alarm-clock).
 

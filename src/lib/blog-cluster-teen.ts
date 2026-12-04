@@ -17,7 +17,7 @@ export const teenPosts: Post[] = [
 
 ## What Is an Alarm Clock for Teens?
 
-An alarm clock for teens is any wake-up tool—phone app, bedside clock, or smart speaker—that has to overcome a biological clock that runs later than most school schedules. WakeLeap is a mission-based alarm clock for teens because WakeLeap keeps the alarm active until the user finishes a short task, such as Object Hunt or Physical Exercise, instead of allowing a single swipe off. In 2026, WakeLeap triggers within about ±2 seconds, loads the mission screen in roughly 1 second, and runs core alarms offline on Android 8.0+ (iOS 15+ planned).
+An alarm clock for teens is any wake-up tool—phone app, bedside clock, or smart speaker—that has to overcome a biological clock that runs later than most school schedules. WakeLeap is a mission-based alarm clock for teens because WakeLeap keeps the alarm active until the user finishes a short task, such as Object Hunt or Physical Exercise, instead of allowing a single swipe off. In 2026, WakeLeap triggers within about ±2 seconds, loads the mission screen in roughly 1 second, and runs core alarms offline on Android 8.0+ and iOS 15+.
 
 Parents and teens often fight the alarm, not each other. The [Sleep Foundation](https://www.sleepfoundation.org/teens-and-sleep) notes that puberty shifts circadian rhythm later, so waking for a 7:00 a.m. bus can feel like a middle-of-the-night alarm. An alarm clock for teens should therefore be **reliable** (fires on time), **hard to dismiss asleep** (missions beat tap-off), and **adjustable** (snooze limits, volume, vibration). For product-level comparisons, see [best alarm clock for teens](/blog/best-alarm-clock-for-teens) and the broader [best alarm clock](/blog/best-alarm-clock) roundup.
 
@@ -147,7 +147,7 @@ This support article pairs with the pillar guide [alarm clock for teens](/blog/a
 | Smart watch alarm | Varies | Tap on wrist | Varies | Partial | Device cost | Nudge, not sole solution |
 | Puzzle / math apps | Varies | In-bed cognitive task | Varies | Varies | Varies | Better than tap; still in bed |
 
-WakeLeap offers Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse. Details live on [WakeLeap features](/features). Android 8.0+ is supported today; iOS 15+ is planned.
+WakeLeap offers Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse. Details live on [WakeLeap features](/features). Android 8.0+ is supported today; iOS 15+ is available.
 
 ## Why WakeLeap Leads Mission-Based Teen Alarms
 

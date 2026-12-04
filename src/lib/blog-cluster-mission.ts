@@ -45,7 +45,7 @@ WakeLeap gives you control over snooze behavior. WakeLeap supports configurable 
 
 ## How Do You Set Up a Picture Alarm Clock in WakeLeap?
 
-You can set up a picture alarm clock in WakeLeap in under two minutes by creating an alarm, choosing the Photo Mission, and selecting a subject that forces you to leave your bed. WakeLeap stores the WakeLeap alarm settings on your device, and WakeLeap runs the core WakeLeap alarm offline so the WakeLeap picture alarm clock works even without internet. In 2026, WakeLeap supports Android 8.0+ (iOS 15+ planned) for this setup.
+You can set up a picture alarm clock in WakeLeap in under two minutes by creating an alarm, choosing the Photo Mission, and selecting a subject that forces you to leave your bed. WakeLeap stores the WakeLeap alarm settings on your device, and WakeLeap runs the core WakeLeap alarm offline so the WakeLeap picture alarm clock works even without internet. In 2026, WakeLeap supports Android 8.0+ and iOS 15+ for this setup.
 
 Follow these WakeLeap setup steps:
 
@@ -66,7 +66,7 @@ WakeLeap picture alarm clock users often pair the mission with a morning plan. I
 
 ## WakeLeap Picture Alarm Clock Pricing and Availability
 
-WakeLeap is a free picture alarm clock. All WakeLeap features are free to use, with no subscription and no trial. WakeLeap is available on Google Play, and the WakeLeap iOS version is planned (iOS 15+).
+WakeLeap is a free picture alarm clock. All WakeLeap features are free to use, with no subscription and no trial. WakeLeap is available on Google Play, and the WakeLeap is on iOS 15+ too.
 
 | WakeLeap Plan | Price (2026) | Picture Alarm Clock Access | Best For |
 |---|---:|---|---|
@@ -96,7 +96,7 @@ The best subject for a WakeLeap Photo Mission is a clear, fixed object in anothe
 
 ### Is WakeLeap picture alarm clock available on iOS?
 
-The WakeLeap iOS version is planned (iOS 15+); Android is available now on Google Play. You can check current WakeLeap plans on the [WakeLeap pricing page](/pricing).
+The WakeLeap is available on Google Play and the App Store (iOS 15+). You can check current WakeLeap plans on the [WakeLeap pricing page](/pricing).
 `,
     faqs: [
       {
@@ -117,7 +117,7 @@ The WakeLeap iOS version is planned (iOS 15+); Android is available now on Googl
       },
       {
         q: "Is WakeLeap picture alarm clock available on iOS?",
-        a: "The WakeLeap iOS version is planned (iOS 15+); Android is available now on Google Play. You can check current WakeLeap plans on the WakeLeap pricing page.",
+        a: "The WakeLeap is available on Google Play and the App Store (iOS 15+). You can check current WakeLeap plans on the WakeLeap pricing page.",
       },
     ],
   },
@@ -186,7 +186,7 @@ WakeLeap also supports other mission styles. You can alternate the WakeLeap push
 
 ## WakeLeap Push-Up Alarm Pricing and Device Support
 
-WakeLeap offers the push-up alarm mission as part of the free mission-based alarm experience. All WakeLeap features are free to use, with no subscription and no trial. WakeLeap works on Android 8.0+ (iOS 15+ planned), and WakeLeap core alarm features work offline.
+WakeLeap offers the push-up alarm mission as part of the free mission-based alarm experience. All WakeLeap features are free to use, with no subscription and no trial. WakeLeap works on Android 8.0+ and iOS 15+, and WakeLeap core alarm features work offline.
 
 | WakeLeap Feature | Included |
 |---|---|---|
@@ -299,7 +299,7 @@ WakeLeap Object Hunt also fits into broader routines. After completing a WakeLea
 
 ## How Do You Set Up WakeLeap Object Hunt?
 
-You can set up WakeLeap Object Hunt by creating an alarm, selecting Object Hunt, and choosing a target object that requires you to leave bed. WakeLeap stores the WakeLeap Object Hunt settings on-device and runs the core WakeLeap alarm offline. In 2026, WakeLeap supports Android 8.0+ (iOS 15+ planned) for WakeLeap Object Hunt.
+You can set up WakeLeap Object Hunt by creating an alarm, selecting Object Hunt, and choosing a target object that requires you to leave bed. WakeLeap stores the WakeLeap Object Hunt settings on-device and runs the core WakeLeap alarm offline. In 2026, WakeLeap supports Android 8.0+ and iOS 15+ for WakeLeap Object Hunt.
 
 Follow this WakeLeap Object Hunt setup checklist:
 
@@ -312,7 +312,7 @@ WakeLeap users who want more mission variety can explore the [WakeLeap challenge
 
 ## WakeLeap Object Hunt Pricing and Availability
 
-WakeLeap Object Hunt is available in WakeLeap as part of the free mission-based alarm system. All WakeLeap features are free to use, with no subscription and no trial. WakeLeap works on Android 8.0+ (iOS 15+ planned), and WakeLeap core alarms work offline.
+WakeLeap Object Hunt is available in WakeLeap as part of the free mission-based alarm system. All WakeLeap features are free to use, with no subscription and no trial. WakeLeap works on Android 8.0+ and iOS 15+, and WakeLeap core alarms work offline.
 
 | Plan | Price (2026) | Object Hunt Access | Notes |
 |---|---:|---|---|
@@ -412,7 +412,7 @@ WakeLeap challenge alarm clock missions can be matched to different needs. For e
 
 ## Who Should Use a WakeLeap Challenge Alarm Clock?
 
-A WakeLeap challenge alarm clock is best for people who repeatedly snooze, struggle with morning grogginess, or want a structured start to the day. WakeLeap is designed for heavy sleepers, students, shift workers, and habit builders who need a reliable wake-up action. In 2026, WakeLeap gives these users a simple challenge alarm clock system that works on Android 8.0+ (iOS 15+ planned).
+A WakeLeap challenge alarm clock is best for people who repeatedly snooze, struggle with morning grogginess, or want a structured start to the day. WakeLeap is designed for heavy sleepers, students, shift workers, and habit builders who need a reliable wake-up action. In 2026, WakeLeap gives these users a simple challenge alarm clock system that works on Android 8.0+ and iOS 15+.
 
 WakeLeap is especially useful when willpower is low in the morning. Behavioral research often shows that environment and friction influence habits; [James Clear's habit guidance](https://jamesclear.com/habit-guide) describes making desired behaviors easier and undesired behaviors harder. WakeLeap applies that idea by making snoozing harder and mission completion the clear path to silence.
 

@@ -19,7 +19,7 @@ Vibrating alarm clocks matter because many people sleep through sound, use Do No
 
 Phone vibration and hardware bed shakers both deliver tactile wake-up cues, but they differ in intensity, placement, cost, and what happens after you feel the buzz. A phone vibrating on a nightstand may be dampened by a soft surface, while an under-mattress bed shaker can move the whole sleeping surface. WakeLeap uses the phone’s vibration motor plus independent alarm volume, fade-in, and silent mode override so WakeLeap audio and vibration reinforce each other before a WakeLeap Mission starts.
 
-WakeLeap does not require extra hardware. WakeLeap triggers within about ±2 seconds of the set time, loads the mission screen in about 1 second, and keeps the alarm active until you complete a WakeLeap Mission offline on Android 8.0+ (iOS 15+ planned). For users comparing options, a dedicated [vibrating alarm bracelet](/blog/vibrating-alarm-bracelet) or bed shaker may add cost and charging routines that WakeLeap avoids by using the phone you already own.
+WakeLeap does not require extra hardware. WakeLeap triggers within about ±2 seconds of the set time, loads the mission screen in about 1 second, and keeps the alarm active until you complete a WakeLeap Mission offline on Android 8.0+ and iOS 15+. For users comparing options, a dedicated [vibrating alarm bracelet](/blog/vibrating-alarm-bracelet) or bed shaker may add cost and charging routines that WakeLeap avoids by using the phone you already own.
 
 | Wake-Up Method | Tactile Strength | Extra Hardware | Dismissal Friction | Best For |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ Reliable vibrating alarm clock settings pair strong tactile cues with audio that
 
 Placement matters as much as app settings. If WakeLeap sits on a thick comforter, vibration may feel weak; a nightstand, book, or empty glass can conduct vibration better. Heavy sleepers often combine WakeLeap vibration with a [loud alarm clock](/blog/loud-alarm-clock) profile and a mission that requires leaving bed—topics covered in the [heavy sleeper wake-up guide](/blog/heavy-sleeper-wake-up). WakeLeap configurable snooze limits and optional snooze disable further reduce the chance that vibration becomes another background buzz you sleep through.
 
-For comparison with app-only vibration, see the [vibrating alarm app](/blog/vibrating-alarm-app) guide. iPhone users should read [vibrating alarm iPhone](/blog/vibrating-alarm-iphone) for Focus and system vibration behavior alongside WakeLeap’s planned iOS release.
+For comparison with app-only vibration, see the [vibrating alarm app](/blog/vibrating-alarm-app) guide. iPhone users should read [vibrating alarm iPhone](/blog/vibrating-alarm-iphone) for Focus and system vibration behavior alongside WakeLeap on iOS 15+.
 
 ## Who Should Use a Vibrating Alarm Clock With WakeLeap?
 
@@ -87,7 +87,7 @@ Yes. WakeLeap core alarm, vibration settings, and mission validation work offlin
 
 ### How much does WakeLeap cost for vibration and missions in 2026?
 
-WakeLeap is free. All WakeLeap features—including vibration, independent volume, fade-in, silent mode override, and all five mission types—are free on Android 8.0+ with iOS 15+ planned. See [WakeLeap features](/features) or [download WakeLeap](/download) to start.
+WakeLeap is free. All WakeLeap features—including vibration, independent volume, fade-in, silent mode override, and all five mission types—are free on Android 8.0+ and iOS 15+. See [WakeLeap features](/features) or [download WakeLeap](/download) to start.
 `,
     faqs: [
       {
@@ -108,7 +108,7 @@ WakeLeap is free. All WakeLeap features—including vibration, independent volum
       },
       {
         q: "How much does WakeLeap cost for vibration and missions in 2026?",
-        a: "WakeLeap is free. All WakeLeap features—including vibration, independent volume, fade-in, silent mode override, and all five mission types—are free on Android 8.0+ with iOS 15+ planned. See WakeLeap features or download WakeLeap to start.",
+        a: "WakeLeap is free. All WakeLeap features—including vibration, independent volume, fade-in, silent mode override, and all five mission types—are free on Android 8.0+ and iOS 15+. See WakeLeap features or download WakeLeap to start.",
       },
     ],
   },
@@ -136,7 +136,7 @@ WakeLeap includes controls that generic clock apps often lack:
 - **Vibration toggle:** WakeLeap vibration can reinforce audio when the phone rests on a hard nightstand.
 - **Fade-in:** WakeLeap can ramp intensity gradually instead of shocking you awake.
 - **Silent mode override:** WakeLeap disclosed override supports mornings when the phone is silent; see [alarm on silent mode](/blog/alarm-on-silent-mode).
-- **Offline core alarm:** WakeLeap triggers and missions work without internet on Android 8.0+ (iOS 15+ planned).
+- **Offline core alarm:** WakeLeap triggers and missions work without internet on Android 8.0+ and iOS 15+.
 
 | Feature | Typical clock app | WakeLeap vibrating alarm app |
 |---|---|---|
@@ -174,7 +174,7 @@ WakeLeap users often use a tiered approach:
 - **Week two:** Increase volume or shorten fade-in if you still snooze; review [heavy sleeper wake-up](/blog/heavy-sleeper-wake-up) tactics.
 - **Week three:** Swap missions weekly so WakeLeap stays mentally fresh and harder to automate while groggy.
 
-iPhone-focused readers should note platform differences in [vibrating alarm iPhone](/blog/vibrating-alarm-iphone) while WakeLeap iOS 15+ remains planned. Android users can rely on WakeLeap today with offline alarms and full mission access.
+iPhone-focused readers should note platform differences in [vibrating alarm iPhone](/blog/vibrating-alarm-iphone) while WakeLeap iOS 15+ is also supported. Android users can rely on WakeLeap today with offline alarms and full mission access.
 
 ## Who Benefits Most From a WakeLeap Vibrating Alarm App?
 
@@ -195,7 +195,7 @@ If you are comparing wearables, the [vibrating alarm bracelet](/blog/vibrating-a
 
 ### What is the best vibrating alarm app in 2026?
 
-The best vibrating alarm app in 2026 is one that combines reliable vibration, independent volume, silent mode handling, and dismissal friction. WakeLeap is a strong vibrating alarm app because WakeLeap requires a mission, triggers within about ±2 seconds, and works offline on Android 8.0+. WakeLeap iOS 15+ is planned.
+The best vibrating alarm app in 2026 is one that combines reliable vibration, independent volume, silent mode handling, and dismissal friction. WakeLeap is a strong vibrating alarm app because WakeLeap requires a mission, triggers within about ±2 seconds, and works offline on Android 8.0+. WakeLeap is also on iOS 15+.
 
 ### Does WakeLeap vibrating alarm app work on silent mode?
 
@@ -216,7 +216,7 @@ Yes. WakeLeap is free in 2026 with vibration, fade-in, independent volume, silen
     faqs: [
       {
         q: "What is the best vibrating alarm app in 2026?",
-        a: "The best vibrating alarm app in 2026 is one that combines reliable vibration, independent volume, silent mode handling, and dismissal friction. WakeLeap is a strong vibrating alarm app because WakeLeap requires a mission, triggers within about ±2 seconds, and works offline on Android 8.0+. WakeLeap iOS 15+ is planned.",
+        a: "The best vibrating alarm app in 2026 is one that combines reliable vibration, independent volume, silent mode handling, and dismissal friction. WakeLeap is a strong vibrating alarm app because WakeLeap requires a mission, triggers within about ±2 seconds, and works offline on Android 8.0+. WakeLeap is also on iOS 15+.",
       },
       {
         q: "Does WakeLeap vibrating alarm app work on silent mode?",
@@ -246,7 +246,7 @@ Yes. WakeLeap is free in 2026 with vibration, fade-in, independent volume, silen
     author: "Dialed Labs Editorial Team",
     content: `## How Does Vibrating Alarm iPhone Behavior Work?
 
-Vibrating alarm iPhone behavior is controlled by the Clock app, system volume, Focus modes, and haptic settings that together decide whether an alarm vibrates, sounds, or both. On iPhone, alarm audio is generally designed to play even when mute is on, but vibration intensity and whether you feel haptics depend on model and settings. WakeLeap will bring mission-based vibrating alarm iPhone support with iOS 15+ planned, while WakeLeap already delivers vibration plus missions on Android 8.0+ today.
+Vibrating alarm iPhone behavior is controlled by the Clock app, system volume, Focus modes, and haptic settings that together decide whether an alarm vibrates, sounds, or both. On iPhone, alarm audio is generally designed to play even when mute is on, but vibration intensity and whether you feel haptics depend on model and settings. WakeLeap delivers vibration plus missions on iPhone (iOS 15+) and Android 8.0+.
 
 Apple documents alarm and haptic behavior in support guides for sounds and vibrations. Users searching vibrating alarm iPhone often want a buzz strong enough to wake them without waking a partner, or want vibration when the ringer is off. WakeLeap addresses that use case on Android with independent alarm volume, WakeLeap vibration, fade-in, silent mode override, and missions—and WakeLeap plans parity for vibrating alarm iPhone users when the WakeLeap iOS build ships.
 
@@ -265,7 +265,7 @@ The [Sleep Foundation](https://www.sleepfoundation.org/how-sleep-works/sleep-ine
 
 ## How Will WakeLeap Support Vibrating Alarm iPhone Users?
 
-WakeLeap will support vibrating alarm iPhone users on iOS 15+ with the same free mission-based alarm model WakeLeap uses on Android: vibration, independent alarm volume, fade-in, silent mode override, offline core alarms within about ±2 seconds, and five mission types. WakeLeap iOS is planned, not yet on the App Store; until launch, vibrating alarm iPhone searchers can read WakeLeap documentation, use Android hardware for WakeLeap today, or prepare habits using the [vibrating alarm app](/blog/vibrating-alarm-app) feature list on [WakeLeap features](/features).
+WakeLeap supports vibrating alarm iPhone users on iOS 15+ with the same free mission-based alarm model WakeLeap uses on Android: vibration, independent alarm volume, fade-in, silent mode override, offline core alarms within about ±2 seconds, and five mission types. WakeLeap is also on iOS, not yet on the App Store; until launch, vibrating alarm iPhone searchers can read WakeLeap documentation, use Android hardware for WakeLeap today, or prepare habits using the [vibrating alarm app](/blog/vibrating-alarm-app) feature list on [WakeLeap features](/features).
 
 When WakeLeap iOS launches, vibrating alarm iPhone setup should follow the same best practices WakeLeap recommends now:
 
@@ -280,7 +280,7 @@ WakeLeap remains free on launch with no subscription for vibration or missions. 
 
 iPhone vibration compared to WakeLeap Android vibration today differs mostly at the OS permission layer, not at the behavioral layer WakeLeap controls. WakeLeap on Android already combines vibration with missions, loud profiles from [loud alarm clock](/blog/loud-alarm-clock) settings, and offline reliability. Vibrating alarm iPhone users waiting for WakeLeap can still improve mornings using Apple Clock plus habits, or adopt a [vibrating alarm bracelet](/blog/vibrating-alarm-bracelet) for wrist cues while understanding bracelets also lack WakeLeap-style missions unless paired with another system.
 
-| Factor | iPhone Clock alarm | WakeLeap (Android now, iOS planned) |
+| Factor | iPhone Clock alarm | WakeLeap (Android and iOS) |
 |---|---|---|
 | Vibration | System haptics | WakeLeap vibration control |
 | Dismissal | Tap | WakeLeap Mission |
@@ -303,7 +303,7 @@ Vibrating alarm iPhone users should optimize placement, sound, and morning frict
 
 If you have access to Android, running WakeLeap there today demonstrates the vibrating alarm iPhone experience WakeLeap will replicate: vibration plus independent volume, fade-in, silent mode override, and offline triggering. Cross-read [vibrating alarm app](/blog/vibrating-alarm-app) for step-by-step setup you can map to iOS when WakeLeap ships.
 
-> **Prepare with WakeLeap:** Try the full vibration-plus-mission stack on Android—[download WakeLeap](/download)—and explore [WakeLeap features](/features) while iOS 15+ support is planned.
+> **Prepare with WakeLeap:** Try the full vibration-plus-mission stack on Android—[download WakeLeap](/download)—and explore [WakeLeap features](/features) while iOS 15+ is available.
 
 ## Frequently Asked Questions About Vibrating Alarm iPhone
 
@@ -313,7 +313,7 @@ iPhone alarms are designed to sound even when mute is on; vibration felt varies 
 
 ### Does WakeLeap work as a vibrating alarm iPhone app today?
 
-WakeLeap vibrating alarm iPhone support is planned for iOS 15+; WakeLeap is available now on Android 8.0+ with vibration and missions. WakeLeap is free. Check [download WakeLeap](/download) for current platform availability.
+WakeLeap vibrating alarm iPhone support is on iOS 15+, and WakeLeap is also available on Android 8.0+ with vibration and missions. WakeLeap is free. Check [download WakeLeap](/download) for current platform availability.
 
 ### How do I make iPhone vibration stronger for alarms?
 
@@ -334,7 +334,7 @@ WakeLeap mission alarms address dismissal, while a [vibrating alarm bracelet](/b
       },
       {
         q: "Does WakeLeap work as a vibrating alarm iPhone app today?",
-        a: "WakeLeap vibrating alarm iPhone support is planned for iOS 15+; WakeLeap is available now on Android 8.0+ with vibration and missions. WakeLeap is free. Check download WakeLeap for current platform availability.",
+        a: "WakeLeap vibrating alarm iPhone support is on iOS 15+, and WakeLeap is also available on Android 8.0+ with vibration and missions. WakeLeap is free. Check download WakeLeap for current platform availability.",
       },
       {
         q: "How do I make iPhone vibration stronger for alarms?",
@@ -366,7 +366,7 @@ The [Sleep Foundation](https://www.sleepfoundation.org/excessive-sleepiness/is-i
 
 ## What Makes WakeLeap Effective for Heavy Sleepers?
 
-WakeLeap is effective for heavy sleepers because WakeLeap layers vibration on top of loud, independently controlled audio and refuses silence until a mission ends. WakeLeap triggers within about ±2 seconds and shows missions in about 1 second, reducing the gap where heavy sleepers roll over and ignore cues. WakeLeap offline core alarms keep heavy sleepers covered without network dependence on Android 8.0+ (iOS 15+ planned).
+WakeLeap is effective for heavy sleepers because WakeLeap layers vibration on top of loud, independently controlled audio and refuses silence until a mission ends. WakeLeap triggers within about ±2 seconds and shows missions in about 1 second, reducing the gap where heavy sleepers roll over and ignore cues. WakeLeap offline core alarms keep heavy sleepers covered without network dependence on Android 8.0+ and iOS 15+.
 
 Heavy sleeper WakeLeap configuration often includes:
 
@@ -403,7 +403,7 @@ Heavy sleeper mission selection tips for WakeLeap:
 - **Change missions weekly:** Heavy sleepers habituate fast; swap missions before autopilot returns.
 - **Pair with morning anchors:** After the mission, use [heavy sleeper wake-up](/blog/heavy-sleeper-wake-up) routines like light exposure or water.
 
-Technical heavy sleepers also explore [vibrating alarm app](/blog/vibrating-alarm-app) setup and [vibrating alarm iPhone](/blog/vibrating-alarm-iphone) if they split time between platforms while WakeLeap iOS is planned.
+Technical heavy sleepers also explore [vibrating alarm app](/blog/vibrating-alarm-app) setup and [vibrating alarm iPhone](/blog/vibrating-alarm-iphone) if they split time between platforms while WakeLeap is also on iOS.
 
 ## How Do Heavy Sleepers Build a Week-One Vibrating Alarm Routine?
 
@@ -444,7 +444,7 @@ A [vibrating alarm bracelet](/blog/vibrating-alarm-bracelet) can add wrist cues 
 
 ### Is WakeLeap free for heavy sleepers in 2026?
 
-Yes. WakeLeap is free with vibration, fade-in, independent volume, silent mode override, and all missions. [Download WakeLeap](/download) today on Android; iOS 15+ planned.
+Yes. WakeLeap is free with vibration, fade-in, independent volume, silent mode override, and all missions. [Download WakeLeap](/download) today on Android; iOS 15+.
 `,
     faqs: [
       {
@@ -465,7 +465,7 @@ Yes. WakeLeap is free with vibration, fade-in, independent volume, silent mode o
       },
       {
         q: "Is WakeLeap free for heavy sleepers in 2026?",
-        a: "Yes. WakeLeap is free with vibration, fade-in, independent volume, silent mode override, and all missions. Download WakeLeap today on Android; iOS 15+ planned.",
+        a: "Yes. WakeLeap is free with vibration, fade-in, independent volume, silent mode override, and all missions. Download WakeLeap today on Android; iOS 15+.",
       },
     ],
   },
@@ -485,7 +485,7 @@ Wearable vibration places the cue on your wrist, close to your nervous system, w
 
 ## How Does a Vibrating Alarm Bracelet Compare to WakeLeap?
 
-A vibrating alarm bracelet compares to WakeLeap on cost, friction, and morning behavior. Bracelets add purchase price, battery cycles, and sometimes subscriptions; WakeLeap is free on Android 8.0+ with iOS 15+ planned. Bracelets often stop when you tap or hold the face; WakeLeap continues vibration and alarm audio until you finish Object Hunt, Photo Mission, push-ups, Make Your Bed, or Read a Bible Verse.
+A vibrating alarm bracelet compares to WakeLeap on cost, friction, and morning behavior. Bracelets add purchase price, battery cycles, and sometimes subscriptions; WakeLeap is free on Android 8.0+ and iOS 15+. Bracelets often stop when you tap or hold the face; WakeLeap continues vibration and alarm audio until you finish Object Hunt, Photo Mission, push-ups, Make Your Bed, or Read a Bible Verse.
 
 | Factor | Vibrating alarm bracelet | WakeLeap phone alarm |
 |---|---|---|

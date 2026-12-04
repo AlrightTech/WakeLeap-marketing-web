@@ -129,10 +129,10 @@ export default function Home() {
                 <span className="text-border" aria-hidden="true">·</span>
                 <span className="text-foreground/90">1s mission load</span>
                 <span className="text-border" aria-hidden="true">·</span>
-                <span className="text-foreground/90">Free · all features</span>
+                <span className="text-foreground/90">Free · no subscription · no trial</span>
               </p>
               <div className="mt-8">
-                <StoreBadges size="lg" />
+                <StoreBadges size="lg" location="home_hero" />
               </div>
               <Link
                 href="/features"
@@ -421,7 +421,7 @@ export default function Home() {
               Wake up for real tomorrow morning with WakeLeap.
             </p>
             <div className="mt-8 flex justify-center">
-              <StoreBadges size="lg" className="items-center sm:justify-center" />
+              <StoreBadges size="lg" className="items-center sm:justify-center" location="home_bottom_cta" />
             </div>
           </div>
         </div>

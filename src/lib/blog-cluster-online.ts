@@ -11,7 +11,7 @@ export const onlinePosts: Post[] = [
     author: "WakeLeap Editorial Team",
     content: `## What Is an Online Alarm in 2026?
 
-**Bottom line:** An **online alarm** is a clock that runs in a web browser or on a web page—you set a time, leave the tab active, and the site plays audio when the countdown hits zero. **WakeLeap** by **Dialed Labs Inc.** is not a browser tab alarm; it is a free **mission-based alarm app** on Android 8.0+ (iOS planned) that fires on your phone even when no browser is open, works offline for core alarms, and requires a WakeLeap Mission before silence.
+**Bottom line:** An **online alarm** is a clock that runs in a web browser or on a web page—you set a time, leave the tab active, and the site plays audio when the countdown hits zero. **WakeLeap** by **Dialed Labs Inc.** is not a browser tab alarm; it is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that fires on your phone even when no browser is open, works offline for core alarms, and requires a WakeLeap Mission before silence.
 
 ![Online alarm — browser tab timer vs phone mission app (image placeholder)](/images/placeholder-online-alarm.jpg)
 
@@ -41,7 +41,7 @@ Use this table to decide whether an **online alarm** tab is enough or WakeLeap s
 
 | Factor | Online alarm (browser / website) | WakeLeap mission alarm app |
 |---|---|---|
-| **Where it runs** | Open browser tab or PWA | Native Android app (iOS planned) |
+| **Where it runs** | Open browser tab or PWA | Native Android app (also on iOS) |
 | **Tab must stay open** | Yes, for most sites | No—WakeLeap runs in background |
 | **Works offline** | Usually no (page load required) | Yes—WakeLeap core alarm offline |
 | **Dismissal** | Click stop / close tab | WakeLeap Mission required |
@@ -149,7 +149,7 @@ WakeLeap is free in 2026 with all mission features included, similar to many fre
     author: "WakeLeap Editorial Team",
     content: `## What Is an Online Alarm Clock?
 
-**Bottom line:** An **online alarm clock** is a digital clock interface on a website that lets you set wake-up times in the browser—often with large digits and an alarm tone—without installing an app. **WakeLeap** is a mission-based **alarm clock app** (not a website) that runs on Android 8.0+ (iOS planned), keeps alarms on device, works offline, and stops only after you complete a WakeLeap Mission.
+**Bottom line:** An **online alarm clock** is a digital clock interface on a website that lets you set wake-up times in the browser—often with large digits and an alarm tone—without installing an app. **WakeLeap** is a mission-based **alarm clock app** (not a website) that runs on Android 8.0+ and iOS 15+, keeps alarms on device, works offline, and stops only after you complete a WakeLeap Mission.
 
 ![Online alarm clock — web clock UI on laptop (image placeholder)](/images/placeholder-online-alarm-clock.jpg)
 
@@ -251,7 +251,7 @@ Set the same wake time in WakeLeap tonight, pick one mission, test volume once, 
     author: "WakeLeap Editorial Team",
     content: `## What Is a Browser Alarm Clock?
 
-**Bottom line:** A **browser alarm clock** is any alarm that runs inside Chrome, Safari, Firefox, or Edge while a tab remains open and the browser is allowed to play scheduled audio. **WakeLeap** is not a browser alarm clock; WakeLeap is a native **mission alarm app** on Android 8.0+ (iOS planned) that does not depend on tab lifecycle or browser throttling.
+**Bottom line:** A **browser alarm clock** is any alarm that runs inside Chrome, Safari, Firefox, or Edge while a tab remains open and the browser is allowed to play scheduled audio. **WakeLeap** is not a browser alarm clock; WakeLeap is a native **mission alarm app** on Android 8.0+ and iOS 15+ that does not depend on tab lifecycle or browser throttling.
 
 ![Browser alarm clock — Chrome tab timer warning (image placeholder)](/images/placeholder-browser-alarm-clock.jpg)
 
