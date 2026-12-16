@@ -128,6 +128,9 @@ WakeLeap costs $0 in 2026. Extra loud alarm clock hardware often runs $40–$100
   },
   {
     slug: "alarm-clock-for-deaf-people",
+    seoTitle: "Alarm Clock for Deaf People: Bed Shakers, Strobes & Apps",
+    seoDescription:
+      "How alarm clocks for deaf and hard-of-hearing people work without sound: bed shakers, strobe lights and phone vibration compared, and when to use each.",
     title:
       "Alarm Clock for Deaf People: Vibration, Light, and WakeLeap Mission Options",
     description:

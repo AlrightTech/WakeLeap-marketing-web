@@ -7,6 +7,7 @@ export default function Section({
   eyebrow,
   title,
   subtitle,
+  level = 2,
 }: {
   children: ReactNode;
   className?: string;
@@ -14,7 +15,10 @@ export default function Section({
   eyebrow?: string;
   title?: string;
   subtitle?: string;
+  /** Heading level for the title: 1 on pages where it is the page's main heading. */
+  level?: 1 | 2;
 }) {
+  const Heading = level === 1 ? "h1" : "h2";
   return (
     <section id={id} className={`relative py-16 md:py-24 ${className}`}>
       <div className="container-x relative z-[1]">
@@ -27,9 +31,9 @@ export default function Section({
               </p>
             )}
             {title && (
-              <h2 className="mt-3 text-3xl md:text-4xl font-bold tracking-tight">
+              <Heading className="mt-3 text-3xl md:text-4xl font-bold tracking-tight">
                 {title}
-              </h2>
+              </Heading>
             )}
             {subtitle && (
               <p className="mt-4 text-lg text-muted leading-relaxed">{subtitle}</p>

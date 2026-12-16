@@ -6,7 +6,8 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/blog/top-alarm-clocks",
-        destination: "/blog/best-alarm-clock-app",
+        // Its traffic is "what is the best alarm clock" (hardware intent), so it goes to the buying guide.
+        destination: "/blog/best-alarm-clock",
         permanent: true,
       },
     ];

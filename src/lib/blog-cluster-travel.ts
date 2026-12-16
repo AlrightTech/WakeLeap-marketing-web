@@ -146,6 +146,9 @@ WakeLeap runs on Android 8.0+ and iOS 15+. iOS 15+ is also supported. Android tr
   },
   {
     slug: "best-travel-alarm-clock",
+    seoTitle: "Best Travel Alarm Clock 2026: Hardware vs Phone Apps",
+    seoDescription:
+      "Compare foldable and digital travel alarm clocks with offline phone alarms, when hardware still wins, and a simple setup for flights and hotel stays.",
     title: "Best Travel Alarm Clock: 2026 Picks — Hardware vs WakeLeap",
     description:
       "Find the best travel alarm clock in 2026: compare foldable hardware, digital travel clocks, and WakeLeap—the free offline mission alarm app for flights and hotels.",

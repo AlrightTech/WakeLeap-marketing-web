@@ -2,9 +2,9 @@ export type Post = {
   slug: string;
   title: string;
   description: string;
-  /** Derived in normalizePost: <title> text, kept within ~48 chars. */
+  /** <title> text (without the brand). Set by hand to override; else derived in normalizePost. */
   seoTitle?: string;
-  /** Derived in normalizePost: meta description, kept within 155 chars. */
+  /** Meta description. Set by hand to override; else derived in normalizePost (≤158 chars). */
   seoDescription?: string;
   datePublished: string;
   dateModified: string;
@@ -13,6 +13,7 @@ export type Post = {
   faqs: { q: string; a: string }[];
 };
 
+import { getCmsPosts } from "./cms-blog";
 import { missionPosts } from "./blog-cluster-mission";
 import { snoozePosts } from "./blog-cluster-snooze";
 import { routinePosts } from "./blog-cluster-routine";
@@ -81,40 +82,73 @@ export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);
 }
 
-const SEO_TITLE_MAX = 48;
-const SEO_DESC_MAX = 155;
+// Google shows ~60 characters of a title; " — WakeLeap" is appended after this and may be cut.
+const SEO_TITLE_MAX = 60;
+const SEO_DESC_MAX = 158;
+// Words a shortened title must never end on ("Hardware, Apps, and").
+const DANGLING = /\s+(and|or|for|to|the|a|an|of|in|on|with|by|vs\.?|&|—|–|-)$/i;
 
-/** Shorten a title for <title> tags. The on-page H1 keeps the full title. */
+/** Shorten a title for <title> tags without leaving a fragment. The on-page H1 keeps the full title. */
 export function toSeoTitle(title: string): string {
-  if (title.length <= SEO_TITLE_MAX) return title;
-  const prefix = title.split(/[:—–]/)[0].trim();
-  if (prefix.length >= 25 && prefix.length <= SEO_TITLE_MAX) return prefix;
+  const t = title.trim();
+  if (t.length <= SEO_TITLE_MAX) return t;
+  // A complete leading clause ("Best Alarm Clock in 2026") beats a chopped long title.
+  const prefix = t.split(/\s*[:—–|]\s*/)[0].trim();
+  if (prefix.length >= 20 && prefix.length <= SEO_TITLE_MAX) return prefix;
   let out = "";
-  for (const word of title.split(/\s+/)) {
+  for (const word of t.split(/\s+/)) {
     const next = out ? `${out} ${word}` : word;
     if (next.length > SEO_TITLE_MAX) break;
     out = next;
   }
+  out = out.replace(/[,;:]+$/, "");
+  while (DANGLING.test(out)) out = out.replace(DANGLING, "").replace(/[,;:]+$/, "");
   return out;
 }
 
-/** Cut a description at the last sentence end that fits, else the last word. */
+/** Keep whole sentences that fit; otherwise cut at a word and show an ellipsis, never a fake full stop. */
 export function toSeoDescription(desc: string): string {
   const d = desc.trim();
   if (d.length <= SEO_DESC_MAX) return d;
   const window = d.slice(0, SEO_DESC_MAX + 1);
   const sentence = Math.max(window.lastIndexOf(". "), window.lastIndexOf("! "), window.lastIndexOf("? "));
-  if (sentence >= 80) return window.slice(0, sentence + 1).trim();
-  const cut = d.slice(0, SEO_DESC_MAX - 1).lastIndexOf(" ");
-  return d.slice(0, cut).replace(/[,;:\-–—]+$/, "").trim() + ".";
+  if (sentence >= 90) return window.slice(0, sentence + 1).trim();
+  let out = d.slice(0, d.slice(0, SEO_DESC_MAX).lastIndexOf(" ")).replace(/[,;:\-–—]+$/, "");
+  while (DANGLING.test(out)) out = out.replace(DANGLING, "").replace(/[,;:]+$/, "");
+  return `${out}…`;
 }
 
+/** Hand-written overrides on a post (seoTitle/seoDescription) win over the derived ones. */
 function normalizePost(p: Post): Post {
   return {
     ...p,
-    seoTitle: toSeoTitle(p.title),
-    seoDescription: toSeoDescription(p.description),
+    seoTitle: p.seoTitle ?? toSeoTitle(p.title),
+    seoDescription: p.seoDescription ?? toSeoDescription(p.description),
   };
 }
 
 export const posts: Post[] = rawPosts.map(normalizePost);
+
+/** CMS posts whose slug is not already a static post (static wins), newest first. */
+export async function getExtraCmsPosts(): Promise<Post[]> {
+  const staticSlugs = new Set(posts.map((p) => p.slug));
+  const cms = await getCmsPosts();
+  return cms
+    .filter((p) => !staticSlugs.has(p.slug))
+    .map(normalizePost)
+    .sort((a, b) => b.datePublished.localeCompare(a.datePublished));
+}
+
+/** Static posts plus CMS posts, newest first (stable, so static order holds within a date). */
+export async function getAllPosts(): Promise<Post[]> {
+  const extra = await getExtraCmsPosts();
+  return [...posts, ...extra].sort((a, b) => b.datePublished.localeCompare(a.datePublished));
+}
+
+/** Static post, else the CMS post with this slug. */
+export async function getPostWithCms(slug: string): Promise<Post | undefined> {
+  const local = getPost(slug);
+  if (local) return local;
+  const extra = await getExtraCmsPosts();
+  return extra.find((p) => p.slug === slug);
+}

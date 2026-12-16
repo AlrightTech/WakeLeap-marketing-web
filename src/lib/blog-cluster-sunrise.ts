@@ -378,6 +378,9 @@ Wake up light emphasizes therapy-style dawn; light alarm clock is the broader pr
   },
   {
     slug: "best-sunrise-alarm-clock",
+    seoTitle: "Best Sunrise Alarm Clock 2026: Picks by Budget",
+    seoDescription:
+      "Compare sunrise alarm clocks by budget tier, light and sound backup, the shopping mistakes to avoid, and what to pair with one if you are a snoozer.",
     title: "Best Sunrise Alarm Clock in 2026: Hatch, Philips, Lumie, and WakeLeap",
     description:
       "The best sunrise alarm clock in 2026 may be hardware, a phone stack, or both. Compare top dawn lamps with free WakeLeap mission alarms for circadian cues plus out-of-bed action.",

@@ -230,6 +230,9 @@ WakeLeap is free with all features in 2026. An Echo is separate hardware for a s
   },
   {
     slug: "best-smart-alarm-clock",
+    seoTitle: "Best Smart Alarm Clock 2026: Picks by Wake-Up Style",
+    seoDescription:
+      "Smart speaker, sunrise clock or phone app? The best smart alarm clock for snoozers, the best one that is not a speaker, and when a speaker still wins.",
     title: "Best Smart Alarm Clock: 2026 Picks by Wake-Up Style",
     description:
       "Compare the best smart alarm clock options in 2026—smart speakers, phone apps, sunrise clocks, and WakeLeap mission alarms—for snoozers, heavy sleepers, and early risers.",
@@ -335,6 +338,9 @@ You can spend $0 on WakeLeap with all features included. Smart speaker hardware 
   },
   {
     slug: "google-home-alarm-clock",
+    seoTitle: "Google Home Alarm Clock: Strengths, Limits & Routines",
+    seoDescription:
+      "What Google Home alarms do well, why a voice stop makes snoozing too easy, and how to pair a Google Home morning routine with an alarm you cannot ignore.",
     title: "Google Home Alarm Clock: Routines, Voice Stop, and WakeLeap",
     description:
       "How Google Home alarm clock features work in 2026, why Assistant voice dismiss is risky for snoozers, and how WakeLeap mission alarms add friction without Google integration.",

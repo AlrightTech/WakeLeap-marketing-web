@@ -83,3 +83,8 @@
 - Alarm scheduler survives device restarts.
 - Streak counter tracks consecutive successful mission completions.
 - Supports independent alarm volume, gradual fade-in, vibration, and silent mode override.
+
+## For AI agents
+
+- Markdown pages: request `https://wakeleap.com/`, `https://wakeleap.com/blog` or `https://wakeleap.com/blog/<slug>` with the header `Accept: text/markdown` to get clean markdown instead of HTML. The same works for `https://wakeleap.com/features`, `https://wakeleap.com/features/<slug>`, `https://wakeleap.com/compare` and `https://wakeleap.com/compare/<slug>`.
+- Search: `GET https://wakeleap.com/api/search?q=<terms>&limit=10` returns JSON results (title, type, description, url, date) across blog posts, features and comparisons. Free, no key, CORS enabled.

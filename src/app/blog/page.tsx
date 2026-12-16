@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
-import { posts } from "@/lib/blog";
+import { getAllPosts } from "@/lib/blog";
 import Section from "@/components/Section";
 
 const PAGE_SIZE = 18;
@@ -20,6 +20,7 @@ type BlogHubProps = {
 
 export default async function BlogHub({ searchParams }: BlogHubProps) {
   const { page: pageParam } = await searchParams;
+  const posts = await getAllPosts();
   const requested = Math.max(1, parseInt(pageParam ?? "1", 10) || 1);
   const totalPages = Math.max(1, Math.ceil(posts.length / PAGE_SIZE));
   const page = Math.min(requested, totalPages);
@@ -27,6 +28,7 @@ export default async function BlogHub({ searchParams }: BlogHubProps) {
 
   return (
     <Section
+      level={1}
       eyebrow="Blog"
       title="WakeLeap blog: wake up better"
       subtitle="Practical articles on snoozing, morning routines, and mission-based alarms."

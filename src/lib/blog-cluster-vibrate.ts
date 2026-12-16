@@ -114,6 +114,9 @@ WakeLeap is free. All WakeLeap features—including vibration, independent volum
   },
   {
     slug: "vibrating-alarm-app",
+    seoTitle: "Vibrating Alarm App: Settings That Actually Wake You",
+    seoDescription:
+      "Set up a vibrating alarm app that wakes you: vibration, volume and silent-mode settings, when to add loud sound, and who benefits most.",
     title: "Vibrating Alarm App: Best Phone Settings and WakeLeap Missions",
     description:
       "A vibrating alarm app adds touch-based wake-ups to your phone. Learn how WakeLeap combines vibration, volume, silent mode override, and missions with comparisons and FAQ.",
@@ -238,6 +241,9 @@ Yes. WakeLeap is free in 2026 with vibration, fade-in, independent volume, silen
   },
   {
     slug: "vibrating-alarm-iphone",
+    seoTitle: "Vibrating Alarm on iPhone: Focus & Silent Mode Settings",
+    seoDescription:
+      "Make your iPhone alarm vibrate reliably: which Focus, Silent and Do Not Disturb settings affect it, the mistakes to avoid, and backup options.",
     title: "Vibrating Alarm iPhone: Focus, Vibration, and WakeLeap on iOS",
     description:
       "Vibrating alarm iPhone settings interact with Focus and Do Not Disturb. Learn how Apple handles vibration, how WakeLeap will support iOS 15+, and what to do on Android today.",

@@ -125,6 +125,9 @@ To make an alarm sound more effective, combine a clear WakeLeap alarm sound with
   },
   {
     slug: "alarm-volume-settings",
+    seoTitle: "Alarm Volume Too Low? iPhone & Android Settings (2026)",
+    seoDescription:
+      "Fix a quiet alarm on iPhone or Android: where alarm volume lives, how silent mode affects it, a comparison table and advanced troubleshooting.",
     title: "Alarm Volume Settings: Make It Loud Enough",
     description:
       "Learn how to fix alarm volume settings in 2026. This WakeLeap guide covers iPhone and Android alarm volume, independent alarm volume, silent mode, and troubleshooting steps.",

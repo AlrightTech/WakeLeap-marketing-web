@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { buildMetadata, JsonLd, articleSchema, faqPageSchema } from "@/lib/seo";
-import { posts, getPost } from "@/lib/blog";
+import { posts, getExtraCmsPosts, getPostWithCms } from "@/lib/blog";
 import Section from "@/components/Section";
 import FAQ from "@/components/FAQ";
 import BlogCta from "@/components/BlogCta";
@@ -11,8 +11,10 @@ import StickyDownloadBar from "@/components/StickyDownloadBar";
 
 export const instant = false;
 
-export function generateStaticParams() {
-  return posts.map((p) => ({ slug: p.slug }));
+// Static slugs plus CMS slugs; other slugs still render on demand (CMS posts published later).
+export async function generateStaticParams() {
+  const cms = await getExtraCmsPosts();
+  return [...posts, ...cms].map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({
@@ -21,7 +23,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const p = getPost(slug);
+  const p = await getPostWithCms(slug);
   if (!p) return {};
   // seoTitle/seoDescription are normalized in lib/blog.ts to fit search snippets.
   return buildMetadata({
@@ -85,7 +87,7 @@ export default async function BlogPost({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const p = getPost(slug);
+  const p = await getPostWithCms(slug);
   if (!p) notFound();
 
   const body = Array.isArray(p.content) ? p.content.join("\n\n") : p.content;
@@ -116,7 +118,7 @@ export default async function BlogPost({
           ...(p.faqs?.length ? [faqPageSchema(p.faqs)] : []),
         ]}
       />
-      <Section eyebrow="Blog" title={p.title}>
+      <Section eyebrow="Blog" title={p.title} level={1}>
         <p className="text-sm text-muted">
           {p.datePublished} ·{" "}
           <Link href="/editors" className="text-accent underline underline-offset-2">

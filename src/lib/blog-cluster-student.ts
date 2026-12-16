@@ -310,6 +310,9 @@ The pillar [morning routine for students](/blog/morning-routine-for-students) ex
   },
   {
     slug: "5am-morning-routine-for-students",
+    seoTitle: "5am Morning Routine for Students: Sample Schedule",
+    seoDescription:
+      "A realistic 5am morning routine for students: the sleep math, a sample schedule, how to shift your wake time gradually, and who should skip 5am.",
     title: "5am Morning Routine for Students: When Early Class Demands It",
     description:
       "A realistic 5am morning routine for students in 2026—sleep math for teens and young adults, a sample schedule, and WakeLeap missions that beat snooze before sunrise classes.",

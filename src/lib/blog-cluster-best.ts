@@ -3,6 +3,9 @@ import type { Post } from "@/lib/blog";
 export const bestPosts: Post[] = [
   {
     slug: "best-alarm-clock",
+    seoTitle: "Best Alarm Clock 2026: How to Choose the Right Type",
+    seoDescription:
+      "Hardware clock, phone app or mission alarm? Compare all three on wake method, snooze control, reliability and cost, and pick the one that fits how you sleep.",
     title: "Best Alarm Clock in 2026: Hardware, Apps, and Mission Alarms Compared",
     description:
       "A 2026 buying guide to the best alarm clock options—tabletop clocks, phone apps, and mission alarms—with a fair comparison table and when WakeLeap wins on snooze and habits.",
@@ -121,6 +124,9 @@ The best alarm clock for heavy sleepers combines loud or attention-grabbing audi
   },
   {
     slug: "best-alarm-clock-for-heavy-sleepers",
+    seoTitle: "Best Alarm Clock for Heavy Sleepers (2026): What Works",
+    seoDescription:
+      "Loud is not enough for heavy sleepers. See why, which hardware still helps (shakers, vibration), and the setup that gets you up on the first alarm.",
     title: "Best Alarm Clock for Heavy Sleepers in 2026",
     description:
       "Find the best alarm clock for heavy sleepers in 2026 with fair comparisons of loud hardware, vibrating clocks, and WakeLeap mission alarms that stop unconscious dismissal.",
@@ -345,6 +351,9 @@ Start with the [good alarm clock](/blog/good-alarm-clock) checklist for minimum 
   },
   {
     slug: "good-alarm-clock",
+    seoTitle: "What Makes a Good Alarm Clock? A 2026 Buyer's Checklist",
+    seoDescription:
+      "The features that make a good alarm clock (reliability, dismissal design, snooze policy, value), with a checklist and an apps vs hardware comparison.",
     title: "What Makes a Good Alarm Clock? A 2026 Buyer's Checklist",
     description:
       "Learn what makes a good alarm clock in 2026—reliability, dismissal design, snooze policy, and value—with a checklist and why WakeLeap excels when habits matter.",

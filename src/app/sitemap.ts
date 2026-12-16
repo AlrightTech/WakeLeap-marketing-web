@@ -1,12 +1,13 @@
 import type { MetadataRoute } from "next";
 import { features } from "@/lib/features";
 import { comparisons } from "@/lib/compare";
-import { posts } from "@/lib/blog";
+import { getAllPosts } from "@/lib/blog";
 
 /** Hardcoded canonical — live Contabo domain (wakeleap.app has no DNS). */
 const BASE_URL = "https://wakeleap.com";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const posts = await getAllPosts();
   const now = new Date();
 
   const staticPaths = [
