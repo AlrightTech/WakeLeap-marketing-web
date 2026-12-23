@@ -7,7 +7,7 @@ export const circadianPosts: Post[] = [
     description:
       "A circadian rhythm alarm clock helps you choose when to wake based on sleep biology. Learn how timing works with WakeLeap fade-in and missions so you stay up after the alarm.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Circadian Rhythm Alarm Clock?
 
@@ -15,7 +15,7 @@ A circadian rhythm alarm clock is an alarm approach that aligns your wake time w
 
 Your circadian rhythm is the roughly 24-hour cycle that regulates sleep, alertness, and hormone release. The [Sleep Foundation circadian rhythm overview](https://www.sleepfoundation.org/circadian-rhythm) explains that light, schedule, and habits strongly influence when you feel sleepy and when you feel alert. A circadian rhythm alarm clock respects that biology by scheduling wake-ups near natural alertness windows, not only when your calendar demands it.
 
-WakeLeap fits on the **how you stay up** side of the equation. You pick the wake time that matches your rhythm and goals; WakeLeap triggers within about ±2 seconds, ramps volume with fade-in, and keeps the WakeLeap alarm active until you complete a WakeLeap Mission. That combination addresses [sleep inertia](/blog/sleep-inertia), which the Sleep Foundation notes can dull thinking for 15 to 60 minutes after waking.
+WakeLeap fits on the **how you stay up** side of the equation. You pick the wake time that matches your rhythm and goals; WakeLeap rings at the time you set, ramps volume with fade-in, and keeps the WakeLeap alarm active until you complete a WakeLeap Mission. That combination addresses [sleep inertia](/blog/sleep-inertia), which the Sleep Foundation notes can dull thinking for 15 to 60 minutes after waking.
 
 ## How Does Circadian Timing Choose WHEN You Wake?
 
@@ -46,7 +46,7 @@ WakeLeap is not a replacement for medical sleep care. If you suspect a sleep dis
 
 ## How Should You Set a Circadian-Friendly Wake Time With WakeLeap?
 
-You should set a circadian-friendly WakeLeap wake time by working backward from a realistic bedtime, keeping the same wake time on workdays, and limiting large weekend shifts. WakeLeap stores alarms on device, runs core WakeLeap features offline, and loads the mission screen in about 1 second so the WakeLeap circadian plan executes reliably at the hour you commit to.
+You should set a circadian-friendly WakeLeap wake time by working backward from a realistic bedtime, keeping the same wake time on workdays, and limiting large weekend shifts. WakeLeap stores alarms on device, runs core WakeLeap features offline, and opens the challenge right away so the WakeLeap circadian plan executes reliably at the hour you commit to.
 
 ### How many hours of sleep do you need before the alarm?
 
@@ -90,7 +90,7 @@ WakeLeap fade-in ramps alarm volume instead of starting at full blast, which can
 
 ### Is WakeLeap free for circadian-style wake-up setups?
 
-WakeLeap is free to use with missions, fade-in, and configurable alarms in 2026. [Download WakeLeap](/download) and set a repeating alarm that matches your target circadian wake time.
+WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. [Download WakeLeap](/download) and set a repeating alarm that matches your target circadian wake time.
 `,
     faqs: [
       {
@@ -111,7 +111,7 @@ WakeLeap is free to use with missions, fade-in, and configurable alarms in 2026.
       },
       {
         q: "Is WakeLeap free for circadian-style wake-up setups?",
-        a: "WakeLeap is free to use with missions, fade-in, and configurable alarms in 2026. Download WakeLeap and set a repeating alarm that matches your target circadian wake time.",
+        a: "WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. Download WakeLeap and set a repeating alarm that matches your target circadian wake time.",
       },
     ],
   },
@@ -121,7 +121,7 @@ WakeLeap is free to use with missions, fade-in, and configurable alarms in 2026.
     description:
       "A sleep cycle alarm clock aims to wake you between cycles. See how cycle timing picks WHEN, and how WakeLeap fade-in and missions handle HOW you stay up—without sleep stage tracking.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Sleep Cycle Alarm Clock?
 
@@ -157,7 +157,7 @@ Choosing a sleep cycle alarm clock approach means comparing **who picks the minu
 | Wearable smart alarm | Watch or ring | Often yes | Varies | Same WakeLeap pairing |
 | WakeLeap alone | User sets exact time | No | Mission required | Full HOW layer |
 
-WakeLeap does not compete with cycle trackers on stage data. WakeLeap wins on **not falling back asleep**. Users who like cycle estimates can keep their existing app, set WakeLeap to the chosen minute, and enable WakeLeap fade-in for a softer onset before the mission screen loads in about 1 second.
+WakeLeap does not compete with cycle trackers on stage data. WakeLeap wins on **not falling back asleep**. Users who like cycle estimates can keep their existing app, set WakeLeap to the chosen minute, and enable WakeLeap fade-in for a softer onset before the mission screen opens right away.
 
 ## How to Pair a Cycle Window With WakeLeap Missions
 
@@ -246,7 +246,7 @@ Pick tomorrow's wake minute, enable WakeLeap fade-in, choose a movement mission,
     description:
       "Compare sleep cycle alarm apps that estimate wake windows with WakeLeap missions and fade-in. WakeLeap does not track stages—it helps you stay up at the time you pick.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Sleep Cycle Alarm App?
 
@@ -254,7 +254,7 @@ A sleep cycle alarm app is a mobile application that estimates lighter sleep pha
 
 Popular cycle apps use phone microphones, accelerometers, or linked wearables to guess sleep depth. The [Sleep Foundation](https://www.sleepfoundation.org/circadian-rhythm) emphasizes that consistent schedules and adequate duration matter as much as clever timing. CDC sleep guidance likewise prioritizes at least 7 hours for most adults. An app can optimize the last few minutes, but it cannot replace sleep length or mission-based follow-through.
 
-WakeLeap triggers within about ±2 seconds of your set time, supports fade-in volume, and presents missions in about 1 second. Users who rely on a dedicated cycle tracker can mirror the final alarm time in WakeLeap so dismiss behavior stays strict even if the tracker allows easy snooze.
+WakeLeap rings at the time you set, supports fade-in volume, and presents missions right away. Users who rely on a dedicated cycle tracker can mirror the final alarm time in WakeLeap so dismiss behavior stays strict even if the tracker allows easy snooze.
 
 ## How Sleep Cycle Alarm Apps Pick a Wake Window
 
@@ -282,7 +282,7 @@ Compare what cycle apps typically offer versus what WakeLeap adds so you build a
 | Wake window | Flexible end time | Exact user-set time |
 | Fade-in or gentle start | Varies | WakeLeap fade-in available |
 | Dismissal | Tap, swipe, or shake | WakeLeap Mission required |
-| Snooze control | Varies | Configurable or off in WakeLeap |
+| Snooze control | Varies | Off by default, limits with Premium |
 | Offline alarm | Varies | WakeLeap core alarm offline |
 | Stay-awake design | Usually low | High via missions |
 
@@ -496,7 +496,7 @@ You can, but estimates may be noisy if your schedule is irregular. Many night ow
     description:
       "A gentle alarm clock eases you awake with light or rising volume. Compare sunrise lamps with WakeLeap fade-in plus missions—and learn why gentleness still needs a stay-awake plan.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Gentle Alarm Clock?
 
@@ -524,7 +524,7 @@ Many users combine both: a lamp for light-based gentleness and WakeLeap for audi
 
 ## How WakeLeap Fade-In Works With Missions
 
-WakeLeap fade-in works with missions by ramping alarm volume from low to your set maximum, then presenting the mission screen quickly so you engage before autopilot snooze wins. WakeLeap triggers within about ±2 seconds of the scheduled time and loads missions in about 1 second.
+WakeLeap fade-in works with missions by ramping alarm volume from low to your set maximum, then presenting the mission screen quickly so you engage before autopilot snooze wins. WakeLeap rings at the time you set and opens the challenge right away.
 
 ### Is fade-in enough for heavy sleepers?
 
@@ -602,7 +602,7 @@ WakeLeap does not track sleep stages. WakeLeap gentle waking is fade-in plus use
 
 ### How does WakeLeap compare to phone default gradual alarms?
 
-Default gradual alarms often still allow instant dismiss. WakeLeap adds mission friction and configurable snooze behavior. See [wake up early](/blog/wake-up-early) for full routine context.
+Default gradual alarms often still allow instant dismiss. WakeLeap adds mission friction and optional snooze in Premium behavior. See [wake up early](/blog/wake-up-early) for full routine context.
 `,
     faqs: [
       {
@@ -623,7 +623,7 @@ Default gradual alarms often still allow instant dismiss. WakeLeap adds mission 
       },
       {
         q: "How does WakeLeap compare to phone default gradual alarms?",
-        a: "Default gradual alarms often still allow instant dismiss. WakeLeap adds mission friction and configurable snooze behavior. See wake up early guidance for full routine context.",
+        a: "Default gradual alarms often still allow instant dismiss. WakeLeap adds mission friction and optional snooze in Premium behavior. See wake up early guidance for full routine context.",
       },
     ],
   },

@@ -13,7 +13,9 @@ import {
   APP_STORE_URL,
   MIN_ANDROID,
   MIN_IOS,
+  PREMIUM,
 } from "@/lib/site";
+import { challenges } from "@/lib/challenges";
 
 /** Rewrite root-relative markdown links and images (`](/path`) to absolute URLs on the site. */
 export function absolutizeLinks(md: string): string {
@@ -52,7 +54,7 @@ export function blogIndexToMarkdown(posts: Post[]): string {
 }
 
 export function homeToMarkdown(features: Feature[]): string {
-  const missions = features.map((f) => `- [${f.title}](${SITE_URL}/features/${f.slug}): ${f.description}`);
+  const missions = features.map((f) => `- [${f.title}](${SITE_URL}/features/${f.slug}) (${f.premium ? "Premium" : "free"}): ${f.description}`);
   return (
     `# ${SITE_NAME}: ${SITE_TAGLINE}\n\n` +
     `> ${SITE_DESCRIPTION}\n\n` +
@@ -60,7 +62,10 @@ export function homeToMarkdown(features: Feature[]): string {
     `## Key facts\n\n` +
     `- Developer: ${DEVELOPER}\n` +
     `- Android: ${MIN_ANDROID}. Google Play listing: ${PLAY_STORE_LISTING_NAME}\n` +
-    `- iOS: ${MIN_IOS}. App Store listing: ${APP_STORE_LISTING_NAME}\n\n` +
+    `- iOS: ${MIN_IOS}. App Store listing: ${APP_STORE_LISTING_NAME}\n` +
+    `- Price: free, no ads. Optional Premium in the US: ${PREMIUM.yearly}/year with a ${PREMIUM.trialDays}-day free trial, or ${PREMIUM.monthly}/month\n` +
+    `- Privacy: no account; photos are checked on the phone and never uploaded\n\n` +
+    `## Challenges\n\n${challenges.map((c) => `- ${c.name} (${c.premium ? "Premium" : "free"}): ${c.desc}`).join("\n")}\n\n` +
     `## Features\n\n${missions.join("\n")}\n\n` +
     `## Links\n\n` +
     `- Blog: ${SITE_URL}/blog\n` +
@@ -75,7 +80,7 @@ export function homeToMarkdown(features: Feature[]): string {
 }
 
 export function featuresIndexToMarkdown(features: Feature[]): string {
-  const lines = features.map((f) => `- [${f.title}](${SITE_URL}/features/${f.slug}): ${f.description}`);
+  const lines = features.map((f) => `- [${f.title}](${SITE_URL}/features/${f.slug}) (${f.premium ? "Premium" : "free"}): ${f.description}`);
   return `# ${SITE_NAME} Features\n\nURL: ${SITE_URL}/features\n\n${lines.join("\n")}\n`;
 }
 

@@ -7,7 +7,7 @@ export const studentPosts: Post[] = [
     description:
       "Build a morning routine for students in 2026 with realistic wake times, templates for late nights and early classes, and WakeLeap missions that stop snoozing. No grade promises.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Morning Routine for Students?
 
@@ -20,9 +20,9 @@ A morning routine for students is not about copying a productivity influencer; i
 
 ## Why Do Student Mornings Fail So Often?
 
-Student mornings fail when snooze culture, shifting class times, and sleep debt turn the alarm into a negotiation. A morning routine for students breaks down at step one: getting out of bed. WakeLeap addresses that step by loading the mission screen in about 1 second and triggering within roughly ±2 seconds of the set time, so the morning routine for students begins when class actually starts—not when you finally stop tapping snooze.
+Student mornings fail when snooze culture, shifting class times, and sleep debt turn the alarm into a negotiation. A morning routine for students breaks down at step one: getting out of bed. WakeLeap addresses that step by opening the challenge as soon as the alarm rings, so the morning routine for students begins when class actually starts—not when you finally stop tapping snooze.
 
-The [CDC sleep resources](https://www.cdc.gov/sleep/about/index.html) emphasize regular sleep and wake schedules for health. Campus life pushes the opposite: all-nighters, weekend sleep-ins, and 8:00 AM seminars. WakeLeap supports a morning routine for students with configurable snooze limits (or snooze disabled), five mission types, and a streak counter so consistency is visible. WakeLeap is free to use—all features included, no subscription.
+The [CDC sleep resources](https://www.cdc.gov/sleep/about/index.html) emphasize regular sleep and wake schedules for health. Campus life pushes the opposite: all-nighters, weekend sleep-ins, and 8:00 AM seminars. WakeLeap supports a morning routine for students with snooze that is off by default, 14 wake-up challenges, and a streak counter so consistency is visible. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 
 **Why student wake-ups slip:**
 - **Late-night work:** Assignments and screens push bedtime past a realistic wake window.
@@ -57,13 +57,13 @@ The table below compares a typical snooze-heavy student morning with a WakeLeap-
 | Element | Snooze-heavy student morning | Morning routine for students + WakeLeap |
 |---|---|---|
 | Wake trigger | Tap dismiss, repeat snooze | WakeLeap Mission required before alarm stops |
-| Time to upright | 15–45 min lost in bed | Mission starts in ~1 second after alarm |
+| Time to upright | 15–45 min lost in bed | Mission starts with the alarm |
 | Consistency | Different every day | WakeLeap streak tracks wake missions |
 | Class risk | Late or rushed | Fixed anchor wake time across weekdays |
 | Internet needed | Varies | WakeLeap core alarm works offline |
-| Cost | Free alarm app, costly lateness | WakeLeap free—all mission types included |
+| Cost | Free alarm app, costly lateness | Free, optional Premium |
 
-WakeLeap offers Object Hunt, Physical Exercise (push-ups with manual confirmation at launch), Photo Mission, Make Your Bed, and Read a Bible Verse. Choose the mission that gets you out of bed, not the one that sounds impressive.
+WakeLeap offers Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse. Choose the mission that gets you out of bed, not the one that sounds impressive.
 
 
 ## What Sleep Targets Should Students Use?
@@ -89,7 +89,7 @@ WakeLeap fits a student morning routine as the first completed task of the day�
 - **Snooze control:** Limit or disable snooze when snooze culture owns your semester.
 - **Offline reliability:** Dorms with spotty Wi‑Fi still get alarms and Mission validation on device.
 - **Streak counter:** Track wake missions, not GPA—WakeLeap does not claim academic outcomes.
-- **Free access:** All five missions included on Android 8.0+ and iOS 15+.
+- **Free access:** WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.
 
 Explore [WakeLeap features](/features) or go straight to [download WakeLeap](/download) to set tomorrow’s class alarm.
 
@@ -124,7 +124,7 @@ Object Hunt or Photo Mission in another room often works for heavy-sleeping stud
 
 ### Is WakeLeap free for students?
 
-WakeLeap is free to use, with all features included—no subscription or trial. WakeLeap supports Android 8.0+ and iOS 15+. [Download WakeLeap](/download) to try it before your next early class.
+The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. WakeLeap supports Android 8.0+ and iOS 15+. [Download WakeLeap](/download) to try it before your next early class.
 `,
     faqs: [
       {
@@ -145,7 +145,7 @@ WakeLeap is free to use, with all features included—no subscription or trial. 
       },
       {
         q: "Is WakeLeap free for students?",
-        a: "WakeLeap is free to use, with all features included—no subscription or trial. WakeLeap supports Android 8.0+ and iOS 15+. Download WakeLeap to try it before your next early class.",
+        a: "WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. WakeLeap supports Android 8.0+ and iOS 15+. Download WakeLeap to try it before your next early class.",
       },
     ],
   },
@@ -317,7 +317,7 @@ The pillar [morning routine for students](/blog/morning-routine-for-students) ex
     description:
       "A realistic 5am morning routine for students in 2026—sleep math for teens and young adults, a sample schedule, and WakeLeap missions that beat snooze before sunrise classes.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## Is a 5am Morning Routine for Students Realistic?
 
@@ -356,7 +356,7 @@ This sample 5am morning routine for students assumes practice at 6:30 AM or a lo
 | 6:30 AM | Class / practice arrival | Buffer built in |
 
 **5am morning routine for students priorities:**
-- **Mission before thought:** WakeLeap triggers within ~±2 seconds; mission UI in ~1 second.
+- **Mission before thought:** WakeLeap rings at the time you set; the challenge opens right away.
 - **No grade promises:** WakeLeap tracks wake streaks, not GPA.
 - **Offline OK:** WakeLeap alarms and missions work without internet on Android 8.0+ and iOS 15+.
 
@@ -398,7 +398,7 @@ Copy more hour-by-hour ideas from [morning routine examples](/blog/morning-routi
 Skip a 5am morning routine for students if you cannot protect teen sleep windows or you only need to wake at 6:30 AM for class. Use the pillar guide and examples instead. If attention or initiation is the bottleneck—not the hour—read [ADHD morning routine](/blog/adhd-morning-routine) for external structure; WakeLeap remains wake-up support only.
 
 **WakeLeap on 5am mornings:**
-- **Free:** All missions, no subscription.
+- **Free:** WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.
 - **Streak:** Counts consecutive wake missions.
 - **Missions:** Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, Read a Bible Verse.
 - **Platform:** Android 8.0+ and iOS 15+.
@@ -466,7 +466,7 @@ No. WakeLeap does not improve grades. A 5am morning routine for students may giv
     description:
       "Build the best daily routine for students in 2026 with a WakeLeap morning anchor, class blocks, study windows, and sleep-friendly evenings—linked to the student morning routine pillar.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is the Best Daily Routine for Students?
 
@@ -526,10 +526,10 @@ Pair with [morning routine](/blog/morning-routine) and [daily routine](/blog/dai
 WakeLeap fits the best daily routine for students as the binary start of the morning block: complete the Mission, silence the alarm, then stack the next habit. Without that anchor, evening study plans and “best daily routine” spreadsheets collapse at snooze.
 
 **WakeLeap in a student daily routine:**
-- **Five missions:** Rotate by day—Make Your Bed on tired days, Physical Exercise before workouts.
+- **14 wake-up challenges:** Rotate by day—Make Your Bed on tired days, Physical Exercise before workouts.
 - **Snooze limits:** Protect the anchor when late-night study pushes bedtime.
 - **Streak counter:** Visible wake consistency—not academic scoring.
-- **Free:** All features included; [download WakeLeap](/download) to set tonight’s alarm.
+- **Free:** The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 - **Offline:** Dorms and transit dead zones still fire alarms.
 
 If mornings are chaotic despite plans, add friction from [how to stop snoozing](/blog/how-to-stop-snoozing). If initiation is the pain point, borrow external cues from [ADHD morning routine](/blog/adhd-morning-routine) without treating WakeLeap as medical care.

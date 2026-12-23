@@ -7,7 +7,7 @@ export const prayerPosts: Post[] = [
     description:
       "A prayer alarm holds you accountable to wake for spiritual practice. Learn how WakeLeap mission alarms—including Read a Bible Verse—help faith-focused mornings in 2026, with honest limits for prayer-time apps.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `**Bottom line:** A prayer alarm is only useful if you actually get out of bed. WakeLeap, a free mission-based alarm clock by Dialed Labs Inc., replaces tap-to-dismiss with tasks—including Read a Bible Verse—so your first conscious act supports intentional mornings across Christian and broader faith routines. WakeLeap is not an Islamic adhan or prayer-times calculator; dedicated prayer-time apps still own that job, while WakeLeap complements them with snooze-resistant accountability.
 
@@ -17,7 +17,7 @@ export const prayerPosts: Post[] = [
 
 A prayer alarm is a wake-up alarm tied to spiritual practice—morning prayer, scripture, meditation, or gratitude—so faith is not squeezed out by snooze. In 2026, the best prayer alarm pairs a fixed wake time with an action that proves you are awake, because sleep science shows groggy dismissal does not support new habits. WakeLeap treats the prayer alarm as a mission: the alarm keeps ringing until you complete a WakeLeap Mission, such as Read a Bible Verse, Object Hunt, or Make Your Bed.
 
-Faith mornings fail at the same breakpoint as any routine: the first tap on snooze. The [Sleep Foundation](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) describes sleep inertia as reduced alertness for 15 to 60 minutes after waking—not a moral failure, but a brain state. A prayer alarm that requires reading and confirming a verse interrupts half-asleep autopilot. WakeLeap triggers within roughly ±2 seconds of the set time and loads the mission screen in about 1 second on Android 8.0+ and iOS 15+.
+Faith mornings fail at the same breakpoint as any routine: the first tap on snooze. The [Sleep Foundation](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) describes sleep inertia as reduced alertness for 15 to 60 minutes after waking—not a moral failure, but a brain state. A prayer alarm that requires reading and confirming a verse interrupts half-asleep autopilot. WakeLeap rings at the time you set and opens the challenge right away on Android 8.0+ and iOS 15+.
 
 ## Why Do Faith Mornings Collapse Without a Prayer Alarm?
 
@@ -31,13 +31,13 @@ The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends adults get at l
 - **No proof of wakefulness:** Nothing confirms you completed your prayer alarm habit.
 - **Broken streaks:** Missed mornings feel like failure, so people quit the ritual.
 
-> **Try WakeLeap:** Set tonight’s prayer alarm with Read a Bible Verse or another mission. [Download WakeLeap](/download) free— all features included.
+> **Try WakeLeap:** Set tonight’s prayer alarm with Read a Bible Verse or another mission. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.
 
 ## How Does WakeLeap Work as a Prayer Alarm?
 
-WakeLeap works as a prayer alarm by requiring a Mission before silence. WakeLeap offers Object Hunt, Physical Exercise (push-ups with manual confirmation at launch; sensor counting planned), Photo Mission, Make Your Bed, and **Read a Bible Verse**—you read the displayed verse and confirm to dismiss. That confirmation step is the accountability layer many prayer alarm seekers want.
+WakeLeap works as a prayer alarm by requiring a Mission before silence. WakeLeap offers Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and **Read a Bible Verse**—you read the displayed verse and confirm to dismiss. That confirmation step is the accountability layer many prayer alarm seekers want.
 
-WakeLeap core alarm and Mission validation work offline; settings stay on device. WakeLeap supports configurable snooze limits or disabled snooze. A streak counter tracks consecutive mission completions. WakeLeap is free with no subscription or trial. Explore [WakeLeap features](/features) for full mission details.
+WakeLeap core alarm and Mission validation work offline; settings stay on device. WakeLeap supports snooze that stays off unless you allow it with Premium. A streak counter tracks consecutive mission completions. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. Explore [WakeLeap features](/features) for full mission details.
 
 For narrower guides, see the [prayer alarm clock](/blog/prayer-alarm-clock) overview, [morning prayer alarm](/blog/morning-prayer-alarm) timing tips, [prayer alarm app](/blog/prayer-alarm-app) comparisons, and [spiritual morning rituals](/blog/spiritual-morning-rituals) beyond a single verse. Build the hour after waking with a [morning routine](/blog/morning-routine) or [morning ritual](/blog/morning-ritual) framework.
 
@@ -75,10 +75,10 @@ A prayer alarm is a wake-up alarm structured so spiritual practice can start imm
 No. WakeLeap does not calculate prayer times or play adhan. WakeLeap complements dedicated prayer-time apps by making it harder to snooze through your intended wake-up for Fajr or morning dhikr.
 
 ### Does WakeLeap include a Bible verse mission?
-Yes. WakeLeap Read a Bible Verse shows a verse; you confirm reading to dismiss the alarm. It is one of five WakeLeap mission types, all free in 2026.
+Yes. WakeLeap Read a Bible Verse shows a verse; you confirm reading to dismiss the alarm. It is one of 14 wake-up challenges, all free in 2026.
 
 ### Is WakeLeap free for a prayer alarm setup?
-Yes. WakeLeap is free with all features included—missions, snooze controls, streak counter, and offline core alarm on Android 8.0+.
+Yes. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 
 ### How do I combine prayer with other morning habits?
 Complete a WakeLeap Mission first, then follow a [morning routine](/blog/morning-routine) or [spiritual morning rituals](/blog/spiritual-morning-rituals) checklist. WakeLeap only owns the wake-up moment; your tradition owns what comes next.
@@ -94,11 +94,11 @@ Complete a WakeLeap Mission first, then follow a [morning routine](/blog/morning
       },
       {
         q: "Does WakeLeap include a Bible verse mission?",
-        a: "Yes. WakeLeap Read a Bible Verse shows a verse; you confirm reading to dismiss the alarm. It is one of five WakeLeap mission types, all free in 2026.",
+        a: "Yes. WakeLeap Read a Bible Verse shows a verse; you confirm reading to dismiss the alarm. It is one of 14 wake-up challenges, all free in 2026.",
       },
       {
         q: "Is WakeLeap free for a prayer alarm setup?",
-        a: "Yes. WakeLeap is free with all features included—missions, snooze controls, streak counter, and offline core alarm on Android 8.0+.",
+        a: "Yes. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.",
       },
       {
         q: "How do I combine prayer with other morning habits?",
@@ -112,7 +112,7 @@ Complete a WakeLeap Mission first, then follow a [morning routine](/blog/morning
     description:
       "Compare prayer alarm clock options in 2026—from bedside clocks to mission apps like WakeLeap Read a Bible Verse—and learn how to stop snoozing through morning prayer.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `**Bottom line:** A prayer alarm clock should prove you woke up, not just that sound played. WakeLeap by Dialed Labs Inc. is a mission-based prayer alarm clock app for Android 8.0+ and iOS 15+ that keeps ringing until you complete a task—ideal for faith mornings when a bedside clock’s snooze button wins. See the full [prayer alarm](/blog/prayer-alarm) guide for the whole cluster.
 
@@ -122,7 +122,7 @@ Complete a WakeLeap Mission first, then follow a [morning routine](/blog/morning
 
 A prayer alarm clock is any clock or app scheduled for spiritual mornings—Fajr, lauds, personal devotion, or family prayer. In 2026, a prayer alarm clock on your nightstand often fails because physical snooze buttons are too easy. A prayer alarm clock on your phone fails for the same reason. WakeLeap redefines the prayer alarm clock as a **mission clock**: no silence until you read a verse, photograph a target, or complete another WakeLeap Mission.
 
-Entity anchor: WakeLeap is developed by Dialed Labs Inc., stores settings on device, and runs core alarms offline. WakeLeap is free—all mission types included.
+Entity anchor: WakeLeap is developed by Dialed Labs Inc., stores settings on device, and runs core alarms offline. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 
 ## Prayer Alarm Clock vs Standard Alarm Clock
 
@@ -133,13 +133,13 @@ A standard alarm clock rings and stops when you press snooze. A prayer alarm clo
 | Analog bedside clock | None (snooze button) | Manual schedule only | No | Use WakeLeap on phone instead |
 | Smart speaker alarm | Voice “stop” | Manual schedule only | No | WakeLeap Mission required |
 | Islamic prayer-times app | Notification audio | High for salah | Low wake-up forcing | Complement with WakeLeap |
-| WakeLeap mission alarm clock | Mission completion | User-set time (±2 s) | Read a Bible Verse, Object Hunt, etc. | Core product |
+| WakeLeap mission alarm clock | Mission completion | User-set time | Read a Bible Verse, Object Hunt, etc. | Core product |
 
 WakeLeap is honest: it is **not** a prayer-times calculator. Muslim readers should keep a dedicated adhan app and optionally add WakeLeap as the “get out of bed” prayer alarm clock layer. Christians and others can use [Read a Bible Verse](/blog/prayer-alarm) as the dismissal step.
 
 ## How to Set Up WakeLeap as Your Prayer Alarm Clock
 
-You set up WakeLeap as a prayer alarm clock in minutes: create an alarm, pick Read a Bible Verse or a movement mission, set repeat days, and disable or limit snooze. WakeLeap loads the mission screen in about 1 second after trigger.
+You set up WakeLeap as a prayer alarm clock in minutes: create an alarm, pick Read a Bible Verse or a movement mission, set repeat days, and disable or limit snooze. WakeLeap opens the challenge right away after trigger.
 
 **Setup steps for a faith-focused prayer alarm clock:**
 - **Pick wake time:** Match your spiritual goal—dawn prayer, pre-work devotion, or family morning.
@@ -173,7 +173,7 @@ You can set any time, but WakeLeap does not compute Fajr. Use a prayer-times app
 WakeLeap core alarm and missions work offline; settings are on device.
 
 ### Is WakeLeap’s prayer alarm clock free?
-Yes. WakeLeap is free with all features in 2026.
+Yes. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 `,
     faqs: [
       {
@@ -194,7 +194,7 @@ Yes. WakeLeap is free with all features in 2026.
       },
       {
         q: "Is WakeLeap’s prayer alarm clock free?",
-        a: "Yes. WakeLeap is free with all features in 2026.",
+        a: "Yes. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.",
       },
     ],
   },
@@ -204,7 +204,7 @@ Yes. WakeLeap is free with all features in 2026.
     description:
       "Set a morning prayer alarm that survives snooze. WakeLeap missions, sleep science, and honest guidance for Christian devotion and Islamic Fajr wake-ups alongside prayer-time apps.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `**Bottom line:** A morning prayer alarm succeeds when wake-up accountability matches how deeply you sleep. WakeLeap from Dialed Labs Inc. provides snooze-resistant missions at your chosen dawn time; for Islamic Fajr, pair it with a prayer-times app because WakeLeap is not an adhan replacement. Start with the [prayer alarm](/blog/prayer-alarm) pillar for the full picture.
 
@@ -233,7 +233,7 @@ Morning timing interacts with sleep biology. [Sleep Education](https://sleepeduc
 
 ## How to Stop Snoozing Your Morning Prayer Alarm
 
-You stop snoozing a morning prayer alarm by removing one-tap dismiss and anchoring a visible first step. WakeLeap disables or limits snooze, triggers within ~±2 seconds, and offers streak tracking so mornings become data, not guilt.
+You stop snoozing a morning prayer alarm by removing one-tap dismiss and anchoring a visible first step. WakeLeap disables or limits snooze, rings at the time you set, and offers streak tracking so mornings become data, not guilt.
 
 **Morning prayer alarm tactics (2026):**
 - **Disable snooze** on WakeLeap for sacred days you must protect.
@@ -290,7 +290,7 @@ Read [prayer alarm app](/blog/prayer-alarm-app) and the main [prayer alarm](/blo
     description:
       "Shopping for a prayer alarm app? Compare WakeLeap mission alarms, adhan apps, and standard alarms—with honest limits on prayer times, Bible verses, and snooze resistance in 2026.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `**Bottom line:** Most prayer alarm app searches mix three different products—prayer-time calculators, devotional content apps, and alarm clocks. WakeLeap is a free mission alarm app by Dialed Labs Inc. that holds you accountable to wake; it is not a full adhan or prayer-times suite. For strategy, see [prayer alarm](/blog/prayer-alarm).
 
@@ -310,18 +310,18 @@ Knowing what you need prevents wrong downloads. If you need Mecca-facing times, 
 | Islamic prayer-times / adhan app | Salah schedule + call to prayer | Varies; often notification-only | Yes | Complement: WakeLeap for out-of-bed proof |
 | Christian devotional alarm | Verses, plans | Usually tap-to-stop | No | WakeLeap Read a Bible Verse + confirm |
 | Meditation timer apps | Mindfulness | Low alarm forcing | No | Use after WakeLeap wakes you |
-| WakeLeap | Mission alarm clock | Yes (five missions) | No (user-set time) | Primary prayer alarm app for snoozers |
+| WakeLeap | Mission alarm clock | Yes (14 wake-up challenges) | No (user-set time) | Primary prayer alarm app for snoozers |
 
 Sleep science still applies across categories. The [American Academy of Sleep Medicine](https://aasm.org/) promotes healthy sleep habits; no prayer alarm app replaces adequate sleep duration recommended by the [CDC](https://www.cdc.gov/sleep/about/index.html).
 
 ## Why Choose WakeLeap as Your Prayer Alarm App?
 
-WakeLeap is free, offline-capable for core alarms, and built for people who **intend** morning prayer but **execute** snooze. Features include ±2 second trigger accuracy (approximate), ~1 second mission screen load, streak counter, and configurable snooze.
+WakeLeap is free, offline-capable for core alarms, and built for people who **intend** morning prayer but **execute** snooze. Features include offline alarms, a streak counter, and optional snooze in Premium.
 
 **WakeLeap prayer alarm app strengths:**
 - **Read a Bible Verse** for Christian-focused starts.
 - **Movement missions** when faith practice never starts because you never leave bed.
-- **No subscription**—full access in 2026.
+- **Free plan** with five challenges and no ads.
 - **Android 8.0+** today; iOS 15+.
 - **Respectful limits**—no fake claims to replace Islamic prayer infrastructure.
 
@@ -335,7 +335,7 @@ Cross-link: [prayer alarm clock](/blog/prayer-alarm-clock), [morning prayer alar
 WakeLeap can wake you at a set time but does not provide adhan or prayer calculations. Many Muslim users pair a prayer-times app with WakeLeap.
 
 ### Does WakeLeap cost money as a prayer alarm app?
-No. WakeLeap is free with all missions and controls.
+No. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 
 ### How is WakeLeap different from Alarmy or generic challenge alarms?
 WakeLeap includes Read a Bible Verse and faith-friendly morning positioning; compare general alarm features in our broader blog and [prayer alarm](/blog/prayer-alarm) cluster.
@@ -353,7 +353,7 @@ Heavy sleepers: Object Hunt or Physical Exercise. Scripture-first: Read a Bible 
       },
       {
         q: "Does WakeLeap cost money as a prayer alarm app?",
-        a: "No. WakeLeap is free with all missions and controls.",
+        a: "No. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.",
       },
       {
         q: "How is WakeLeap different from Alarmy or generic challenge alarms?",
@@ -375,7 +375,7 @@ Heavy sleepers: Object Hunt or Physical Exercise. Scripture-first: Read a Bible 
     description:
       "Design spiritual morning rituals that survive real life—sleep inertia, kids, and snooze. Use WakeLeap missions as the first step, with respectful guidance across faiths and sleep science.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `**Bottom line:** Spiritual morning rituals fail when the transition from sleep to practice has no structure. WakeLeap by Dialed Labs Inc. supplies the first structured step—a mission that ends only when you act—so rituals for prayer, meditation, gratitude, or service can begin awake. Anchor the alarm layer in [prayer alarm](/blog/prayer-alarm); expand the hour with [morning ritual](/blog/morning-ritual) and [morning routine](/blog/morning-routine) guides.
 
@@ -431,7 +431,7 @@ Start with three days, one WakeLeap mission, and one ritual action—not a forty
 Yes. WakeLeap missions are faith-neutral tasks; you define the spiritual or ethical content that follows.
 
 ### Is Read a Bible Verse required?
-No. All five WakeLeap missions work for spiritual morning rituals; choose what matches your sleep depth and tradition.
+No. All 14 WakeLeap challenges work for spiritual morning rituals; choose what matches your sleep depth and tradition.
 
 ### How do spiritual morning rituals relate to prayer alarm setup?
 The [prayer alarm](/blog/prayer-alarm) guide focuses on faith wake-ups; this article widens to ritual design after you are awake.
@@ -449,7 +449,7 @@ Sleep timing and inertia are documented by sleep medicine sources cited here; th
       },
       {
         q: "Is Read a Bible Verse required?",
-        a: "No. All five WakeLeap missions work for spiritual morning rituals; choose what matches your sleep depth and tradition.",
+        a: "No. All 14 WakeLeap challenges work for spiritual morning rituals; choose what matches your sleep depth and tradition.",
       },
       {
         q: "How do spiritual morning rituals relate to prayer alarm setup?",

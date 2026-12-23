@@ -1,107 +1,88 @@
-import { buildMetadata } from "@/lib/seo";
-import StoreBadges from "@/components/StoreBadges";
+import { buildMetadata, JsonLd, softwareApplicationSchema } from "@/lib/seo";
 import Section from "@/components/Section";
 import FAQ from "@/components/FAQ";
+import PlanCards from "@/components/PlanCards";
+import { planRows } from "@/lib/challenges";
+import { PREMIUM } from "@/lib/site";
 
 export const metadata = buildMetadata({
-  title: "WakeLeap Pricing — Free Alarm Clock App",
-  description:
-    "WakeLeap is a free mission-based alarm clock app for Android and iOS. All features are free, with no subscription and no paid tier.",
+  title: "WakeLeap Pricing: Free Alarm Clock, Optional Premium",
+  description: `WakeLeap is free with 5 wake-up challenges and no ads. Premium unlocks all 14, combos, snooze and every sound: ${PREMIUM.yearly} a year with a ${PREMIUM.trialDays}-day free trial, or ${PREMIUM.monthly} a month.`,
   path: "/pricing",
-  keywords: ["alarm clock app", "alarm app", "free alarm", "mission alarm", "alarm sound", "free alarm clock app", "alarm app free", "mission alarm app"],
+  keywords: ["free alarm clock app", "alarm app without ads", "wakeleap premium", "wakeleap price"],
 });
 
 const faqs = [
   {
-    q: "How much does WakeLeap cost?",
-    a: "WakeLeap is completely free. There is no subscription, no trial, and no paid tier. All WakeLeap features are free to use.",
+    q: "How does the free trial work?",
+    a: `The yearly plan starts with ${PREMIUM.trialDays} days free. If you cancel before the trial ends, you are not charged. If you keep it, the store charges the yearly price and Premium continues. The monthly plan has no trial.`,
   },
   {
-    q: "What is included in WakeLeap for free?",
-    a: "All WakeLeap features are free: alarm creation with repeat days and labels, all mission types, sound and volume controls, vibration, gradual fade-in, streak tracking, configurable snooze, and the option to disable snooze.",
+    q: "How do I cancel?",
+    a: "On iPhone, open Settings, tap your name, then Subscriptions. On Android, open Google Play, tap your profile, then Payments & subscriptions. Premium stays active until the end of the period you paid for.",
   },
   {
-    q: "Does WakeLeap have any paid features?",
-    a: "No. WakeLeap has no paid features. Everything in WakeLeap is free, including all mission types and snooze controls.",
+    q: "Why is the price in my country different?",
+    a: "We set lower prices in many countries. The App Store and Google Play always show your local price before you confirm.",
   },
   {
-    q: "Does WakeLeap restore data on a new device?",
-    a: "Yes. WakeLeap syncs your alarms and settings when you sign in on a new device.",
+    q: "What happens if I stop paying?",
+    a: "The app keeps working with everything in the free plan: 5 challenges, 7 sounds, streaks and widgets.",
   },
   {
-    q: "Does WakeLeap work offline?",
-    a: "Yes. The core alarm and Mission system in WakeLeap runs fully offline. An internet connection is only needed for account sync.",
+    q: "I got a new phone. How do I get Premium back?",
+    a: "Install WakeLeap with the same Apple ID or Google account, open the Premium screen and tap Restore purchases. Alarms are stored on each phone, so you set those up again. A subscription bought on iPhone does not carry over to Android, or the other way round.",
   },
   {
-    q: "Which devices support WakeLeap?",
-    a: "WakeLeap supports Android 8.0 (API 26)+ on Google Play and iOS 15+ on the App Store.",
+    q: "Are there ads in the free version?",
+    a: "No. WakeLeap has no ads.",
   },
 ];
+
+function Cell({ value }: { value: string | boolean }) {
+  if (value === true) return <>Yes</>;
+  if (value === false) return <span className="text-muted">No</span>;
+  return <>{value}</>;
+}
 
 export default function PricingPage() {
   return (
     <>
+      <JsonLd data={[softwareApplicationSchema()]} />
       <Section
-        eyebrow="WakeLeap alarm app pricing"
-        title="WakeLeap is free — all features included"
-        subtitle="WakeLeap is a mission-based alarm clock app for Android and iOS. Every WakeLeap feature is free, with no subscription and no paid tier."
+        level={1}
+        title="A free alarm clock, with Premium for tougher mornings"
+        subtitle="Everything you need to stop snoozing is free. Premium adds more challenges and more control."
       >
-        <div className="max-w-3xl space-y-4 text-muted leading-relaxed">
-          <p>
-            WakeLeap is a free alarm clock app. There is no paid tier, no
-            subscription, and no trial. All WakeLeap features are free to use
-            from the moment you download WakeLeap.
-          </p>
-          <p>
-            WakeLeap includes alarm creation with repeat days and labels, all
-            five mission types (Object Hunt, push-ups, photo, make your bed,
-            Bible verse), sound and volume controls, vibration, gradual fade-in,
-            streak tracking, configurable snooze, and the option to disable snooze
-            entirely.
-          </p>
-        </div>
+        <PlanCards location="pricing_hero" />
+      </Section>
 
-        <div className="mt-10 max-w-4xl">
-          <h3 className="text-lg font-semibold text-foreground">
-            WakeLeap features (all free)
-          </h3>
-          <table className="mt-4 w-full text-sm border border-border rounded-xl overflow-hidden">
-            <thead className="bg-surface-2">
-              <tr className="text-left">
-                <th className="py-2 px-3">WakeLeap feature</th>
-                <th className="py-2 px-3">Included</th>
+      <Section title="Compare the plans" className="bg-surface">
+        <div>
+          <table className="w-full max-w-4xl table-fixed text-left text-[0.9rem] leading-snug md:text-base">
+            <thead>
+              <tr className="border-b-2 border-border">
+                <th scope="col" className="py-3 pr-4 font-semibold">
+                  <span className="sr-only">Feature</span>
+                </th>
+                <th scope="col" className="w-[29%] px-2 py-3 md:px-4 font-semibold">Free</th>
+                <th scope="col" className="w-[29%] px-2 py-3 md:px-4 font-semibold text-accent">Premium</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-border">
-              {[
-                ["Alarm creation", "Yes"],
-                ["Repeat days", "Yes"],
-                ["Labels", "Yes"],
-                ["All 5 mission types", "Yes"],
-                ["Configurable snooze", "Yes"],
-                ["Disable snooze", "Yes"],
-                ["Alarm sounds", "Yes"],
-                ["Gradual fade-in", "Yes"],
-                ["Vibration", "Yes"],
-                ["Streak counter", "Yes"],
-                ["Offline core alarm", "Yes"],
-                ["Silent mode override", "Yes"],
-              ].map((r) => (
-                <tr key={r[0]}>
-                  <td className="py-2 px-3 text-foreground">{r[0]}</td>
-                  <td className="py-2 px-3 text-accent font-semibold">{r[1]}</td>
+              {planRows.map((r) => (
+                <tr key={r.label}>
+                  <th scope="row" className="py-3.5 pr-2 font-medium">{r.label}</th>
+                  <td className="px-2 py-3.5 md:px-4"><Cell value={r.free} /></td>
+                  <td className="px-2 py-3.5 md:px-4 font-semibold"><Cell value={r.premium} /></td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-
-        <div className="mt-10">
-          <StoreBadges size="lg" location="pricing_hero" />
-        </div>
       </Section>
 
-      <Section eyebrow="WakeLeap FAQ" title="WakeLeap pricing FAQ">
+      <Section title="Billing questions">
         <div className="max-w-3xl">
           <FAQ items={faqs} />
         </div>

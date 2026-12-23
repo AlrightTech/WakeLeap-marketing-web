@@ -7,7 +7,7 @@ export const miraclePosts: Post[] = [
     description:
       "The Miracle Morning and SAVERS habits fail at the first snooze. Learn how WakeLeap by Dialed Labs gives you an accountability layer so rituals start after you are actually up—in 2026.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is the Miracle Morning?
 
@@ -28,7 +28,7 @@ Hal Elrod's Miracle Morning concept is about owning the first hour with intentio
 
 Miracle Morning habits fail at the first snooze because standard alarms let a half-awake brain tap dismiss or snooze without standing up, which breaks the chain before Silence or Exercise ever happens. In 2026, the Miracle Morning is less about missing affirmations and more about missing the transition from sleep to floor. WakeLeap closes that gap by keeping the alarm active until you complete a Mission—Make Your Bed, Object Hunt, Photo Mission, Physical Exercise (push-ups), or Read a Bible Verse.
 
-The [Sleep Foundation on sleep inertia](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) notes that grogginess can impair alertness and decision-making for 15 to 60 minutes after waking—exactly when snooze feels rational. The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends adults get at least 7 hours of sleep per night; a Miracle Morning should support that rhythm, not trade sleep for heroics. WakeLeap triggers within approximately ±2 seconds and loads the mission screen in about 1 second, so your Miracle Morning block begins when you scheduled it.
+The [Sleep Foundation on sleep inertia](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) notes that grogginess can impair alertness and decision-making for 15 to 60 minutes after waking—exactly when snooze feels rational. The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends adults get at least 7 hours of sleep per night; a Miracle Morning should support that rhythm, not trade sleep for heroics. WakeLeap rings at the time you set and opens the challenge right away, so your Miracle Morning block begins when you scheduled it.
 
 **Why the Miracle Morning breaks without accountability:**
 - **One-tap snooze:** The alarm negotiates; SAVERS never start on time.
@@ -39,7 +39,7 @@ The [Sleep Foundation on sleep inertia](https://www.sleepfoundation.org/how-slee
 
 ## How Does WakeLeap Fit the Miracle Morning in 2026?
 
-WakeLeap fits the Miracle Morning in 2026 by acting as the **pre-SAVERS gate**: you must complete a WakeLeap Mission before journaling, meditation, or reading. WakeLeap is free—all mission types included, no subscription—and supports configurable snooze limits or fully disabled snooze for strict Miracle Morning weeks.
+WakeLeap fits the Miracle Morning in 2026 by acting as the **pre-SAVERS gate**: you must complete a WakeLeap Mission before journaling, meditation, or reading. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 
 Map common SAVERS steps to WakeLeap missions without copying any copyrighted worksheets:
 
@@ -76,11 +76,11 @@ Deeper sequencing lives in our [miracle morning routine](/blog/miracle-morning-r
 | Factor | Standard alarm + Miracle Morning plan | WakeLeap + Miracle Morning (2026) |
 |---|---|---|
 | First action | Snooze or scroll | Mission required before silence |
-| Timing | Drifts with snooze | ~±2 second trigger |
+| Timing | Drifts with snooze | At the set time |
 | Movement | Optional | Object Hunt, Photo, push-ups, Make Your Bed |
 | Accountability | Self-will at 6 AM | WakeLeap streak counter |
 | Offline | Varies | Core alarm and missions work offline |
-| Cost | Phone default | WakeLeap free, all features |
+| Cost | Phone default | Free, optional Premium |
 
 The Miracle Morning fails when the first domino stays in bed. WakeLeap tips that domino with movement and proof.
 
@@ -111,10 +111,10 @@ Object Hunt and Physical Exercise are strong for Exercise and alertness. Make Yo
 Yes. The Miracle Morning is about intentional mornings, not a mandatory 5 AM clock. WakeLeap supports any wake time. If you want 5 AM specifically, see our [5am club routine](/blog/5am-club-routine) guide.
 
 ### Does WakeLeap work offline for my Miracle Morning?
-Yes. WakeLeap core alarm and Mission validation work offline on Android 8.0+. Settings stay on device. Internet is only needed for account-related sync.
+Yes. WakeLeap core alarm and Mission validation work offline on Android 8.0+. Settings stay on device. Internet is only needed to download the app or buy Premium.
 
 ### Is WakeLeap free for Miracle Morning users?
-WakeLeap is free to use in 2026—all mission types, snooze controls, and streak tracking included, no subscription required.
+WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 `,
     faqs: [
       {
@@ -131,11 +131,11 @@ WakeLeap is free to use in 2026—all mission types, snooze controls, and streak
       },
       {
         q: "Does WakeLeap work offline for my Miracle Morning?",
-        a: "Yes. WakeLeap core alarm and Mission validation work offline on Android 8.0+. Settings stay on device. Internet is only needed for account-related sync.",
+        a: "Yes. WakeLeap core alarm and Mission validation work offline on Android 8.0+. Settings stay on device. Internet is only needed to download the app or buy Premium.",
       },
       {
         q: "Is WakeLeap free for Miracle Morning users?",
-        a: "WakeLeap is free to use in 2026—all mission types, snooze controls, and streak tracking included, no subscription required.",
+        a: "WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.",
       },
     ],
   },
@@ -145,7 +145,7 @@ WakeLeap is free to use in 2026—all mission types, snooze controls, and streak
     description:
       "Build a miracle morning routine in 2026 that runs SAVERS after a mission-based wake-up. WakeLeap by Dialed Labs stops the snooze loop so your routine starts on time.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Miracle Morning Routine?
 
@@ -160,7 +160,7 @@ For the full philosophy and cluster map, read [the Miracle Morning](/blog/the-mi
 
 A miracle morning routine needs a mission alarm first because every SAVERS step assumes you left bed on schedule. Without that gate, the miracle morning routine compresses into nine extra minutes of snooze. WakeLeap requires Make Your Bed, Object Hunt, Photo Mission, Physical Exercise, or Read a Bible Verse before the alarm stops—turning the miracle morning routine's minute zero into action.
 
-The [Sleep Foundation](https://www.sleepfoundation.org/sleep-hygiene/healthy-sleep-tips) emphasizes consistent wake times as part of healthy sleep hygiene. The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends at least 7 hours of sleep for adults. A miracle morning routine should protect sleep duration, not punish it with chaotic 4 AM experiments. WakeLeap fires within ~±2 seconds so the routine's clock stays honest.
+The [Sleep Foundation](https://www.sleepfoundation.org/sleep-hygiene/healthy-sleep-tips) emphasizes consistent wake times as part of healthy sleep hygiene. The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends at least 7 hours of sleep for adults. A miracle morning routine should protect sleep duration, not punish it with chaotic 4 AM experiments. WakeLeap rings at the time you set so the routine's clock stays honest.
 
 **Signs your miracle morning routine needs WakeLeap:**
 - **You journal in bed** and fall back asleep mid-sentence.
@@ -195,17 +195,17 @@ WakeLeap missions map to SAVERS by supplying movement, order, or reading before 
 - **Make Your Bed Mission:** Order + small win before Silence.
 - **Object Hunt Mission:** Movement + proof you left the bedroom.
 - **Photo Mission:** Light exposure and spatial awareness.
-- **Physical Exercise Mission:** Push-ups (manual confirmation at launch; sensor counting planned).
+- **Physical Exercise Mission:** Push-ups.
 - **Read a Bible Verse Mission:** Reading anchor; swap your own book after the mission.
 
-WakeLeap supports configurable snooze limits or disabled snooze, a streak counter, offline core alarms, and Android 8.0+ and iOS 15+. See [features](/features) for the full list.
+WakeLeap supports snooze that stays off unless you allow it with Premium, a streak counter, offline core alarms, and Android 8.0+ and iOS 15+. See [features](/features) for the full list.
 
 
 ## Miracle Morning Routine vs Snooze-Heavy Morning
 
 | Element | Snooze-heavy morning | Miracle morning routine + WakeLeap |
 |---|---|---|
-| Start time | Unpredictable | ~±2 second WakeLeap trigger |
+| Start time | Unpredictable | At the set time |
 | First habit | Scroll or snooze | Mission completion |
 | SAVERS completion | Partial or skipped | Time-boxed blocks after mission |
 | Tracking | Memory only | WakeLeap streak + journal |
@@ -273,7 +273,7 @@ No. WakeLeap does not play Miracle Morning content. WakeLeap only enforces wake-
     description:
       "A 5am club routine only works if you actually rise at 5 AM. Learn Robin Sharma–style early blocks with WakeLeap mission alarms that defeat snooze in 2026.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a 5AM Club Routine?
 
@@ -317,7 +317,7 @@ Bedtime guidance lives in [wake up early](/blog/wake-up-early). Habit scaffoldin
 
 | Factor | Standard 5 AM alarm | 5AM Club + WakeLeap (2026) |
 |---|---|---|
-| 5:00 reality | Often 5:15–5:30 | Mission required at ~±2 seconds |
+| 5:00 reality | Often 5:15–5:30 | Mission required at 5:00 |
 | Move block | Skipped when tired | WakeLeap Exercise or hunt starts it |
 | Reflect / grow | Easy to skip in bed | Begins after vertical mission |
 | Accountability | None | WakeLeap streak counter |
@@ -351,10 +351,10 @@ No. WakeLeap is an independent app by Dialed Labs. WakeLeap solves wake-up accou
 Physical Exercise and Object Hunt fit best. Make Your Bed works if you need a gentler entry. Photo Mission helps if you want light exposure in the move block.
 
 ### Can I use snooze during the 5 AM shift?
-WakeLeap allows configurable snooze limits, but during a 5AM Club transition many users disable snooze for 7 to 14 days. Snooze defeats the purpose of a fixed 5:00 start.
+WakeLeap allows snooze limits in Premium, but during a 5AM Club transition many users disable snooze for 7 to 14 days. Snooze defeats the purpose of a fixed 5:00 start.
 
 ### Is WakeLeap free for 5 AM Club members?
-Yes. WakeLeap is free in 2026 with all missions and snooze controls included.
+Yes. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 `,
     faqs: [
       {
@@ -371,11 +371,11 @@ Yes. WakeLeap is free in 2026 with all missions and snooze controls included.
       },
       {
         q: "Can I use snooze during the 5 AM shift?",
-        a: "WakeLeap allows configurable snooze limits, but during a 5AM Club transition many users disable snooze for 7 to 14 days. Snooze defeats the purpose of a fixed 5:00 start.",
+        a: "WakeLeap allows snooze limits in Premium, but during a 5AM Club transition many users disable snooze for 7 to 14 days. Snooze defeats the purpose of a fixed 5:00 start.",
       },
       {
         q: "Is WakeLeap free for 5 AM Club members?",
-        a: "Yes. WakeLeap is free in 2026 with all missions and snooze controls included.",
+        a: "Yes. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.",
       },
     ],
   },
@@ -385,7 +385,7 @@ Yes. WakeLeap is free in 2026 with all missions and snooze controls included.
     description:
       "A morning ritual can be 10 minutes or 60—but only if you are awake for it. Use WakeLeap mission alarms in 2026 so rituals start after you leave bed.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Morning Ritual?
 
@@ -400,7 +400,7 @@ Morning rituals appear across wellness, faith, and productivity cultures, includ
 
 Morning rituals die in bed because phones make it easy to skip the ritual and stay horizontal with one snooze tap. A morning ritual needs a **transition ritual**—physical proof you are awake. WakeLeap supplies that proof via Make Your Bed, Object Hunt, Photo Mission, push-ups, or Read a Bible Verse before silence returns.
 
-The [Sleep Foundation](https://www.sleepfoundation.org/sleep-hygiene/healthy-sleep-tips) ties consistent schedules to better sleep quality. The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends adequate sleep duration for health. Your morning ritual should complement that science, not fight it with random all-nighters. WakeLeap triggers within ~±2 seconds so your ritual's start time stays meaningful.
+The [Sleep Foundation](https://www.sleepfoundation.org/sleep-hygiene/healthy-sleep-tips) ties consistent schedules to better sleep quality. The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends adequate sleep duration for health. Your morning ritual should complement that science, not fight it with random all-nighters. WakeLeap rings at the time you set so your ritual's start time stays meaningful.
 
 **Morning ritual anchors that need movement:**
 - **Candle + breath** — safer when you are upright.
@@ -439,7 +439,7 @@ Both fail the same way without accountability. See [features](/features) for mis
 
 ## How WakeLeap Supports Morning Rituals in 2026
 
-WakeLeap supports morning rituals by acting as a **threshold ceremony**: the alarm is not off until you complete one physical task. WakeLeap is free, stores settings on device, runs core missions offline, offers streak tracking, and allows snooze limits or snooze off—useful when a ritual must be non-negotiable.
+WakeLeap supports morning rituals by acting as a **threshold ceremony**: the alarm is not off until you complete one physical task. WakeLeap is free, stores settings on device, runs core missions offline, offers streak tracking, and keeps snooze off by default—useful when a ritual must be non-negotiable.
 
 **WakeLeap settings for ritual builders:**
 - **Disable snooze** on ritual days.
@@ -465,7 +465,7 @@ You can use it as the core of a faith ritual, then add prayer or journaling. The
 Many users disable WakeLeap snooze while building a new ritual. You can re-enable limited snooze later for maintenance mode.
 
 ### Is WakeLeap free for morning rituals?
-Yes. WakeLeap is free in 2026 with all missions and controls included.
+Yes. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.
 `,
     faqs: [
       {
@@ -486,7 +486,7 @@ Yes. WakeLeap is free in 2026 with all missions and controls included.
       },
       {
         q: "Is WakeLeap free for morning rituals?",
-        a: "Yes. WakeLeap is free in 2026 with all missions and controls included.",
+        a: "Yes. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.",
       },
     ],
   },

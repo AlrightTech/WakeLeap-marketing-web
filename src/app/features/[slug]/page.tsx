@@ -4,6 +4,9 @@ import { buildMetadata } from "@/lib/seo";
 import { features, getFeature } from "@/lib/features";
 import Section from "@/components/Section";
 import FAQ from "@/components/FAQ";
+import StoreBadges from "@/components/StoreBadges";
+import PhoneFrame from "@/components/PhoneFrame";
+import { shots } from "@/lib/screenshots";
 
 export const instant = false;
 
@@ -20,15 +23,13 @@ export async function generateMetadata({
   const f = getFeature(slug);
   if (!f) return {};
   return buildMetadata({
-    title: `${f.title} — WakeLeap`,
+    title: `${f.title} | WakeLeap`,
     description: f.description,
     path: `/features/${f.slug}`,
     keywords: [
-      "mission alarm app",
+      f.title.toLowerCase(),
       "alarm clock app",
       "alarm app for heavy sleepers",
-      "wake up",
-      "snooze blocker",
     ],
   });
 }
@@ -44,30 +45,31 @@ export default async function FeaturePage({
 
   return (
     <>
-      <Section eyebrow="Feature" title={f.h1} subtitle={f.description}>
-        <div className="max-w-3xl space-y-4 text-muted leading-relaxed">
-          {f.body.map((p, i) => (
-            <p key={i}>{p}</p>
-          ))}
-        </div>
-        <ul className="mt-6 grid sm:grid-cols-2 gap-3 max-w-3xl">
-          {f.bullets.map((b) => (
-            <li
-              key={b}
-              className="rounded-xl border border-border bg-surface px-4 py-3 text-sm text-foreground"
-            >
-              ✓ {b}
-            </li>
-          ))}
-        </ul>
-        <div className="mt-8">
-          <Link href="/features" className="text-accent font-semibold hover:underline">
-            ← All WakeLeap features
-          </Link>
+      <Section level={1} eyebrow={f.premium ? "Premium" : "Free"} title={f.h1} subtitle={f.description}>
+        <div className="grid gap-12 lg:grid-cols-[1fr_260px] lg:gap-20">
+          <div>
+            <div className="max-w-2xl space-y-4 text-lg leading-relaxed text-muted">
+              {f.body.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </div>
+            <ul className="mt-8 grid max-w-2xl gap-x-8 gap-y-3 sm:grid-cols-2">
+              {f.bullets.map((b) => (
+                <li key={b} className="border-t border-border pt-3 font-medium text-foreground">
+                  {b}
+                </li>
+              ))}
+            </ul>
+            <StoreBadges size="md" className="mt-10" location={`feature_${f.slug}`} />
+            <Link href="/features" className="mt-6 inline-block font-semibold text-accent hover:underline">
+              All features
+            </Link>
+          </div>
+          <PhoneFrame shot={shots[f.shot]} className="mx-auto w-[240px] self-start lg:w-full" sizes="260px" />
         </div>
       </Section>
 
-      <Section eyebrow="FAQ" title={`Frequently asked questions about ${f.title}`}>
+      <Section title="Questions">
         <div className="max-w-3xl">
           <FAQ items={f.faqs} />
         </div>

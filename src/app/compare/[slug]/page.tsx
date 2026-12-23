@@ -20,7 +20,7 @@ export async function generateMetadata({
   const c = getComparison(slug);
   if (!c) return {};
   return buildMetadata({
-    title: `${c.title} — WakeLeap`,
+    title: `${c.title} | WakeLeap`,
     description: c.description,
     path: `/compare/${c.slug}`,
   });
@@ -37,7 +37,7 @@ export default async function ComparePage({
 
   return (
     <>
-      <Section eyebrow="Comparison" title={c.h1} subtitle={c.description}>
+      <Section level={1} title={c.h1} subtitle={c.description}>
         <div className="max-w-3xl space-y-4 text-muted leading-relaxed">
           {c.intro.map((p, i) => (
             <p key={i}>{p}</p>
@@ -45,7 +45,7 @@ export default async function ComparePage({
         </div>
       </Section>
 
-      <Section eyebrow="Side by side" title={`${c.title} comparison table`}>
+      <Section title={`${c.title} comparison table`}>
         <div className="max-w-3xl overflow-x-auto">
           <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
             <thead className="bg-surface-2">
@@ -71,7 +71,7 @@ export default async function ComparePage({
         </p>
       </Section>
 
-      <Section eyebrow="FAQ" title={`${c.title} FAQ`}>
+      <Section title={`${c.title} FAQ`}>
         <div className="max-w-3xl">
           <FAQ items={c.faqs} />
         </div>
@@ -83,7 +83,7 @@ export default async function ComparePage({
             href="/compare"
             className="text-accent font-semibold hover:underline"
           >
-            ← All comparisons
+            All comparisons
           </Link>
         </div>
       </Section>

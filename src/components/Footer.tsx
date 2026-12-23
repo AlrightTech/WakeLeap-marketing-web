@@ -56,8 +56,7 @@ export default function Footer() {
               <span>WakeLeap</span>
             </Link>
             <p className="mt-4 text-sm text-muted max-w-sm leading-relaxed">
-              WakeLeap is a mission-based alarm clock app built by Dialed Labs Inc. for
-              Android, and iOS 15+. To silence the alarm, you complete a Mission.
+              The alarm clock you switch off by finishing a wake-up challenge. For iPhone and Android.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-2">
               <AppStoreBadge size="sm" location="footer" />
@@ -85,9 +84,6 @@ export default function Footer() {
         <div className="mt-12 flex flex-col md:flex-row items-center justify-between gap-4 border-t border-border pt-6">
           <p className="text-xs text-muted">
             © 2026 Dialed Labs Inc. All rights reserved.
-          </p>
-          <p className="text-xs text-muted">
-            WakeLeap is a mission-based alarm clock app for Android and iOS.
           </p>
         </div>
       </div>

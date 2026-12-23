@@ -11,7 +11,7 @@ export const metadata = buildMetadata({
 export default function ContactPage() {
   return (
     <Section
-      eyebrow="Contact"
+      level={1}
       title="Contact the WakeLeap team"
       subtitle="Reach Dialed Labs Inc. for support, privacy requests, or partnerships."
     >
@@ -41,9 +41,9 @@ export default function ContactPage() {
           </p>
           <a
             href={`mailto:${SUPPORT_EMAIL}?subject=WakeLeap+Support`}
-            className="mt-4 inline-flex rounded-full bg-accent px-5 py-2 font-semibold text-background hover:opacity-90 transition"
+            className="mt-4 inline-flex rounded-full bg-accent px-5 py-2 font-semibold text-white hover:opacity-90 transition"
           >
-            Compose a message to WakeLeap support →
+            Compose a message to support
           </a>
         </div>
       </div>

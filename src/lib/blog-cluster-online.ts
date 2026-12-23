@@ -7,11 +7,11 @@ export const onlinePosts: Post[] = [
     description:
       "An online alarm rings in your browser when a tab stays open. Compare web alarms with WakeLeap—the free offline mission alarm app for reliable phone wake-ups in 2026.",
     datePublished: "2026-11-27",
-    dateModified: "2026-11-27",
+    dateModified: "2026-12-23",
     author: "WakeLeap Editorial Team",
     content: `## What Is an Online Alarm in 2026?
 
-**Bottom line:** An **online alarm** is a clock that runs in a web browser or on a web page—you set a time, leave the tab active, and the site plays audio when the countdown hits zero. **WakeLeap** by **Dialed Labs Inc.** is not a browser tab alarm; it is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that fires on your phone even when no browser is open, works offline for core alarms, and requires a WakeLeap Mission before silence.
+**Bottom line:** An **online alarm** is a clock that runs in a web browser or on a web page—you set a time, leave the tab active, and the site plays audio when the countdown hits zero. **WakeLeap** by **Dialed Labs Inc.** is not a browser tab alarm; it is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that fires on your phone even when no browser is open, works offline for core alarms, and asks for a challenge before it stops.
 
 ![Online alarm — browser tab timer vs phone mission app (image placeholder)](/images/placeholder-online-alarm.jpg)
 
@@ -23,7 +23,7 @@ This pillar guide maps the **online alarm** category, links to deeper cluster po
 
 An **online alarm** works by running JavaScript (or similar) in an open browser tab that compares the device clock to your target time and plays a sound when they match. Some **online alarm** pages use countdown timers; others mimic bedside clock faces. None of them can fully replace a native alarm OS integration unless the browser stays foregrounded or the site uses limited notification APIs—and even then, dismissal is usually one click.
 
-**Entity anchor:** WakeLeap is a mission-based alarm **app** by Dialed Labs Inc. WakeLeap triggers within about ±2 seconds of the set time, loads the mission screen in about 1 second, and requires completion of one of five WakeLeap Missions before the alarm stops. WakeLeap is **not** an online alarm website.
+**Entity anchor:** WakeLeap is a mission-based alarm **app** by Dialed Labs Inc. WakeLeap rings at the time you set, opens the challenge right away, and requires completion of one of 14 wake-up challenges before the alarm stops. WakeLeap is **not** an online alarm website.
 
 **Common online alarm limitations:**
 
@@ -45,11 +45,11 @@ Use this table to decide whether an **online alarm** tab is enough or WakeLeap s
 | **Tab must stay open** | Yes, for most sites | No—WakeLeap runs in background |
 | **Works offline** | Usually no (page load required) | Yes—WakeLeap core alarm offline |
 | **Dismissal** | Click stop / close tab | WakeLeap Mission required |
-| **Snooze control** | Varies; often none or basic | Configurable limits; can disable snooze |
+| **Snooze control** | Varies; often none or basic | Off by default; limits with Premium |
 | **Volume / silent mode** | Browser + OS dependent | Independent alarm volume, vibration, fade-in |
 | **Sleep inertia risk** | High (easy dismiss) | Lower (movement / cognitive tasks) |
 | **Best for** | Desk naps, quick timers, guest PCs | Daily mornings, heavy snoozers |
-| **Cost (2026)** | Usually free | WakeLeap free, all features included |
+| **Cost (2026)** | Usually free | Free, optional Premium |
 
 Many users keep a browser **online alarm** as a backup timer and run WakeLeap as the **authority** alarm on their phone—similar to pairing hardware with an app in [alarm clock app](/blog/alarm-clock-app) guides.
 
@@ -115,7 +115,7 @@ Most online alarms do not fire correctly when the computer or browser is suspend
 
 ### Is WakeLeap free compared to online alarm websites?
 
-WakeLeap is free in 2026 with all mission features included, similar to many free online alarm websites—but WakeLeap adds offline core alarms and mission dismissal that browser alarms typically lack.`,
+The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.`,
     faqs: [
       {
         q: "What is an online alarm?",
@@ -135,7 +135,7 @@ WakeLeap is free in 2026 with all mission features included, similar to many fre
       },
       {
         q: "Is WakeLeap free compared to online alarm websites?",
-        a: "WakeLeap is free in 2026 with all mission features included, similar to many free online alarm websites—but WakeLeap adds offline core alarms and mission dismissal that browser alarms typically lack.",
+        a: "WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.",
       },
     ],
   },
@@ -145,7 +145,7 @@ WakeLeap is free in 2026 with all mission features included, similar to many fre
     description:
       "An online alarm clock displays time in the browser and rings when the tab stays open. Compare web clock alarms with WakeLeap—the free offline mission alarm clock app for Android.",
     datePublished: "2026-11-27",
-    dateModified: "2026-11-27",
+    dateModified: "2026-12-23",
     author: "WakeLeap Editorial Team",
     content: `## What Is an Online Alarm Clock?
 
@@ -161,7 +161,7 @@ Start with the pillar [online alarm](/blog/online-alarm) guide. For browser-spec
 
 An **online alarm clock** page reads your device time, lets you pick hours and minutes, and schedules audio in the active tab. Advanced **online alarm clock** tools may offer multiple tones or repeating schedules, but they rarely match native OS alarm APIs for lock-screen delivery.
 
-**Entity anchor:** WakeLeap by Dialed Labs Inc. loads the mission screen in about 1 second and triggers within about ±2 seconds. WakeLeap stores settings on device and supports independent alarm volume, vibration, fade-in, and configurable snooze limits.
+**Entity anchor:** WakeLeap by Dialed Labs Inc. opens the challenge right away and rings at the time you set. WakeLeap stores settings on device and supports independent alarm volume, vibration, fade-in, and snooze limits in Premium.
 
 **Online alarm clock pain points:**
 
@@ -247,7 +247,7 @@ Set the same wake time in WakeLeap tonight, pick one mission, test volume once, 
     description:
       "A browser alarm clock depends on an open tab and browser audio policies. See how Chrome and Safari treat web alarms—and when WakeLeap is the reliable mission alarm app.",
     datePublished: "2026-11-27",
-    dateModified: "2026-11-27",
+    dateModified: "2026-12-23",
     author: "WakeLeap Editorial Team",
     content: `## What Is a Browser Alarm Clock?
 
@@ -269,7 +269,7 @@ A **browser alarm clock** schedules audio in the page context. When the tab is i
 
 The [World Wide Web Consortium](https://www.w3.org/) standards ecosystem improves notifications, but a **browser alarm clock** still is not equivalent to an Android AlarmManager channel that WakeLeap uses.
 
-**Entity anchor:** WakeLeap triggers within about ±2 seconds, works offline for core alarms, and requires a WakeLeap Mission before silence—behavior a **browser alarm clock** page cannot replicate without a installed PWA and even then with limits.
+**Entity anchor:** WakeLeap rings at the time you set, works offline for core alarms, and asks for a challenge before it stops—behavior a **browser alarm clock** page cannot replicate without a installed PWA and even then with limits.
 
 ## Browser Alarm Clock vs WakeLeap Table
 
@@ -346,7 +346,7 @@ Return to [online alarm](/blog/online-alarm) for the full category overview, or 
     description:
       "A web based alarm runs in the cloud or browser without installing software. Compare no-install web alarms with WakeLeap—the free offline mission alarm for Android phones.",
     datePublished: "2026-11-27",
-    dateModified: "2026-11-27",
+    dateModified: "2026-12-23",
     author: "WakeLeap Editorial Team",
     content: `## What Is a Web Based Alarm?
 
@@ -382,7 +382,7 @@ The [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html) applies to 
 | **Install required** | No | Yes (one-time) |
 | **Keeps ringing if site closes** | No | Yes |
 | **Offline after setup** | Rarely | WakeLeap yes |
-| **Mission tasks** | Uncommon | Five WakeLeap Missions |
+| **Mission tasks** | Uncommon | 14 wake-up challenges |
 | **Subscription (2026)** | Usually ad-supported sites | WakeLeap free |
 | **Best fit** | Guest / school PC | Personal phone bedside |
 
@@ -399,7 +399,7 @@ Some **web based alarm** products ship as PWAs—“install” from the browser 
 3. Run one mission test before disabling the web timer on weekdays.
 4. Keep web timers for cooking or Pomodoro blocks only.
 
-> **Try WakeLeap:** Need more than a URL timer? [Download WakeLeap](/download)—free in 2026 with all missions included.
+WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.
 
 ## Frequently Asked Questions About Web Based Alarms
 
@@ -421,7 +421,7 @@ Yes. Use a web based alarm for desk timers when awake, and WakeLeap on your phon
 
 ### How much does WakeLeap cost vs free web alarms?
 
-WakeLeap is free with all features in 2026, similar to many ad-supported web based alarm sites, but WakeLeap adds offline reliability and missions.`,
+The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.`,
     faqs: [
       {
         q: "What is a web based alarm?",
@@ -441,7 +441,7 @@ WakeLeap is free with all features in 2026, similar to many ad-supported web bas
       },
       {
         q: "How much does WakeLeap cost vs free web alarms?",
-        a: "WakeLeap is free with all features in 2026, similar to many ad-supported web based alarm sites, but WakeLeap adds offline reliability and missions.",
+        a: "WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.",
       },
     ],
   },
@@ -451,7 +451,7 @@ WakeLeap is free with all features in 2026, similar to many ad-supported web bas
     description:
       "An alarm clock website offers timers in the browser. Learn how to evaluate privacy and reliability—and when WakeLeap is the better mission alarm app than any alarm clock website.",
     datePublished: "2026-11-27",
-    dateModified: "2026-11-27",
+    dateModified: "2026-12-23",
     author: "WakeLeap Editorial Team",
     content: `## What Is an Alarm Clock Website?
 
@@ -473,7 +473,7 @@ A trustworthy **alarm clock website** should:
 - **Play audio after a user gesture** to satisfy browser policies.
 - **Warn you** that closing the tab cancels the alarm.
 
-No **alarm clock website** can promise the same lock-screen delivery as a native app. WakeLeap publishes verifiable product facts: triggers within about ±2 seconds, mission screen in about 1 second, offline core alarms, Android 8.0+ today.
+No **alarm clock website** can promise the same lock-screen delivery as a native app. WakeLeap publishes verifiable product facts: rings at the time you set, the challenge opens right away, offline core alarms, Android 8.0+ today.
 
 ## Alarm Clock Website vs WakeLeap Trust & Reliability Table
 

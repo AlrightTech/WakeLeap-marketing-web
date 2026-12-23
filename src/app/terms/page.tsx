@@ -1,59 +1,59 @@
 import { buildMetadata } from "@/lib/seo";
 import { SUPPORT_EMAIL } from "@/lib/site";
-import Section from "@/components/Section";
+import LegalPage, { type LegalBlock } from "@/components/LegalPage";
 
 export const metadata = buildMetadata({
-  title: "Terms of Service — WakeLeap",
-  description: "Terms of Service for WakeLeap, the mission-based alarm clock app by Dialed Labs Inc.",
+  title: "Terms of Service | WakeLeap",
+  description: "Terms for using WakeLeap, including how Premium subscriptions, the free trial, renewal and cancellation work.",
   path: "/terms",
 });
 
+const blocks: LegalBlock[] = [
+  {
+    paragraphs: [
+      "These terms cover your use of WakeLeap, provided by Dialed Labs Inc. (we, us). By using the app you agree to them.",
+    ],
+  },
+  {
+    heading: "Using the app",
+    paragraphs: [
+      "WakeLeap is for personal, non-commercial use. Please do not misuse it, try to reverse engineer it or interfere with how it works.",
+    ],
+  },
+  {
+    heading: "Free and Premium",
+    paragraphs: [
+      "WakeLeap is free to download and use. WakeLeap Premium is an optional subscription, monthly or yearly, that unlocks more features. The price for your country is shown in the app before you buy.",
+    ],
+    list: [
+      "Payment is charged to your Apple or Google account when you confirm the purchase, or when a free trial ends.",
+      "The yearly plan may start with a 3-day free trial for new subscribers. Cancel before it ends and you will not be charged.",
+      "Subscriptions renew automatically at the current price unless you cancel at least 24 hours before the end of the period.",
+      "You can manage or cancel in your App Store or Google Play account settings. Premium stays active until the end of the period you paid for.",
+      "Refunds are handled by Apple or Google under their own policies.",
+    ],
+  },
+  {
+    heading: "Alarms and your safety",
+    paragraphs: [
+      "Whether an alarm rings depends on your phone, its settings, battery and permissions. Do not rely on WakeLeap alone when missing an alarm could cause serious harm or loss.",
+      "Some challenges ask you to move or exercise. Choose ones that are safe for you, and stop if you feel unwell.",
+    ],
+  },
+  {
+    heading: "Disclaimer",
+    paragraphs: [
+      "WakeLeap is provided as is, without warranties of any kind. To the extent the law allows, we are not liable for missed alarms or for damages resulting from use of the app.",
+    ],
+  },
+  {
+    heading: "Changes",
+    paragraphs: [
+      "We may update these terms. If you keep using WakeLeap after a change, you accept the new version.",
+    ],
+  },
+];
+
 export default function TermsPage() {
-  return (
-    <Section eyebrow="Legal" title="Terms of Service" subtitle="Last updated: May 2026">
-      <div className="max-w-3xl space-y-4 text-muted leading-relaxed">
-        <p>
-          These Terms of Service govern your use of WakeLeap, a mission-based alarm
-          clock app provided by Dialed Labs Inc. (we, us, our). By using
-          WakeLeap, you agree to these terms.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Use of the app</h3>
-        <p>
-          WakeLeap is provided for personal, non-commercial use. You agree not to
-          misuse the App, attempt to reverse engineer it, or interfere with its
-          operation.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Cost</h3>
-        <p>
-          WakeLeap is free to use. There is no subscription, no trial, and no
-          paid tier. All WakeLeap features are free.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Accounts</h3>
-        <p>
-          You may use WakeLeap in guest mode with limited features. If you create an
-          account, you are responsible for keeping your credentials secure.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Disclaimer</h3>
-        <p>
-          WakeLeap is provided as is without warranties of any kind. We are not
-          liable for missed alarms or any damages resulting from use of the App.
-          Alarm reliability depends on device settings, battery optimization, and
-          permissions granted.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Changes to terms</h3>
-        <p>
-          We may update these Terms. Continued use of WakeLeap after changes
-          constitutes acceptance of the updated terms.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Contact</h3>
-        <p>
-          Questions about these Terms:{" "}
-          <a href={`mailto:${SUPPORT_EMAIL}`} className="text-accent hover:underline">
-            {SUPPORT_EMAIL}
-          </a>
-          .
-        </p>
-      </div>
-    </Section>
-  );
+  return <LegalPage title="Terms of Service" updated="December 23, 2026" blocks={blocks} email={SUPPORT_EMAIL} />;
 }

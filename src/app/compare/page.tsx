@@ -4,7 +4,7 @@ import { comparisons } from "@/lib/compare";
 import Section from "@/components/Section";
 
 export const metadata = buildMetadata({
-  title: "Compare WakeLeap — Alarm Clock App Comparisons",
+  title: "WakeLeap Compared With Other Alarm Apps",
   description:
     "Compare WakeLeap alarm clock app with Alarmy, Sleep as Android, and the default alarm clock. Mission types, snooze control, alarm sound, pricing, and platforms.",
   path: "/compare",
@@ -23,9 +23,9 @@ export default function CompareHub() {
     <>
       <JsonLd data={faqPageSchema(faqs)} />
       <Section
-        eyebrow="Alarm clock app comparisons"
-        title="Compare WakeLeap alarm clock app with other alarm clocks"
-        subtitle="WakeLeap is a mission-based alarm clock app. See how the WakeLeap alarm app stacks up against other alarm apps."
+        level={1}
+        title="How WakeLeap compares"
+        subtitle="Side by side with Alarmy, Sleep as Android and the alarm already on your phone."
       >
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {comparisons.map((c) => (
@@ -41,7 +41,7 @@ export default function CompareHub() {
                 {c.description}
               </p>
               <span className="mt-4 inline-block text-sm text-accent">
-                Read comparison →
+                Read comparison
               </span>
             </Link>
           ))}

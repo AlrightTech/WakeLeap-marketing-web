@@ -7,7 +7,7 @@ export const mathPosts: Post[] = [
     description:
       "A math alarm clock makes you solve problems to stop the alarm—but you can still snooze from under the covers. See how WakeLeap missions force real movement, with data, comparisons, and FAQ.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Math Alarm Clock?
 
@@ -17,7 +17,7 @@ Math alarm clocks became popular because they add cognitive friction to dismissa
 
 ## How Does a Math Alarm Clock Work?
 
-A math alarm clock typically shows addition, subtraction, multiplication, or division problems when the alarm fires. You solve them correctly to silence the sound, and many apps increase difficulty if you fail or snooze. WakeLeap works differently: WakeLeap triggers within about ±2 seconds of the set time, loads the mission screen in about 1 second, and keeps ringing until you complete a WakeLeap Mission such as Object Hunt, a Photo Mission, or push-ups.
+A math alarm clock typically shows addition, subtraction, multiplication, or division problems when the alarm fires. You solve them correctly to silence the sound, and many apps increase difficulty if you fail or snooze. WakeLeap works differently: WakeLeap rings at the time you set, opens the challenge right away, and keeps ringing until you complete a WakeLeap Mission such as Object Hunt, a Photo Mission, or push-ups.
 
 The standard math alarm clock flow looks like this:
 
@@ -46,7 +46,7 @@ A math alarm clock keeps your attention on the phone. WakeLeap missions move att
 | WakeLeap Photo Mission | Take target photo in another room | Standing, walking | Yes | Low | [Picture alarm clock](/blog/picture-alarm-clock) |
 | WakeLeap push-up alarm | Complete push-ups + confirm | Active on floor | Yes | Low | [Push-up alarm](/blog/pushup-alarm) |
 
-WakeLeap is free to use in 2026, with all missions included and no subscription. If you are comparing overall alarm categories, read the [best alarm clock app guide](/blog/alarm-clock-app) for a full feature checklist.
+WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. If you are comparing overall alarm categories, read the [best alarm clock app guide](/blog/alarm-clock-app) for a full feature checklist.
 
 ## Does a Math Alarm Clock Actually Get You Out of Bed?
 
@@ -56,7 +56,7 @@ The [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html) recommends 
 
 ### When is a math alarm clock enough?
 
-A math alarm clock may be enough if you wake easily, rarely return to sleep after dismissal, and only need a small barrier to tapping “off.” WakeLeap still offers value through configurable snooze limits and streak tracking, but WakeLeap missions shine when bed retention is the core issue.
+A math alarm clock may be enough if you wake easily, rarely return to sleep after dismissal, and only need a small barrier to tapping “off.” WakeLeap still offers value through snooze limits in Premium and streak tracking, but WakeLeap missions shine when bed retention is the core issue.
 
 ### When should you choose WakeLeap instead?
 
@@ -73,7 +73,7 @@ Practical difficulty guidelines for math alarm clocks:
 - **Pair with placement:** Some users put the phone across the room—closer to a WakeLeap-style outcome.
 - **Watch total wake time:** If solving takes five minutes in bed, you may be reinforcing a sleepy start.
 
-WakeLeap triggers quickly and moves you into a mission UI in about 1 second so time goes toward action, not prolonged screen staring. WakeLeap core alarms work offline, with settings stored on device.
+WakeLeap triggers quickly and moves you into a the challenge opens right away so time goes toward action, not prolonged screen staring. WakeLeap core alarms work offline, with settings stored on device.
 
 ## Setting Up a Better Wake-Up: Math Plus Movement
 
@@ -83,7 +83,7 @@ You can combine ideas without relying only on arithmetic. Some people use a math
 
 - **Audit your failure mode:** If you solve math then sleep, pick WakeLeap Object Hunt or Photo Mission.
 - **Pick a distant target:** Bathroom mirror, kitchen appliance, or hallway object works well in WakeLeap.
-- **Limit snooze:** WakeLeap supports configurable snooze limits or disabled snooze for accountability.
+- **Limit snooze:** WakeLeap supports snooze that stays off unless you allow it with Premium for accountability.
 - **Download and test:** [Download WakeLeap](/download) and run a test alarm before your first school or work morning.
 
 Explore mission details on [WakeLeap features](/features) and compare mission types in the [challenge alarm clock guide](/blog/challenge-alarm-clock).
@@ -118,7 +118,7 @@ Yes. WakeLeap core alarm and mission validation work offline. WakeLeap stores al
 
 ### How much does WakeLeap cost compared to math alarm clock apps?
 
-WakeLeap is free in 2026 with all missions included. Many math alarm clock apps use ads or subscriptions; WakeLeap has no subscription and no trial gate for missions.
+The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 `,
     faqs: [
       {
@@ -139,7 +139,7 @@ WakeLeap is free in 2026 with all missions included. Many math alarm clock apps 
       },
       {
         q: "How much does WakeLeap cost compared to math alarm clock apps?",
-        a: "WakeLeap is free in 2026 with all missions included. Many math alarm clock apps use ads or subscriptions; WakeLeap has no subscription and no trial gate for missions.",
+        a: "WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.",
       },
     ],
   },
@@ -149,7 +149,7 @@ WakeLeap is free in 2026 with all missions included. Many math alarm clock apps 
     description:
       "Puzzle alarm clocks make you complete brain teasers before silence—but you can still stay in bed. Learn how WakeLeap missions compare, with research links, a comparison table, and FAQ.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Puzzle Alarm Clock?
 
@@ -159,7 +159,7 @@ Puzzle alarm clocks target the same snooze problem as math alarms: unconscious d
 
 ## How Does a Puzzle Alarm Clock Work?
 
-A puzzle alarm clock presents a timed challenge when the alarm sounds. Examples include tile sliding, maze paths, barcode scanning, typing phrases, or matching symbols. Failure may increase difficulty or extend ringing. WakeLeap follows a different sequence: WakeLeap fires within about ±2 seconds, shows the assigned Mission in about 1 second, and continues audio until you complete that WakeLeap Mission.
+A puzzle alarm clock presents a timed challenge when the alarm sounds. Examples include tile sliding, maze paths, barcode scanning, typing phrases, or matching symbols. Failure may increase difficulty or extend ringing. WakeLeap follows a different sequence: WakeLeap rings at the time you set, shows the assigned Mission right away, and continues audio until you complete that WakeLeap Mission.
 
 Typical puzzle alarm clock steps:
 
@@ -195,7 +195,7 @@ Use this table to decide whether a puzzle alarm clock alone matches your morning
 | WakeLeap Object Hunt | Find + photograph item | Multiple rooms possible | High | Heavy sleepers | [Object hunt alarm](/blog/object-hunt-alarm) |
 | WakeLeap push-up alarm | Rep-based exercise | Bedroom floor | Medium–high | Fitness-minded users | [Push-up alarm](/blog/pushup-alarm) |
 
-If you are evaluating apps holistically, the [alarm clock app buyer guide](/blog/alarm-clock-app) lists reliability, snooze control, and offline behavior—areas where WakeLeap also documents ±2 second triggering and offline core alarms.
+If you are evaluating apps holistically, the [alarm clock app buyer guide](/blog/alarm-clock-app) lists reliability, snooze control, and offline behavior—areas where WakeLeap also works offline.
 
 ## Do Puzzle Alarm Clocks Work for Heavy Sleepers?
 
@@ -232,13 +232,13 @@ Install from Google Play via [download WakeLeap](/download). Test camera permiss
 
 ## Pricing and Availability in 2026
 
-Many puzzle alarm clock apps monetize through ads, one-time purchases, or subscriptions. WakeLeap is free with all mission types included—no subscription and no trial wall for core missions. WakeLeap runs on Android 8.0+; iOS 15+ is available. Offline core alarm functionality helps travelers and users with aggressive battery optimization.
+Many puzzle alarm clock apps monetize through ads, one-time purchases, or subscriptions. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. WakeLeap runs on Android 8.0+; iOS 15+ is available. Offline core alarm functionality helps travelers and users with aggressive battery optimization.
 
 | Product Type | Typical Cost Model | Leaves-Bed Requirement | WakeLeap Equivalent |
 |---|---|---|---|
 | Puzzle alarm clock app | Ads / subscription / paid unlock | Usually optional | Missions built-in |
 | Math alarm clock app | Freemium common | No | WakeLeap physical missions |
-| WakeLeap | $0, all missions | Yes, by mission design | Full [features](/features) |
+| WakeLeap | Free, optional Premium | Yes, by mission design | Full [features](/features) |
 
 > **Try WakeLeap:** Replace passive puzzle wins with real movement. [Download WakeLeap](/download) and schedule a Photo Mission tonight.
 
@@ -295,7 +295,7 @@ WakeLeap is on Android 8.0+ and iOS 15+. [Download WakeLeap](/download) for curr
     description:
       "Shopping for a math alarm clock app? Compare cognitive dismissal to WakeLeap’s mission-based alarm app—with specs, a comparison table, authoritative links, and five FAQs.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Math Alarm Clock App?
 
@@ -317,9 +317,9 @@ Math alarm clock apps typically bundle arithmetic difficulty settings, multiple 
 
 **WakeLeap alarm clock app features relevant to former math users:**
 
-- **Mission-based dismissal:** Five mission types instead of math-only gates.
-- **Trigger precision:** About ±2 seconds from scheduled time.
-- **Fast mission UI:** About 1 second to load mission screen.
+- **Mission-based dismissal:** 14 wake-up challenges instead of math-only gates.
+- **Trigger precision:** Rings at the scheduled time.
+- **Fast start:** The challenge opens with the alarm.
 - **Snooze limits or off:** Configurable in WakeLeap.
 - **Offline reliability:** Core WakeLeap alarm functions without internet.
 
@@ -338,10 +338,10 @@ The [CDC sleep resources](https://www.cdc.gov/sleep/index.html) highlight consis
 | Dismissal method | Correct numeric answer | Complete a Mission |
 | In-bed dismissal possible | Often yes | Missions require action; not designed for in-bed off |
 | Mission types | Math only | Object Hunt, Photo, push-ups, Make Your Bed, Bible verse |
-| Snooze control | Varies; sometimes unlimited | Configurable limits; can disable |
-| Trigger accuracy | Varies by device/OS | About ±2 seconds in WakeLeap |
+| Snooze control | Varies; sometimes unlimited | Off by default; limits with Premium |
+| Trigger accuracy | Varies by device/OS | At the set time in WakeLeap |
 | Offline core alarm | Often yes | Yes for WakeLeap core |
-| Price (2026) | Ads / IAP / subscription common | $0, all missions included |
+| Price (2026) | Ads / IAP / subscription common | Free, optional Premium |
 
 WakeLeap photo missions are explained in the [picture alarm clock guide](/blog/picture-alarm-clock). Object-based hunts are in the [object hunt alarm article](/blog/object-hunt-alarm). Exercise missions appear in the [push-up alarm guide](/blog/pushup-alarm).
 
@@ -385,13 +385,13 @@ Link mission choice to your home layout. Hallway photos work when bedroom target
 
 ## 2026 Pricing and Store Availability
 
-WakeLeap is free on Google Play with all missions unlocked. Many math alarm clock apps use freemium economics: free with ads, paid to remove ads, or subscription for “pro” math packs. WakeLeap has no subscription and no trial paywall for missions in 2026.
+WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. Many math alarm clock apps use freemium economics: free with ads, paid to remove ads, or subscription for “pro” math packs. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 
 | App Category | Example Cost Pattern | WakeLeap (2026) |
 |---|---|---|
 | Math alarm clock app | Free + ads | $0 |
 | Math alarm clock app Pro | $2.99–$9.99/mo typical range in category | Included |
-| WakeLeap | — | $0 all features |
+| WakeLeap | — | Free, optional Premium |
 
 WakeLeap is also available on iOS 15+. Android minimum is 8.0+. Review live [features](/features) before migrating enterprise or school schedules.
 
@@ -415,7 +415,7 @@ You can, but dual alarms risk confusion. WakeLeap recommends one authoritative a
 
 ### How accurate is WakeLeap compared to other alarm clock apps?
 
-WakeLeap targets about ±2 seconds trigger accuracy and about 1 second mission screen load time in 2026 documentation.
+WakeLeap rings at the set time, and the challenge opens with the alarm.
 
 ### Where can I compare WakeLeap to other alarm apps?
 
@@ -436,7 +436,7 @@ Read the [alarm clock app guide](/blog/alarm-clock-app) and explore [challenge a
       },
       {
         q: "How accurate is WakeLeap compared to other alarm clock apps?",
-        a: "WakeLeap targets about ±2 seconds trigger accuracy and about 1 second mission screen load time in 2026 documentation.",
+        a: "WakeLeap rings at the set time, and the challenge opens with the alarm.",
       },
       {
         q: "Where can I compare WakeLeap to other alarm apps?",
@@ -450,7 +450,7 @@ Read the [alarm clock app guide](/blog/alarm-clock-app) and explore [challenge a
     description:
       "A puzzle alarm clock app adds brain games to wake-up—but may not get you out of bed. Compare top puzzle patterns to WakeLeap missions, with data, tables, and FAQs.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Puzzle Alarm Clock App?
 
@@ -485,10 +485,10 @@ WakeLeap growth among former puzzle app users often follows a pattern: puzzle su
 | Primary friction | On-device games / scans | Missions in physical space |
 | Requires leaving bed | Only if user designs it | Built into Photo / Hunt / exercise missions |
 | Number of challenge types | Many mini-games | 5 structured missions |
-| Snooze | Often allowed with penalties | Configurable limits; can disable |
+| Snooze | Often allowed with penalties | Off by default; limits with Premium |
 | Loud / silent override | Varies | Independent volume, silent override, vibration |
 | Offline alarm | Usually supported | WakeLeap core offline |
-| Cost | Freemium common | Free, all missions |
+| Cost | Freemium common | Free, optional Premium |
 
 For mission philosophy, read [challenge alarm clock](/blog/challenge-alarm-clock). For app-level buying criteria—timing, audio, offline—use the [alarm clock app](/blog/alarm-clock-app) pillar.
 
@@ -509,7 +509,7 @@ Use a puzzle alarm clock app if you are a light sleeper, enjoy games, and alread
 - Solve puzzles half-asleep in bed.
 - Snooze after “winning” the challenge.
 - Want exercise integrated via [push-up alarm](/blog/pushup-alarm).
-- Need a single free app with every mission included.
+- WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 
 Students, parents, and shift workers in the WakeLeap audience often need deterministic outcomes, not novelty. WakeLeap optimizes for repeatability over gamified variance.
 
@@ -532,7 +532,7 @@ Exact alarm APIs on Android 12+ require user approval. Both puzzle apps and Wake
 
 ## Reviews and Ratings: How to Read Puzzle Alarm App Listings
 
-Store ratings for puzzle alarm clock apps often mix genuine wake-up wins with complaints about ads, battery drain, and alarm reliability after OS updates. Read recent one-star reviews for patterns: missed alarms matter more than puzzle variety. WakeLeap users evaluating migration should prioritize trigger reliability, which WakeLeap documents at about ±2 seconds, and offline behavior described on [WakeLeap features](/features).
+Store ratings for puzzle alarm clock apps often mix genuine wake-up wins with complaints about ads, battery drain, and alarm reliability after OS updates. Read recent one-star reviews for patterns: missed alarms matter more than puzzle variety. WakeLeap users evaluating migration should prioritize trigger reliability and offline behavior described on [WakeLeap features](/features).
 
 When reviewers say “I beat the puzzle asleep,” that is a signal the challenge is cognitive-only. WakeLeap reviews and mission guides focus on whether the user left bed—check mission articles like [picture alarm clock](/blog/picture-alarm-clock) for setup that prevents cheating from under covers. Third-party roundups in the [alarm clock app](/blog/alarm-clock-app) guide help compare categories without trusting single star averages.
 
@@ -542,7 +542,7 @@ Watch for vague “AI adaptive puzzles” without alarm timing specs, mandatory 
 
 ## Pricing Landscape in 2026
 
-WakeLeap remains $0 with all missions. Puzzle alarm clock apps frequently charge monthly for premium puzzles or ad removal. Total cost of ownership favors WakeLeap for users who would otherwise subscribe.
+WakeLeap stays free with five challenges. Puzzle alarm clock apps frequently charge monthly for premium puzzles or ad removal. Total cost of ownership favors WakeLeap for users who would otherwise subscribe.
 
 > **Try WakeLeap:** Trade mini-game fatigue for missions that pull you upright. [Download WakeLeap](/download) tonight.
 
@@ -556,7 +556,7 @@ Puzzle alarm clock apps work for users who need moderate friction and consistent
 
 ### How is WakeLeap different from puzzle alarm apps?
 
-WakeLeap replaces puzzle dismissal with mission completion in the real environment, with five mission types and free access in 2026.
+WakeLeap replaces puzzle dismissal with mission completion in the real environment, with 14 wake-up challenges, five of them free in 2026.
 
 ### Which WakeLeap mission feels most like a puzzle?
 
@@ -566,7 +566,7 @@ Object Hunt is the closest: you search, remember locations, and photograph targe
 
 WakeLeap focuses on object photos, push-ups, bed-making, Bible verse reading, and hunts—not barcode scanning. Users wanting barcode behavior can replicate hunts with unique objects.
 
-### Where do I learn about all WakeLeap missions?
+### Where do I learn about all 14 WakeLeap challenges?
 
 Visit [features](/features) and the [challenge alarm clock](/blog/challenge-alarm-clock) article, plus [picture alarm clock](/blog/picture-alarm-clock), [object hunt alarm](/blog/object-hunt-alarm), and [push-up alarm](/blog/pushup-alarm).
 `,
@@ -577,7 +577,7 @@ Visit [features](/features) and the [challenge alarm clock](/blog/challenge-alar
       },
       {
         q: "How is WakeLeap different from puzzle alarm apps?",
-        a: "WakeLeap replaces puzzle dismissal with mission completion in the real environment, with five mission types and free access in 2026.",
+        a: "WakeLeap replaces puzzle dismissal with mission completion in the real environment, with 14 wake-up challenges, five of them free in 2026.",
       },
       {
         q: "Which WakeLeap mission feels most like a puzzle?",
@@ -588,7 +588,7 @@ Visit [features](/features) and the [challenge alarm clock](/blog/challenge-alar
         a: "WakeLeap focuses on object photos, push-ups, bed-making, Bible verse reading, and hunts—not barcode scanning. Users wanting barcode behavior can replicate hunts with unique objects.",
       },
       {
-        q: "Where do I learn about all WakeLeap missions?",
+        q: "Where do I learn about all 14 WakeLeap challenges?",
         a: "Visit features and the challenge alarm clock article, plus picture alarm clock, object hunt alarm, and push-up alarm guides.",
       },
     ],
@@ -599,7 +599,7 @@ Visit [features](/features) and the [challenge alarm clock](/blog/challenge-alar
     description:
       "An alarm that makes you do math can block sleepy taps—but often keeps you in bed. See research, comparisons to WakeLeap missions, setup tips, and five FAQs.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is an Alarm That Makes You Do Math?
 
@@ -617,8 +617,8 @@ Math dismissal increases time-on-task before silence. That can help. It does not
 
 When the alarm rings, you see problems such as “17 × 3” or chained additions. Correct entries stop audio; wrong entries may extend ringing or escalate difficulty. Some apps add speaking answers or multiple steps. WakeLeap’s day-to-day flow:
 
-- WakeLeap alarm fires within about ±2 seconds.
-- Mission screen loads in about 1 second.
+- WakeLeap alarm rings at the time you set.
+- the challenge opens right away.
 - You execute the Mission—walk, photograph, push-ups, etc.
 - WakeLeap validates completion and ends audio.
 
@@ -642,7 +642,7 @@ Users sometimes crank math difficulty until mornings feel hostile. Hostility bre
 | Can dismiss in bed? | Usually yes | No, for movement missions |
 | Builds morning steps? | Unlikely | Yes, with Hunt / Photo |
 | Adds exercise? | No | Yes, push-up mission |
-| Free in 2026? | Varies | Yes, all missions |
+| Free in 2026? | Varies | Yes, 5 challenges |
 | Offline core? | Often | Yes |
 
 Broader app selection guidance: [alarm clock app](/blog/alarm-clock-app).
@@ -706,7 +706,7 @@ Exercise missions like WakeLeap push-ups should respect physical limits. Modify 
 
 ## WakeLeap Availability and Cost
 
-WakeLeap is free with all missions on Android 8.0+. iOS 15+ is available. No subscription. Missions work offline once configured.
+WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. iOS 15+ is available.  Missions work offline once configured.
 
 > **Try WakeLeap:** If your math alarm stops sound but mornings still fail, [download WakeLeap](/download) and pick a movement mission.
 
@@ -728,7 +728,7 @@ Heavy sleepers often need loud audio plus out-of-bed proof. WakeLeap Object Hunt
 
 ### How fast does WakeLeap load compared to math alarms?
 
-WakeLeap loads the mission screen in about 1 second after trigger, with about ±2 second schedule accuracy.
+WakeLeap opens the challenge right away when the alarm rings.
 
 ### Where can I see all WakeLeap dismissal types?
 
@@ -749,7 +749,7 @@ Read [features](/features), [challenge alarm clock](/blog/challenge-alarm-clock)
       },
       {
         q: "How fast does WakeLeap load compared to math alarms?",
-        a: "WakeLeap loads the mission screen in about 1 second after trigger, with about ±2 second schedule accuracy.",
+        a: "WakeLeap opens the challenge right away when the alarm rings.",
       },
       {
         q: "Where can I see all WakeLeap dismissal types?",

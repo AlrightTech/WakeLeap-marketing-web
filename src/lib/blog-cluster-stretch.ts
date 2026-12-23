@@ -7,13 +7,13 @@ export const stretchPosts: Post[] = [
     description:
       "Morning stretching exercises work best after you leave bed. Learn a practical order, sample moves, CDC-aligned movement context, and how WakeLeap missions gate stretching so you actually do it.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Are Morning Stretching Exercises?
 
-Morning stretching exercises are gentle movements that lengthen muscles and open joints after sleep. In 2026, morning stretching exercises fail when they stay on a pillow: you need to stand up first. WakeLeap, a free mission-based alarm clock app by Dialed Labs Inc., can force that first step with a Physical Exercise Mission (push-ups with manual confirmation at launch; sensor counting planned) or an Object Hunt Mission before your morning stretching exercises begin.
+Morning stretching exercises are gentle movements that lengthen muscles and open joints after sleep. In 2026, morning stretching exercises fail when they stay on a pillow: you need to stand up first. WakeLeap, a free mission-based alarm clock app by Dialed Labs Inc., can force that first step with a Physical Exercise Mission or an Object Hunt Mission before your morning stretching exercises begin.
 
-The [CDC physical activity guidelines](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) recommend that adults move regularly and include muscle-strengthening activity on at least two days per week. Morning stretching exercises are not a full workout program, but morning stretching exercises support mobility and can pair with the brief movement WakeLeap requires at wake-up. WakeLeap triggers within roughly ±2 seconds of the set time and loads the mission screen in about 1 second on Android 8.0+ and iOS 15+.
+The [CDC physical activity guidelines](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) recommend that adults move regularly and include muscle-strengthening activity on at least two days per week. Morning stretching exercises are not a full workout program, but morning stretching exercises support mobility and can pair with the brief movement WakeLeap requires at wake-up. WakeLeap rings at the time you set and opens the challenge right away on Android 8.0+ and iOS 15+.
 
 ![Image placeholder: person performing morning stretching exercises standing on a mat after getting out of bed](/images/blog/morning-stretching-exercises.jpg)
 
@@ -23,7 +23,7 @@ The [CDC physical activity guidelines](https://www.cdc.gov/physical-activity-bas
 - **Skipped reps:** A tap-dismiss alarm lets you postpone morning stretching exercises indefinitely.
 - **WakeLeap fix:** WakeLeap requires a mission before silence, so morning stretching exercises start on your feet.
 
-> **Try WakeLeap:** Gate your morning stretching exercises with a [push-up alarm](/blog/pushup-alarm) or Object Hunt mission, then stretch. [Download WakeLeap](/download) — free, all features included.
+> **Try WakeLeap:** Gate your morning stretching exercises with a [push-up alarm](/blog/pushup-alarm) or Object Hunt mission, then stretch. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 
 ## Why Do Morning Stretching Exercises Fail in Bed?
 
@@ -57,7 +57,7 @@ The CDC physical activity guidelines encourage adults to move more and sit less;
 
 ## How Should You Order WakeLeap, Strength, and Morning Stretching Exercises?
 
-You should order wake-up as WakeLeap mission first, optional brief strength second, then morning stretching exercises. WakeLeap Physical Exercise Mission uses push-ups with manual confirmation at launch; WakeLeap plans sensor-based counting later. After push-ups, morning stretching exercises can address chest and hip tightness from sleep posture.
+You should order wake-up as WakeLeap mission first, optional brief strength second, then morning stretching exercises. WakeLeap Physical Exercise asks you to tap once for each rep. After push-ups, morning stretching exercises can address chest and hip tightness from sleep posture.
 
 **Recommended 2026 sequence for morning stretching exercises:**
 1. **WakeLeap alarm:** Complete push-ups or Object Hunt on WakeLeap (~1–3 minutes).
@@ -66,7 +66,7 @@ You should order wake-up as WakeLeap mission first, optional brief strength seco
 4. **Morning stretching exercises:** Hold static stretches 20–45 seconds; breathe steadily.
 5. **Day start:** Breakfast or shower—morning stretching exercises stay under 10 minutes unless your clinician suggests more.
 
-WakeLeap stores settings on device; WakeLeap core alarm and Mission validation work offline. WakeLeap is free with all mission types. If push-ups are not appropriate for your shoulders, use WakeLeap Object Hunt instead and keep morning stretching exercises clinician-approved.
+WakeLeap stores settings on device; WakeLeap core alarm and Mission validation work offline. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. If push-ups are not appropriate for your shoulders, use WakeLeap Object Hunt instead and keep morning stretching exercises clinician-approved.
 
 ## When Should You See a Clinician Instead of Adding Morning Stretching Exercises?
 
@@ -100,7 +100,7 @@ Morning stretching exercises in bed can feel pleasant, but they rarely fix snooz
 
 ### Is WakeLeap free for a stretch-focused wake-up?
 
-WakeLeap is free in 2026 with all features—Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse. [Download WakeLeap](/download) and pair it with morning stretching exercises tonight.
+The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. [Download WakeLeap](/download) and pair it with morning stretching exercises tonight.
 `,
     faqs: [
       {
@@ -121,7 +121,7 @@ WakeLeap is free in 2026 with all features—Object Hunt, Physical Exercise, Pho
       },
       {
         q: "Is WakeLeap free for a stretch-focused wake-up?",
-        a: "WakeLeap is free in 2026 with all features—Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse. Download WakeLeap and pair it with morning stretching exercises.",
+        a: "WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. Download WakeLeap and pair it with morning stretching exercises.",
       },
     ],
   },
@@ -131,11 +131,11 @@ WakeLeap is free in 2026 with all features—Object Hunt, Physical Exercise, Pho
     description:
       "Build a morning stretch routine you repeat daily. See the WakeLeap-first sequence, timing table, CDC context, and links to morning stretching exercises that start after you leave bed.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Morning Stretch Routine?
 
-A morning stretch routine is a fixed sequence of stretches you perform at the same time each day after waking. In 2026, a morning stretch routine that begins in bed often dies at the alarm. WakeLeap, by Dialed Labs Inc., anchors a morning stretch routine by requiring a Mission—push-ups (manual confirmation at launch; sensor counting planned) or Object Hunt—before the WakeLeap alarm stops, so your morning stretch routine starts standing.
+A morning stretch routine is a fixed sequence of stretches you perform at the same time each day after waking. In 2026, a morning stretch routine that begins in bed often dies at the alarm. WakeLeap, by Dialed Labs Inc., anchors a morning stretch routine by requiring a Mission—push-ups or Object Hunt—before the WakeLeap alarm stops, so your morning stretch routine starts standing.
 
 A morning stretch routine differs from random stretching because a morning stretch routine uses cues, order, and duration. The [CDC physical activity guidelines](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) recommend regular movement for adults; a morning stretch routine adds structure to light activity at daybreak. WakeLeap is free on Android 8.0+ and iOS 15+.
 
@@ -148,7 +148,7 @@ A morning stretch routine differs from random stretching because a morning stret
 A morning stretch routine needs WakeLeap first because the hardest part is leaving bed, not knowing which stretch comes next. WakeLeap turns dismissal into action; after the WakeLeap Mission, your morning stretch routine has a clear clock start. Without WakeLeap, a morning stretch routine competes with snooze and phone scrolling.
 
 **Morning stretch routine benefits after WakeLeap:**
-- **Predictable start time:** WakeLeap fires within ~±2 seconds; morning stretch routine begins right after.
+- **Predictable start time:** WakeLeap rings at the time you set; morning stretch routine begins right after.
 - **Less decision fatigue:** WakeLeap picks the first task; your morning stretch routine follows a script.
 - **Offline reliability:** WakeLeap core alarm works offline—your morning stretch routine is not Wi-Fi dependent.
 - **Measurable streaks:** WakeLeap tracks missions; pair that visibility with morning stretch routine consistency.
@@ -182,7 +182,7 @@ You build habit cues for a morning stretch routine by linking every stretch bloc
 - **Reward cue:** Coffee or shower only after morning stretch routine step 6.
 - **Social cue:** Optional streak share after WakeLeap mission.
 
-Integrate with [morning routine](/blog/morning-routine) and [challenge alarm clock](/blog/challenge-alarm-clock) tactics when snoozing persists. WakeLeap allows configurable snooze limits or disabled snooze.
+Integrate with [morning routine](/blog/morning-routine) and [challenge alarm clock](/blog/challenge-alarm-clock) tactics when snoozing persists. WakeLeap allows snooze that stays off unless you allow it with Premium.
 
 ## What Mistakes Break a Morning Stretch Routine?
 
@@ -247,11 +247,11 @@ See the pillar guide [morning stretching exercises](/blog/morning-stretching-exe
     description:
       "Compare the best morning stretch routine styles for snoozers, athletes, and beginners. Rankings assume a WakeLeap mission gate, CDC movement context, and clinician checks for injuries.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is the Best Morning Stretch Routine?
 
-The best morning stretch routine is the shortest sequence you complete after leaving bed—not the longest list copied from social media. In 2026, the best morning stretch routine for most people starts with WakeLeap, a free mission-based alarm by Dialed Labs Inc., because the best morning stretch routine fails when the alarm is one tap. WakeLeap uses push-ups with manual confirmation at launch (sensor counting planned) or Object Hunt before your best morning stretch routine begins.
+The best morning stretch routine is the shortest sequence you complete after leaving bed—not the longest list copied from social media. In 2026, the best morning stretch routine for most people starts with WakeLeap, a free mission-based alarm by Dialed Labs Inc., because the best morning stretch routine fails when the alarm is one tap. WakeLeap uses push-ups that you count with a tap or Object Hunt before your best morning stretch routine begins.
 
 The CDC physical activity guidelines recommend adults move regularly and include muscle-strengthening work weekly. The best morning stretch routine supports flexibility while WakeLeap supplies a brief strengthening or locomotion primer. WakeLeap runs on Android 8.0+ and iOS 15+.
 
@@ -364,11 +364,11 @@ Pick rank #1 from the table, set WakeLeap for tomorrow, and read [morning stretc
     description:
       "Make daily morning stretch a reflex with WakeLeap streaks, cue stacking, CDC-aligned movement context, and links to morning stretching exercises and routines.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Daily Morning Stretch?
 
-A daily morning stretch is the commitment to move through your stretch sequence every wake-up day, not only when you feel stiff. In 2026, a daily morning stretch habit survives when the first minute is automatic. WakeLeap, a free mission-based alarm clock by Dialed Labs Inc., makes daily morning stretch possible by blocking one-tap dismissal until you complete push-ups (manual confirmation at launch; sensor counting planned) or Object Hunt.
+A daily morning stretch is the commitment to move through your stretch sequence every wake-up day, not only when you feel stiff. In 2026, a daily morning stretch habit survives when the first minute is automatic. WakeLeap, a free mission-based alarm clock by Dialed Labs Inc., makes daily morning stretch possible by blocking one-tap dismissal until you complete push-ups or Object Hunt.
 
 Daily morning stretch supports mobility and body awareness. The [CDC physical activity guidelines](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) encourage adults to sit less and move more across the week; a daily morning stretch is one anchor point. WakeLeap operates on Android 8.0+ and iOS 15+.
 
@@ -385,7 +385,7 @@ Daily morning stretch fails without accountability because motivation is lowest 
 - **Fixed wake time:** Daily morning stretch needs the same cue daily.
 - **Short default set:** Five to eight moves protect daily morning stretch on hard days.
 - **Offline WakeLeap alarm:** Daily morning stretch does not depend on Wi-Fi.
-- **Free access:** WakeLeap costs $0—daily morning stretch has no paywall.
+- **Free access:** WakeLeap is free to use with five challenges.
 
 Link daily morning stretch to [morning stretching exercises](/blog/morning-stretching-exercises), your [morning stretch routine](/blog/morning-stretch-routine), or a ranked pick from [best morning stretch routine](/blog/best-morning-stretch-routine).
 
@@ -413,7 +413,7 @@ A 7-day plan starts daily morning stretch by keeping moves identical while WakeL
 - **Day 6:** Same as Day 5; disable WakeLeap snooze if you slipped.
 - **Day 7:** Review streak; plan next week daily morning stretch.
 
-WakeLeap mission screen loads in ~1 second; daily morning stretch begins within minutes of the WakeLeap trigger at ±2 seconds accuracy.
+WakeLeap the challenge opens right away; daily morning stretch begins within minutes of the alarm.
 
 ## When Should You Pause Daily Morning Stretch?
 
@@ -447,7 +447,7 @@ Choose WakeLeap Object Hunt for daily morning stretch if you need walking; choos
 
 ### How does WakeLeap pricing affect daily morning stretch?
 
-WakeLeap is free with all features in 2026. Daily morning stretch costs time only—[download WakeLeap](/download) to start.
+WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. Daily morning stretch costs time only—[download WakeLeap](/download) to start.
 `,
     faqs: [
       {
@@ -468,7 +468,7 @@ WakeLeap is free with all features in 2026. Daily morning stretch costs time onl
       },
       {
         q: "How does WakeLeap pricing affect daily morning stretch?",
-        a: "WakeLeap is free with all features in 2026. Daily morning stretch costs time only—download WakeLeap to start.",
+        a: "The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. Daily morning stretch costs time only—download WakeLeap to start.",
       },
     ],
   },

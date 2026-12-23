@@ -7,13 +7,13 @@ export const missionPosts: Post[] = [
     description:
       "A picture alarm clock stops only after you take a photo. Learn how WakeLeap uses a photo mission to get you out of bed, with setup steps, data, and FAQ.",
     datePublished: "2026-05-10",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Picture Alarm Clock?
 
 A picture alarm clock is an alarm clock app that stops ringing only after you take a photo of a chosen subject, such as a bathroom sink, a kitchen counter, or a window. WakeLeap uses a picture alarm clock mission to force your eyes open, your body out of bed, and your attention on a real-world task before the WakeLeap alarm can be silenced. In 2026, WakeLeap makes the camera the off switch so a sleepy tap cannot dismiss the WakeLeap alarm.
 
-A picture alarm clock works differently from a standard alarm clock because a picture alarm clock requires proof of movement. WakeLeap keeps the WakeLeap alarm ringing until WakeLeap receives a valid photo taken in the moment. WakeLeap triggers the alarm within about ±2 seconds of the set time, and WakeLeap loads the mission screen in about 1 second so the WakeLeap picture alarm clock flow starts immediately.
+A picture alarm clock works differently from a standard alarm clock because a picture alarm clock requires proof of movement. WakeLeap keeps the WakeLeap alarm ringing until WakeLeap receives a valid photo taken in the moment. WakeLeap triggers the alarm on time of the set time, and WakeLeap opens the challenge right away so the WakeLeap picture alarm clock flow starts immediately.
 
 ## How Does a Picture Alarm Clock Work in WakeLeap?
 
@@ -23,8 +23,8 @@ The WakeLeap picture alarm clock sequence is simple and intentional:
 
 - **Set the alarm:** You choose a time, repeat days, and label in the WakeLeap alarm screen.
 - **Pick the Photo Mission:** You select the WakeLeap Photo Mission and choose a subject in another room.
-- **Wake up on time:** WakeLeap triggers the alarm within about ±2 seconds at the scheduled time in 2026.
-- **Complete the photo:** WakeLeap opens the camera in about 1 second, and you photograph the chosen subject to stop the WakeLeap alarm.
+- **Wake up on time:** WakeLeap triggers the alarm on time at the scheduled time in 2026.
+- **Complete the photo:** WakeLeap opens the camera right away, and you photograph the chosen subject to stop the WakeLeap alarm.
 
 WakeLeap uses this picture alarm clock flow because movement and visual focus help break sleep inertia. Research summarized by the [Sleep Foundation](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) notes that sleep inertia can impair alertness, thinking, and performance for 15 to 60 minutes after waking. A WakeLeap picture alarm clock mission interrupts that groggy window by making you stand, walk, and aim the camera.
 
@@ -41,7 +41,7 @@ Standard alarms fail many heavy sleepers because the brain can dismiss them duri
 | WakeLeap push-up alarm | Complete push-ups | Yes | Low | Fitness-focused users |
 | WakeLeap object hunt alarm | Find and photograph an object | Yes | Low | People who need to leave bed |
 
-WakeLeap gives you control over snooze behavior. WakeLeap supports configurable snooze limits, and WakeLeap can also disable snooze entirely so the WakeLeap picture alarm clock mission is the only dismissal path.
+WakeLeap gives you control over snooze behavior. WakeLeap supports snooze limits in Premium, and WakeLeap can also disable snooze entirely so the WakeLeap picture alarm clock mission is the only dismissal path.
 
 ## How Do You Set Up a Picture Alarm Clock in WakeLeap?
 
@@ -66,13 +66,13 @@ WakeLeap picture alarm clock users often pair the mission with a morning plan. I
 
 ## WakeLeap Picture Alarm Clock Pricing and Availability
 
-WakeLeap is a free picture alarm clock. All WakeLeap features are free to use, with no subscription and no trial. WakeLeap is available on Google Play, and the WakeLeap is on iOS 15+ too.
+WakeLeap is a free picture alarm clock. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. WakeLeap is available on Google Play, and the WakeLeap is on iOS 15+ too.
 
 | WakeLeap Plan | Price (2026) | Picture Alarm Clock Access | Best For |
 |---|---:|---|---|
 | WakeLeap Free | $0 | Basic alarms and selected mission access | Trying WakeLeap |
 | WakeLeap Free | $0 | All mission access | Testing WakeLeap missions |
-| WakeLeap Free | $0 | All missions, configurable snooze, all controls | Daily WakeLeap users |
+| WakeLeap Free | $0 | 5 challenges, 7 sounds, no ads | Daily WakeLeap users |
 
 > **Try WakeLeap:** If you want a picture alarm clock that makes you get up, [download WakeLeap](/download) and set your first WakeLeap Photo Mission tonight.
 
@@ -127,17 +127,17 @@ The WakeLeap is available on Google Play and the App Store (iOS 15+). You can ch
     description:
       "A push-up alarm makes you move before the alarm stops. Learn how WakeLeap uses exercise missions, manual confirmation, and habit-building wake-up steps.",
     datePublished: "2026-05-10",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Push-Up Alarm?
 
 A push-up alarm is an alarm clock app mission that stops only after you complete a set number of push-ups. WakeLeap uses a push-up alarm mission to turn waking up into physical movement, so WakeLeap users cannot silence the WakeLeap alarm while staying in bed. In 2026, WakeLeap makes exercise the off switch by requiring push-up completion before the WakeLeap alarm stops.
 
-A push-up alarm works because movement raises alertness faster than passive dismissal. WakeLeap triggers the WakeLeap alarm within about ±2 seconds and shows the WakeLeap mission screen in about 1 second. WakeLeap keeps the alarm sound active until the WakeLeap push-up alarm mission is completed, which helps heavy sleepers and routine builders start the day with action.
+A push-up alarm works because movement raises alertness faster than passive dismissal. WakeLeap triggers the WakeLeap alarm on time and shows the WakeLeap mission screen right away. WakeLeap keeps the alarm sound active until the WakeLeap push-up alarm mission is completed, which helps heavy sleepers and routine builders start the day with action.
 
 ## How Does the WakeLeap Push-Up Alarm Work?
 
-The WakeLeap push-up alarm works by attaching a Physical Exercise Mission to a WakeLeap alarm and requiring confirmation after the push-ups are done. WakeLeap does not stop for a tap or swipe; WakeLeap waits until the WakeLeap push-up alarm mission is completed. At launch, WakeLeap uses manual confirmation for push-ups, and WakeLeap plans sensor-based counting as a future enhancement.
+The WakeLeap push-up alarm works by attaching a Physical Exercise Mission to a WakeLeap alarm and requiring confirmation after the push-ups are done. WakeLeap does not stop for a tap or swipe; WakeLeap waits until the WakeLeap push-up alarm mission is completed. WakeLeap asks you to tap once for each push-up.
 
 The WakeLeap push-up alarm flow is straightforward:
 
@@ -182,17 +182,17 @@ A WakeLeap push-up alarm is best for people who want movement built into their m
 
 WakeLeap push-up alarm users often combine movement with routine planning. After completing the WakeLeap mission, you can follow a simple plan from the [WakeLeap morning routine guide](/blog/morning-routine). If your biggest issue is getting out of bed at all, the [WakeLeap guide for heavy sleepers](/blog/heavy-sleeper-wake-up) offers practical steps.
 
-WakeLeap also supports other mission styles. You can alternate the WakeLeap push-up alarm with the [WakeLeap object hunt alarm](/blog/object-hunt-alarm) when you want movement without floor exercise. WakeLeap keeps all mission types in one app so the WakeLeap alarm system stays flexible.
+WakeLeap also supports other mission styles. You can alternate the WakeLeap push-up alarm with the [WakeLeap object hunt alarm](/blog/object-hunt-alarm) when you want movement without floor exercise. WakeLeap keeps every challenge in one app so the WakeLeap alarm system stays flexible.
 
 ## WakeLeap Push-Up Alarm Pricing and Device Support
 
-WakeLeap offers the push-up alarm mission as part of the free mission-based alarm experience. All WakeLeap features are free to use, with no subscription and no trial. WakeLeap works on Android 8.0+ and iOS 15+, and WakeLeap core alarm features work offline.
+The push-up alarm is part of WakeLeap Premium. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. WakeLeap works on Android 8.0+ and iOS 15+, and WakeLeap core alarm features work offline.
 
 | WakeLeap Feature | Included |
 |---|---|---|
 | Basic WakeLeap alarms | Included | Included |
-| WakeLeap push-up alarm mission | Included with all features |
-| Configurable snooze limits | Limited | Included |
+| WakeLeap push-up alarm mission | Part of Premium |
+| Snooze limits | Limited | With Premium |
 | Price | $0 | Free |
 
 > **Try WakeLeap:** Ready to turn your alarm into action? [Download WakeLeap](/download) and set up a WakeLeap push-up alarm for tomorrow morning.
@@ -205,7 +205,7 @@ A push-up alarm in WakeLeap is a Physical Exercise Mission that requires you to 
 
 ### Does WakeLeap count push-ups automatically?
 
-WakeLeap currently uses manual confirmation for the WakeLeap push-up alarm mission at launch. WakeLeap plans sensor-based push-up counting as a future enhancement. Until then, WakeLeap users complete the reps and confirm completion in the WakeLeap app.
+In the push-up alarm you tap once for each rep. Until then, WakeLeap users complete the reps and confirm completion in the WakeLeap app.
 
 ### Is a push-up alarm good for heavy sleepers?
 
@@ -226,7 +226,7 @@ Yes, the core WakeLeap alarm and WakeLeap push-up alarm mission work offline. Wa
       },
       {
         q: "Does WakeLeap count push-ups automatically?",
-        a: "WakeLeap currently uses manual confirmation for the WakeLeap push-up alarm mission at launch. WakeLeap plans sensor-based push-up counting as a future enhancement. Until then, WakeLeap users complete the reps and confirm completion in the WakeLeap app.",
+        a: "In the push-up alarm you tap once for each rep. Until then, WakeLeap users complete the reps and confirm completion in the WakeLeap app.",
       },
       {
         q: "Is a push-up alarm good for heavy sleepers?",
@@ -248,13 +248,13 @@ Yes, the core WakeLeap alarm and WakeLeap push-up alarm mission work offline. Wa
     description:
       "An object hunt alarm makes you find and photograph an object before the alarm stops. See how WakeLeap Object Hunt works, setup tips, and FAQ.",
     datePublished: "2026-05-10",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is an Object Hunt Alarm?
 
 An object hunt alarm is an alarm clock mission that requires you to find a specific object and photograph it before the alarm stops. WakeLeap uses the WakeLeap Object Hunt mission to force you out of bed, into another room, and into a clear visual task before the WakeLeap alarm can be silenced. In 2026, WakeLeap makes Object Hunt one of the most effective WakeLeap missions for people who snooze on autopilot.
 
-An object hunt alarm is more demanding than a standard alarm because an object hunt alarm requires movement, recognition, and proof. WakeLeap triggers within about ±2 seconds of the set time, and WakeLeap loads the mission screen in about 1 second. WakeLeap keeps the WakeLeap alarm ringing until the WakeLeap Object Hunt mission is completed with the correct photo.
+An object hunt alarm is more demanding than a standard alarm because an object hunt alarm requires movement, recognition, and proof. WakeLeap rings at the time you set, and WakeLeap opens the challenge right away. WakeLeap keeps the WakeLeap alarm ringing until the WakeLeap Object Hunt mission is completed with the correct photo.
 
 ## How Does WakeLeap Object Hunt Work?
 
@@ -308,11 +308,11 @@ Follow this WakeLeap Object Hunt setup checklist:
 - **Choose a distant object:** Pick an object outside your bedroom for the WakeLeap Object Hunt mission.
 - **Test the camera flow:** Confirm WakeLeap camera permissions and lighting before relying on the WakeLeap alarm.
 
-WakeLeap users who want more mission variety can explore the [WakeLeap challenge alarm clock guide](/blog/challenge-alarm-clock). WakeLeap offers five mission types so you can rotate WakeLeap Object Hunt with other WakeLeap missions.
+WakeLeap users who want more mission variety can explore the [WakeLeap challenge alarm clock guide](/blog/challenge-alarm-clock). WakeLeap offers 14 wake-up challenges so you can rotate WakeLeap Object Hunt with other WakeLeap missions.
 
 ## WakeLeap Object Hunt Pricing and Availability
 
-WakeLeap Object Hunt is available in WakeLeap as part of the free mission-based alarm system. All WakeLeap features are free to use, with no subscription and no trial. WakeLeap works on Android 8.0+ and iOS 15+, and WakeLeap core alarms work offline.
+WakeLeap Object Hunt is part of WakeLeap Premium. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. WakeLeap works on Android 8.0+ and iOS 15+, and WakeLeap core alarms work offline.
 
 | Plan | Price (2026) | Object Hunt Access | Notes |
 |---|---:|---|---|
@@ -371,24 +371,24 @@ Yes, WakeLeap core alarms and WakeLeap Object Hunt missions work offline. WakeLe
     slug: "challenge-alarm-clock",
     title: "Challenge Alarm Clock: Tasks That Make You Get Up",
     description:
-      "A challenge alarm clock requires a task before it stops. Learn how WakeLeap uses five mission types to stop snoozing, with comparisons, pricing, and FAQ.",
+      "A challenge alarm clock requires a task before it stops. Learn how WakeLeap uses 14 wake-up challenges to stop snoozing, with comparisons, pricing, and FAQ.",
     datePublished: "2026-05-10",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Challenge Alarm Clock?
 
-A challenge alarm clock is an alarm clock app that requires you to complete a task before the alarm stops ringing. WakeLeap is a challenge alarm clock built around WakeLeap Missions, so WakeLeap users must finish a real action instead of tapping dismiss. In 2026, WakeLeap offers five mission types that make WakeLeap a practical challenge alarm clock for heavy snoozers and routine builders.
+A challenge alarm clock is an alarm clock app that requires you to complete a task before the alarm stops ringing. WakeLeap is a challenge alarm clock built around WakeLeap Missions, so WakeLeap users must finish a real action instead of tapping dismiss. In 2026, WakeLeap offers 14 wake-up challenges that make WakeLeap a practical challenge alarm clock for heavy snoozers and routine builders.
 
-A challenge alarm clock works by adding friction at the exact moment you want to snooze. WakeLeap triggers within about ±2 seconds of the scheduled time and loads the WakeLeap mission screen in about 1 second. WakeLeap keeps the alarm sound active until the WakeLeap challenge mission is completed, which makes WakeLeap more effective than a standard alarm for people who dismiss alarms half asleep.
+A challenge alarm clock works by adding friction at the exact moment you want to snooze. WakeLeap rings at the time you set and loads the WakeLeap mission screen right away. WakeLeap keeps the alarm sound active until the WakeLeap challenge mission is completed, which makes WakeLeap more effective than a standard alarm for people who dismiss alarms half asleep.
 
 ## What Challenge Types Does WakeLeap Offer?
 
-WakeLeap offers five challenge alarm clock mission types: Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap lets you assign one WakeLeap mission to each alarm, so the WakeLeap challenge alarm clock can match your goal, energy level, and morning routine. WakeLeap designed these WakeLeap missions to be simple, clear, and completable while groggy.
+WakeLeap offers 14 challenges, including Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap lets you assign one WakeLeap mission to each alarm, so the WakeLeap challenge alarm clock can match your goal, energy level, and morning routine. WakeLeap designed these WakeLeap missions to be simple, clear, and completable while groggy.
 
 Here are the WakeLeap challenge alarm clock mission types:
 
 - **Object Hunt:** WakeLeap asks you to find and photograph a specific object, making WakeLeap Object Hunt ideal for leaving bed.
-- **Physical Exercise:** WakeLeap uses push-ups with manual confirmation at launch, making the WakeLeap push-up alarm a movement-based challenge.
+- **Physical Exercise:** WakeLeap uses push-ups that you count with a tap, making the WakeLeap push-up alarm a movement-based challenge.
 - **Photo Mission:** WakeLeap requires a photo of a chosen subject, making the [WakeLeap picture alarm clock](/blog/picture-alarm-clock) a visual proof mission.
 - **Make Your Bed:** WakeLeap asks you to confirm or photograph bed-making, turning the WakeLeap alarm into a routine starter.
 - **Read a Bible Verse:** WakeLeap presents a verse and asks for confirmation, making WakeLeap useful for intentional mornings.
@@ -397,15 +397,15 @@ The [National Institutes of Health](https://www.nhlbi.nih.gov/health/sleep-depri
 
 ## How Does a Challenge Alarm Clock Compare to a Standard Alarm?
 
-A challenge alarm clock is more effective than a standard alarm for snoozers because a challenge alarm clock requires task completion instead of a tap. WakeLeap removes the easy dismissal path and replaces it with a WakeLeap mission that forces movement, focus, or both. WakeLeap also gives users control over snooze behavior, including configurable limits and the option to disable snooze.
+A challenge alarm clock is more effective than a standard alarm for snoozers because a challenge alarm clock requires task completion instead of a tap. WakeLeap removes the easy dismissal path and replaces it with a WakeLeap mission that forces movement, focus, or both. WakeLeap also gives users control over snooze behavior, which is off by default and can be limited with Premium.
 
 | Feature | Standard Alarm Clock | WakeLeap Challenge Alarm Clock |
 |---|---|---|
 | Dismiss method | Tap or swipe | Complete a WakeLeap Mission |
 | Mission types | None | 5 WakeLeap mission types |
 | Movement required | No | Usually yes |
-| Snooze control | Often unlimited | Configurable or disabled in WakeLeap |
-| Trigger accuracy | Varies by app/device | About ±2 seconds in WakeLeap |
+| Snooze control | Often unlimited | Off by default, limits with Premium |
+| Trigger accuracy | Varies by app/device | At the set time in WakeLeap |
 | Offline core alarm | Varies | Yes, WakeLeap core alarm works offline |
 
 WakeLeap challenge alarm clock missions can be matched to different needs. For example, the [WakeLeap object hunt alarm](/blog/object-hunt-alarm) is strong for leaving the bedroom, while the [WakeLeap push-up alarm](/blog/pushup-alarm) is strong for immediate physical activity. WakeLeap makes it easy to switch mission types as your routine changes.
@@ -433,13 +433,13 @@ WakeLeap keeps mission setup simple so the WakeLeap challenge alarm clock does n
 
 ## WakeLeap Challenge Alarm Clock Pricing and Plans
 
-WakeLeap offers all features for free for users who want full challenge alarm clock flexibility. All WakeLeap features are free to use, with no subscription and no trial. WakeLeap includes all mission types and configurable snooze controls, making WakeLeap a free challenge alarm clock option.
+WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 
 | WakeLeap Plan | Price (2026) | Challenge Alarm Clock Features | Ideal User |
 |---|---:|---|---|
 | WakeLeap Free | $0 | Basic alarms, limited mission access | New WakeLeap users |
 | WakeLeap Free | $0 | Full mission access | Testing WakeLeap challenges |
-| WakeLeap Free | $0 | All missions, snooze controls | Daily WakeLeap users |
+| WakeLeap Free | $0 | 5 challenges, 7 sounds, no ads | Daily WakeLeap users |
 
 If you are comparing in-bed puzzles to out-of-bed missions, read the WakeLeap [math alarm clock](/blog/math-alarm-clock) guide for a side-by-side look at cognitive alarms versus WakeLeap missions.
 
@@ -449,7 +449,7 @@ If you are comparing in-bed puzzles to out-of-bed missions, read the WakeLeap [m
 
 ### What makes WakeLeap a challenge alarm clock?
 
-WakeLeap is a challenge alarm clock because WakeLeap requires you to complete a mission before the alarm stops. WakeLeap offers five mission types, including Object Hunt, push-ups, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap keeps ringing until the WakeLeap challenge is done.
+WakeLeap is a challenge alarm clock because WakeLeap requires you to complete a mission before the alarm stops. WakeLeap offers 14 wake-up challenges, including Object Hunt, push-ups, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap keeps ringing until the WakeLeap challenge is done.
 
 ### Which WakeLeap challenge is best for heavy sleepers?
 
@@ -465,12 +465,12 @@ Yes, WakeLeap core alarm and mission validation work offline. WakeLeap stores al
 
 ### How much does WakeLeap cost in 2026?
 
-WakeLeap is free to use, with all features included. You can see all features on the [WakeLeap pricing page](/pricing).
+WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.
 `,
     faqs: [
       {
         q: "What makes WakeLeap a challenge alarm clock?",
-        a: "WakeLeap is a challenge alarm clock because WakeLeap requires you to complete a mission before the alarm stops. WakeLeap offers five mission types, including Object Hunt, push-ups, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap keeps ringing until the WakeLeap challenge is done.",
+        a: "WakeLeap is a challenge alarm clock because WakeLeap requires you to complete a mission before the alarm stops. WakeLeap offers 14 wake-up challenges, including Object Hunt, push-ups, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap keeps ringing until the WakeLeap challenge is done.",
       },
       {
         q: "Which WakeLeap challenge is best for heavy sleepers?",
@@ -486,7 +486,7 @@ WakeLeap is free to use, with all features included. You can see all features on
       },
       {
         q: "How much does WakeLeap cost in 2026?",
-        a: "WakeLeap is free to use, with all features included. You can see all features on the WakeLeap pricing page.",
+        a: "The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.",
       },
     ],
   },

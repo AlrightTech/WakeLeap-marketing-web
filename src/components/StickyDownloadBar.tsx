@@ -33,7 +33,7 @@ export default function StickyDownloadBar() {
     >
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-3">
         <p className="text-sm text-foreground">
-          <span className="font-semibold">WakeLeap</span> is free. Missions stop the alarm.
+          <span className="font-semibold">Snoozed again?</span> WakeLeap rings until you finish a challenge.
         </p>
         <div className="flex shrink-0 items-center gap-2">
           <Link

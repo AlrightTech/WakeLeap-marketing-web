@@ -1,16 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  --background: #09090f;
-  --foreground: #f4f4f5;
-  --surface: #12121c;
-  --surface-2: #1a1a28;
-  --muted: #a1a1aa;
-  --accent: #f59e0b;
-  --accent-soft: #fbbf24;
-  --accent-2: #fb7185;
-  --border: #2a2a36;
-  --glow: rgba(245, 158, 11, 0.18);
+  /* WakeLeap app palette: cream paper, sunrise orange, soft tiles. */
+  --background: #fcf6f0;
+  --foreground: #1e1a17;
+  --surface: #ffffff;
+  --surface-2: #faf1e8;
+  --muted: #62594f;
+  /* Text and button orange, dark enough for white text and small links. */
+  --accent: #bf4a0b;
+  --accent-soft: #a63f08;
+  --accent-2: #ff7a2f;
+  --sun: #ffc83d;
+  --border: #eadfd3;
+  --tile-lavender: #eee9ff;
+  --tile-sky: #e6f1ff;
+  --tile-mint: #e3f5ea;
+  --tile-sun: #fff1d6;
 }
 
 @theme inline {
@@ -23,39 +29,23 @@
   --color-accent-soft: var(--accent-soft);
   --color-accent-2: var(--accent-2);
   --color-border: var(--border);
+  --color-sun: var(--sun);
+  --color-tile-lavender: var(--tile-lavender);
+  --color-tile-sky: var(--tile-sky);
+  --color-tile-mint: var(--tile-mint);
+  --color-tile-sun: var(--tile-sun);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-  --animate-motif-float: motif-float 16s ease-in-out infinite;
-  --animate-motif-drift: motif-drift 18s ease-in-out infinite;
-  --animate-motif-spin: motif-spin 48s linear infinite;
+  --animate-sunny-float: sunny-float 6s ease-in-out infinite;
 }
 
-@keyframes motif-float {
+@keyframes sunny-float {
   0%,
   100% {
-    transform: translateY(0) rotate(0deg);
+    transform: translateY(0);
   }
   50% {
-    transform: translateY(-16px) rotate(4deg);
-  }
-}
-
-@keyframes motif-drift {
-  0%,
-  100% {
-    transform: translate(0, 0) rotate(-3deg);
-  }
-  50% {
-    transform: translate(10px, -12px) rotate(5deg);
-  }
-}
-
-@keyframes motif-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+    transform: translateY(-8px);
   }
 }
 
@@ -72,7 +62,7 @@ body {
 
 ::selection {
   background: var(--accent);
-  color: #0b0b12;
+  color: #ffffff;
 }
 
 .container-x {
@@ -101,7 +91,7 @@ body {
   z-index: 100;
   padding: 0.5rem 1rem;
   background: var(--accent);
-  color: #0b0b12;
+  color: #ffffff;
   font-weight: 600;
 }
 
@@ -111,9 +101,11 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-motif-float,
-  .animate-motif-drift,
-  .animate-motif-spin {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-sunny-float {
     animation: none !important;
   }
 }

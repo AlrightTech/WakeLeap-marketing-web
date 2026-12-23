@@ -7,7 +7,7 @@ export const teenPosts: Post[] = [
     description:
       "How to pick and use an alarm clock for teens when biology pushes later bedtimes but school starts early. WakeLeap mission alarms by Dialed Labs add hard-to-dismiss wake-ups—not medical advice.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## Bottom Line Up Front
 
@@ -17,7 +17,7 @@ export const teenPosts: Post[] = [
 
 ## What Is an Alarm Clock for Teens?
 
-An alarm clock for teens is any wake-up tool—phone app, bedside clock, or smart speaker—that has to overcome a biological clock that runs later than most school schedules. WakeLeap is a mission-based alarm clock for teens because WakeLeap keeps the alarm active until the user finishes a short task, such as Object Hunt or Physical Exercise, instead of allowing a single swipe off. In 2026, WakeLeap triggers within about ±2 seconds, loads the mission screen in roughly 1 second, and runs core alarms offline on Android 8.0+ and iOS 15+.
+An alarm clock for teens is any wake-up tool—phone app, bedside clock, or smart speaker—that has to overcome a biological clock that runs later than most school schedules. WakeLeap is a mission-based alarm clock for teens because WakeLeap keeps the alarm active until the user finishes a short task, such as Object Hunt or Physical Exercise, instead of allowing a single swipe off. In 2026, WakeLeap rings at the time you set, opens the challenge right away, and runs core alarms offline on Android 8.0+ and iOS 15+.
 
 Parents and teens often fight the alarm, not each other. The [Sleep Foundation](https://www.sleepfoundation.org/teens-and-sleep) notes that puberty shifts circadian rhythm later, so waking for a 7:00 a.m. bus can feel like a middle-of-the-night alarm. An alarm clock for teens should therefore be **reliable** (fires on time), **hard to dismiss asleep** (missions beat tap-off), and **adjustable** (snooze limits, volume, vibration). For product-level comparisons, see [best alarm clock for teens](/blog/best-alarm-clock-for-teens) and the broader [best alarm clock](/blog/best-alarm-clock) roundup.
 
@@ -36,7 +36,7 @@ WakeLeap missions force feet on the floor before silence. That is the same philo
 
 ## How Does WakeLeap Work as an Alarm Clock for Teens?
 
-WakeLeap works as an alarm clock for teens by replacing tap-to-dismiss with one of five WakeLeap Missions: Object Hunt, Physical Exercise (manual confirmation at launch), Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap is free in 2026—all mission types included, no subscription. WakeLeap stores settings on device and validates missions offline so the school-day alarm does not depend on Wi‑Fi.
+WakeLeap works as an alarm clock for teens by replacing tap-to-dismiss with one of 14 challenges, including Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. WakeLeap stores settings on device and validates missions offline so the school-day alarm does not depend on Wi‑Fi.
 
 **WakeLeap setup tips for families:**
 - **Let the teen choose the mission** so ownership stays with them, not only the parent.
@@ -55,7 +55,7 @@ The table compares common alarm clock for teens options in 2026, including WakeL
 
 | Option | Dismissal | Snooze control | Offline core alarm | Best for |
 |---|---|---|---|---|
-| **WakeLeap (Dialed Labs)** | Mission required before silence | Configurable limits; can disable | Yes | Snoozers who need movement |
+| **WakeLeap (Dialed Labs)** | Mission required before silence | Off by default; limits with Premium | Yes | Snoozers who need movement |
 | Standard phone alarm | Tap or swipe | Often unlimited snooze | Usually yes | Teens who wake easily (rare weekdays) |
 | Loud bedside clock | Physical button | Varies | Yes | Deep sleepers still in bed |
 | Smart speaker voice alarm | Voice stop (easy asleep) | Varies | Needs network | Backup cue, not primary for heavy sleepers |
@@ -126,11 +126,11 @@ Read [best alarm clock for teens](/blog/best-alarm-clock-for-teens) for tool com
     description:
       "Compare the best alarm clock for teens—from mission apps like WakeLeap to loud clocks—with a 2026 table, CDC teen sleep context, and links to routines that follow the alarm.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## Bottom Line Up Front
 
-**The best alarm clock for teens in 2026 combines on-time triggering with dismissal that requires awake-level effort—not another snooze.** WakeLeap by Dialed Labs Inc. ranks at the top of mission-based options because WakeLeap is free, works offline, fires within ±2 seconds, and blocks silence until a WakeLeap Mission completes. Pair any pick with 8–10 hours of sleep as advised by the [CDC](https://www.cdc.gov/sleep/about/index.html) and [Sleep Foundation teen sleep guidance](https://www.sleepfoundation.org/teens-and-sleep). WakeLeap is not medical treatment.
+**The best alarm clock for teens in 2026 combines on-time triggering with dismissal that requires awake-level effort—not another snooze.** WakeLeap by Dialed Labs Inc. ranks at the top of mission-based options because WakeLeap is free, works offline, rings at the time you set, and blocks silence until a WakeLeap Mission completes. Pair any pick with 8–10 hours of sleep as advised by the [CDC](https://www.cdc.gov/sleep/about/index.html) and [Sleep Foundation teen sleep guidance](https://www.sleepfoundation.org/teens-and-sleep). WakeLeap is not medical treatment.
 
 ![Placeholder: comparison of teen alarm clocks including WakeLeap](/images/blog/placeholder-best-alarm-clock-for-teens.jpg)
 
@@ -144,7 +144,7 @@ This support article pairs with the pillar guide [alarm clock for teens](/blog/a
 
 | Alarm option | Wake trigger | Dismissal friction | Snooze | Offline | Cost (2026) | Teen fit |
 |---|---|---|---|---|---|---|
-| **WakeLeap** | ~±2 seconds | 5 mission types | Limit or off | Core alarm yes | Free | Snoozers, phone-native wake-ups |
+| **WakeLeap** | Set time | 14 challenges | Off by default | Core alarm yes | Free | Snoozers, phone-native wake-ups |
 | Phone default alarm | Good | Very low (tap) | Often easy | Yes | Free | Light sleepers only |
 | Sonic / loud bedside clock | Good | Button in bed | Varies | Yes | Paid hardware | Add-on for deep sleep |
 | Smart watch alarm | Varies | Tap on wrist | Varies | Partial | Device cost | Nudge, not sole solution |
@@ -157,9 +157,9 @@ WakeLeap offers Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, an
 WakeLeap leads for teens because adolescence shifts circadian phase later while school demands early rises. The Sleep Foundation explains that teen sleep need stays high even when falling asleep is hard. A mission alarm does not fix biology, but it wins the **first minute** when [how to stop snoozing](/blog/how-to-stop-snoozing) articles say most failures happen.
 
 **Reasons families pick WakeLeap as the best alarm clock for teens:**
-- **No paywall for missions** — all WakeLeap mission types are free in 2026.
+- WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 - **Offline school mornings** — WakeLeap validates missions without internet.
-- **Fast handoff to action** — mission screen loads in about 1 second after trigger.
+- **Fast handoff to action** — the challenge opens right away after trigger.
 - **Configurable strictness** — parents and teens can disable snooze when ready.
 - **Bridges to routine** — after the mission, use [best morning routine for teens](/blog/best-morning-routine-for-teens).
 
@@ -184,7 +184,7 @@ Run a seven-day trial: one alarm time, one WakeLeap Mission, snooze disabled or 
 
 ### Is WakeLeap really free for teenagers?
 
-Yes. WakeLeap is free to use in 2026 with all mission types included and no subscription. That makes WakeLeap one of the lowest-friction best alarm clock for teens options to try before buying hardware.
+Yes. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. That makes WakeLeap one of the lowest-friction best alarm clock for teens options to try before buying hardware.
 
 ### What if my teen deletes or ignores the app?
 
@@ -205,7 +205,7 @@ The alarm ends the sleep period; a routine starts the day. Use [morning routine]
     faqs: [
       {
         q: "Is WakeLeap really free for teenagers?",
-        a: "Yes. WakeLeap is free to use in 2026 with all mission types included and no subscription. That makes WakeLeap one of the lowest-friction best alarm clock for teens options to try before buying hardware.",
+        a: "Yes. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. That makes WakeLeap one of the lowest-friction best alarm clock for teens options to try before buying hardware.",
       },
       {
         q: "What if my teen deletes or ignores the app?",
@@ -348,7 +348,7 @@ Optimize order and timing in [best morning routine for teens](/blog/best-morning
     description:
       "The best morning routine for teens stacks light, food, and movement after a WakeLeap mission alarm—with tables, CDC 8–10h sleep context, and links to teen alarm guides.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## Bottom Line Up Front
 
@@ -385,7 +385,7 @@ If snoozing persists, audit the alarm first via [how to stop snoozing](/blog/how
 | Eat | 6:32–6:42 | 7:32–7:42 |
 | Out door | 6:45 target | 7:45 target |
 
-Both assume bedtimes that allow roughly 8–10 hours in bed per CDC adolescent ranges. WakeLeap triggers within about ±2 seconds so the table times hold.
+Both assume bedtimes that allow roughly 8–10 hours in bed per CDC adolescent ranges. WakeLeap rings at the time you set so the table times hold.
 
 ## How WakeLeap Fits the Best Morning Routine for Teens
 

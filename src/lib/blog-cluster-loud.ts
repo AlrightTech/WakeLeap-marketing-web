@@ -8,7 +8,7 @@ export const loudPosts: Post[] = [
     description:
       "An extra loud alarm clock pushes decibels, bed shakers, or strobe lights—but heavy sleepers still tap dismiss. Compare 2026 hardware options with WakeLeap vibration, volume, and missions.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is an Extra Loud Alarm Clock?
 
@@ -20,9 +20,9 @@ Extra loud alarm clocks exist because millions of adults sleep through moderate 
 
 ## How Do Extra Loud Alarm Clocks Compare to Mission-Based Wake-Up?
 
-Extra loud alarm clocks compare to mission-based wake-up on what happens after the noise starts: hardware stops when you hit a button, while WakeLeap requires a WakeLeap Mission before silence. Popular extra loud alarm clock products such as the [sonic bomb alarm clock](/blog/sonic-bomb-alarm-clock) category stack decibels plus vibration under the mattress; WakeLeap stacks phone vibration, sharp [alarm sound](/blog/alarm-sound) profiles, and Object Hunt, Photo Mission, push-ups, Make Your Bed, or Read a Bible Verse. In 2026, surveys of heavy sleepers repeatedly show that extra loud alarm clock hardware wakes the house but not always the sleeper—WakeLeap targets that gap with friction.
+Extra loud alarm clocks compare to mission-based wake-up on what happens after the noise starts: hardware stops when you hit a button, while WakeLeap asks for a challenge before it stops. Popular extra loud alarm clock products such as the [sonic bomb alarm clock](/blog/sonic-bomb-alarm-clock) category stack decibels plus vibration under the mattress; WakeLeap stacks phone vibration, sharp [alarm sound](/blog/alarm-sound) profiles, and Object Hunt, Photo Mission, push-ups, Make Your Bed, or Read a Bible Verse. In 2026, surveys of heavy sleepers repeatedly show that extra loud alarm clock hardware wakes the house but not always the sleeper—WakeLeap targets that gap with friction.
 
-WakeLeap triggers within about ±2 seconds of the set time, loads the mission UI in about 1 second, and runs the core extra loud alarm clock flow offline on Android 8.0+ and iOS 15+. WakeLeap independent alarm volume separates alarm loudness from media volume—a common reason people underestimate their extra loud alarm clock app. Pair sensory intensity with the [heavy sleeper wake-up](/blog/heavy-sleeper-wake-up) playbook so the extra loud alarm clock feeds a real morning, not another snooze cycle.
+WakeLeap rings at the time you set, loads the mission UI right away, and runs the core extra loud alarm clock flow offline on Android 8.0+ and iOS 15+. WakeLeap independent alarm volume separates alarm loudness from media volume—a common reason people underestimate their extra loud alarm clock app. Pair sensory intensity with the [heavy sleeper wake-up](/blog/heavy-sleeper-wake-up) playbook so the extra loud alarm clock feeds a real morning, not another snooze cycle.
 
 | Extra Loud Approach | Peak Intensity | Dismissal | Hardware Cost (2026) | Best With WakeLeap When… |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ Sensory stacks differ by hearing and bedroom layout:
 - **Deaf or signing households:** Hardware bed shakers and certified alerting devices matter clinically; WakeLeap is a complementary vibration-and-mission layer—see [alarm clock for deaf people](/blog/alarm-clock-for-deaf-people) for respectful framing, not medical advice.
 - **Sonic Bomb shoppers:** Compare shaking clocks with friction in the [sonic bomb alarm clock](/blog/sonic-bomb-alarm-clock) article before checkout.
 
-WakeLeap is free in 2026: all five mission types, vibration, independent volume, fade-in, airhorn-style urgency, and silent mode override ship without subscription.
+The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 
 ## How Do You Set Up WakeLeap as an Extra Loud Alarm Clock?
 
@@ -97,11 +97,11 @@ An extra loud alarm clock should wake you without daily unsafe exposure; follow 
 
 ### Does WakeLeap work offline as an extra loud alarm clock?
 
-Yes. WakeLeap extra loud alarm clock triggers, vibration, and missions work offline within about ±2 seconds. Internet is only needed for store or account-related WakeLeap actions.
+Yes. WakeLeap extra loud alarm clock triggers, vibration, and missions work offline. Internet is only needed to download the app or buy Premium.
 
 ### How much does WakeLeap cost compared to hardware extra loud alarm clocks?
 
-WakeLeap costs $0 in 2026. Extra loud alarm clock hardware often runs $40–$100 before shakers or bulbs. WakeLeap includes all missions and volume controls on [WakeLeap features](/features)—pair with hardware only if missions alone fail after a week of testing.
+WakeLeap costs $0 in 2026. Extra loud alarm clock hardware often runs $40–$100 before shakers or bulbs. WakeLeap includes wake-up challenges and volume controls on [WakeLeap features](/features)—pair with hardware only if missions alone fail after a week of testing.
 `,
     faqs: [
       {
@@ -118,11 +118,11 @@ WakeLeap costs $0 in 2026. Extra loud alarm clock hardware often runs $40–$100
       },
       {
         q: "Does WakeLeap work offline as an extra loud alarm clock?",
-        a: "Yes. WakeLeap extra loud alarm clock triggers, vibration, and missions work offline within about ±2 seconds. Internet is only needed for store or account-related actions.",
+        a: "Yes. WakeLeap extra loud alarm clock triggers, vibration, and missions work offline. Internet is only needed to download the app or buy Premium.",
       },
       {
         q: "How much does WakeLeap cost compared to hardware extra loud alarm clocks?",
-        a: "WakeLeap costs $0 in 2026. Extra loud alarm clock hardware often runs $40–$100 before shakers or bulbs. WakeLeap includes all missions and volume controls—pair with hardware only if missions alone fail after testing.",
+        a: "WakeLeap costs $0 in 2026. Extra loud alarm clock hardware often runs $40–$100 before shakers or bulbs. WakeLeap includes wake-up challenges and volume controls—pair with hardware only if missions alone fail after testing.",
       },
     ],
   },
@@ -136,7 +136,7 @@ WakeLeap costs $0 in 2026. Extra loud alarm clock hardware often runs $40–$100
     description:
       "An alarm clock for deaf people often uses bed shakers, strobes, or smart alerts—not sound alone. Learn how WakeLeap vibration and missions complement (not replace) certified alerting in 2026.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is an Alarm Clock for Deaf People?
 
@@ -152,7 +152,7 @@ Return to the pillar [extra loud alarm clock](/blog/extra-loud-alarm-clock) for 
 
 Alarm clocks for deaf people wake you without sound by converting time into touch and light: shaker pods, vibrating watches, strobe clocks, and mattress motors move tissue and trigger arousal pathways hearing alarms skip. WakeLeap adds a second layer—after vibration, WakeLeap keeps the alarm clock for deaf people scenario active until you complete a WakeLeap Mission that forces eyes-open engagement. In 2026, the best alarm clock for deaf people pairing is primary certified vibration plus WakeLeap phone missions so groggy shutoff buttons cannot end the morning.
 
-WakeLeap vibration on a hard nightstand conducts better than soft bedding; many users place WakeLeap on a book or clip mount so the alarm clock for deaf people backup buzz reaches the mattress edge. WakeLeap Photo Mission and Object Hunt add visual proof—you photograph a color-coded card in the kitchen, linking wake-up to movement WakeLeap validates offline with mission UI loading in about 1 second after trigger within about ±2 seconds.
+WakeLeap vibration on a hard nightstand conducts better than soft bedding; many users place WakeLeap on a book or clip mount so the alarm clock for deaf people backup buzz reaches the mattress edge. WakeLeap Photo Mission and Object Hunt add visual proof—you photograph a color-coded card in the kitchen, linking wake-up to movement WakeLeap validates offline with the challenge opening right after the alarm rings.
 
 | Alerting Layer | Typical Use | Certified / Clinical | WakeLeap Role (2026) |
 |---|---|---|---|
@@ -223,7 +223,7 @@ Photo Mission and Object Hunt work well for an alarm clock for deaf people stack
 
 ### Is WakeLeap free for deaf users in 2026?
 
-Yes. WakeLeap is free with vibration, independent volume, fade-in, silent mode override, and all five mission types on Android 8.0+ and iOS 15+. See WakeLeap features for the full list.
+Yes. WakeLeap is free to use with five wake-up challenges, and Premium unlocks all 14. See WakeLeap features for the full list.
 
 ### How does WakeLeap relate to extra loud hardware?
 
@@ -244,7 +244,7 @@ WakeLeap is software friction; [extra loud alarm clock](/blog/extra-loud-alarm-c
       },
       {
         q: "Is WakeLeap free for deaf users in 2026?",
-        a: "Yes. WakeLeap is free with vibration, independent volume, fade-in, silent mode override, and all five mission types on Android 8.0+ and iOS 15+.",
+        a: "Yes. WakeLeap is free to use with five wake-up challenges, and Premium unlocks all 14.",
       },
       {
         q: "How does WakeLeap relate to extra loud hardware?",
@@ -259,7 +259,7 @@ WakeLeap is software friction; [extra loud alarm clock](/blog/extra-loud-alarm-c
     description:
       "An alarm clock for hard of hearing sleepers combines louder tones, low-frequency ringtones, vibration, and lights. See how WakeLeap stacks volume, vibration, and missions in 2026—without medical claims.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is an Alarm Clock for Hard of Hearing Sleepers?
 
@@ -282,11 +282,11 @@ The [Sleep Foundation](https://www.sleepfoundation.org/how-sleep-works/sleep-ine
 | Vibration | Backup when aids are out | WakeLeap vibration toggle |
 | Bed shaker hardware | Strong tactile cue | Complements WakeLeap staggered missions |
 | Light flash | Visual arousal | Pair smart bulbs; WakeLeap Photo Mission indoors |
-| Dismissal friction | Stops silent snooze | Five WakeLeap missions, snooze limits |
+| Dismissal friction | Stops silent snooze | 14 wake-up challenges, snooze limits |
 
 ## How Should You Configure WakeLeap as an Alarm Clock for Hard of Hearing?
 
-You configure WakeLeap as an alarm clock for hard of hearing by separating alarm volume from media, enabling vibration on a conductive surface, testing with aids in/out per your night routine, and assigning a mission that pulls you upright. WakeLeap triggers within about ±2 seconds offline on Android 8.0+ and iOS 15+. Run a 2 p.m. drill alarm so the alarm clock for hard of hearing profile fails before your real wake time.
+You configure WakeLeap as an alarm clock for hard of hearing by separating alarm volume from media, enabling vibration on a conductive surface, testing with aids in/out per your night routine, and assigning a mission that pulls you upright. WakeLeap rings at the time you set offline on Android 8.0+ and iOS 15+. Run a 2 p.m. drill alarm so the alarm clock for hard of hearing profile fails before your real wake time.
 
 **Alarm clock for hard of hearing WakeLeap checklist:**
 
@@ -345,7 +345,7 @@ Hard of hearing sleepers may still use amplified sound; deaf alerting often drop
 
 ### Is WakeLeap free as an alarm clock for hard of hearing?
 
-Yes. WakeLeap is free in 2026 with all missions and sensory controls. iOS 15+ is available; Android 8.0+ is available via download WakeLeap.
+Yes. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. iOS 15+ is available; Android 8.0+ is available via download WakeLeap.
 `,
     faqs: [
       {
@@ -366,7 +366,7 @@ Yes. WakeLeap is free in 2026 with all missions and sensory controls. iOS 15+ is
       },
       {
         q: "Is WakeLeap free as an alarm clock for hard of hearing?",
-        a: "Yes. WakeLeap is free in 2026 with all missions and sensory controls. iOS 15+ and Android 8.0+ are both available.",
+        a: "Yes. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. iOS 15+ and Android 8.0+ are both available.",
       },
     ],
   },
@@ -377,7 +377,7 @@ Yes. WakeLeap is free in 2026 with all missions and sensory controls. iOS 15+ is
     description:
       "The Sonic Bomb alarm clock category promises extreme dB and bed shakers. Compare 2026 hardware limits with WakeLeap volume, vibration, and mission dismissal for heavy sleepers.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Sonic Bomb Alarm Clock?
 
@@ -393,7 +393,7 @@ Bridge to [alarm clock for hard of hearing](/blog/alarm-clock-for-hard-of-hearin
 
 A Sonic Bomb alarm clock wakes heavy sleepers by coupling air-splitting speaker output with mattress shaking so both ears and skin fire arousal signals at once. Heavy sleepers still fail when the Sonic Bomb alarm clock shutoff button is muscle memory: one slap, silence, back to REM. WakeLeap layers on a Sonic Bomb alarm clock stack by refusing tap dismiss—WakeLeap vibration and optional loud audio continue until Object Hunt, Photo Mission, push-ups, Make Your Bed, or Read a Bible Verse completes. In 2026, hybrid Sonic Bomb alarm clock plus WakeLeap schedules cut lateness reports more than buying a second louder clock.
 
-The [CDC](https://www.cdc.gov/sleep/about_sleep/sleep_hygiene.html) recommends regular sleep schedules; Sonic Bomb alarm clock intensity should not excuse chaotic bedtimes. WakeLeap triggers within about ±2 seconds, mission UI in about 1 second, offline on Android 8.0+ and iOS 15+.
+The [CDC](https://www.cdc.gov/sleep/about_sleep/sleep_hygiene.html) recommends regular sleep schedules; Sonic Bomb alarm clock intensity should not excuse chaotic bedtimes. WakeLeap rings at the time you set, the challenge opens right away, offline on Android 8.0+ and iOS 15+.
 
 | Factor | Sonic Bomb Alarm Clock (Category) | WakeLeap Phone Stack |
 |---|---|---|
@@ -414,7 +414,7 @@ Sonic Bomb alarm clock vs WakeLeap comes down to which failure mode you own: if 
 - **One-button dismiss:** WakeLeap missions demand locomotion.
 - **House wakes, you do not:** Lower Sonic Bomb alarm clock dB, raise WakeLeap vibration on nightstand hardwood.
 - **Travel without shaker:** WakeLeap carries missions; puck stays home.
-- **Battery clocks drift:** Phone NTP time plus WakeLeap ±2s trigger.
+- **Battery clocks drift:** Your phone sets its own clock.
 - **No silent mode story on nightstand clock:** WakeLeap disclosed override for phone layer—[alarm on silent mode](/blog/alarm-on-silent-mode).
 
 Pair audio tactics from [loud alarm clock](/blog/loud-alarm-clock) and tactile depth from [vibrating alarm clock](/blog/vibrating-alarm-clock) while tuning Sonic Bomb alarm clock plus WakeLeap.
@@ -464,11 +464,11 @@ Sonic Bomb alarm clock hardware advertises roughly 113 dB adjustable output; Wak
 
 ### Does WakeLeap work offline after a Sonic Bomb alarm clock fires?
 
-Yes. WakeLeap offline alarms and missions run without internet within about ±2 seconds of set time. Sonic Bomb alarm clock mains power is independent; phone battery settings should still avoid killing WakeLeap—see battery optimization alarm guidance.
+Yes. WakeLeap offline alarms and missions run without internet. Sonic Bomb alarm clock mains power is independent; phone battery settings should still avoid killing WakeLeap—see battery optimization alarm guidance.
 
 ### Is WakeLeap free if I already own a Sonic Bomb?
 
-WakeLeap is free in 2026 with all missions and sensory controls, making WakeLeap the logical Sonic Bomb alarm clock companion app. iOS 15+ is available; Android 8.0+ works today.
+The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. iOS 15+ is available; Android 8.0+ works today.
 `,
     faqs: [
       {
@@ -485,11 +485,11 @@ WakeLeap is free in 2026 with all missions and sensory controls, making WakeLeap
       },
       {
         q: "Does WakeLeap work offline after a Sonic Bomb alarm clock fires?",
-        a: "Yes. WakeLeap offline alarms and missions run without internet within about ±2 seconds of set time. Keep phone battery optimization from killing WakeLeap after the hardware fires.",
+        a: "Yes. WakeLeap offline alarms and missions run without internet. Keep phone battery optimization from killing WakeLeap after the hardware fires.",
       },
       {
         q: "Is WakeLeap free if I already own a Sonic Bomb?",
-        a: "WakeLeap is free in 2026 with all missions and sensory controls, making WakeLeap a logical Sonic Bomb alarm clock companion. iOS 15+ is available; Android 8.0+ works today.",
+        a: "WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. iOS 15+ is available; Android 8.0+ works today.",
       },
     ],
   },

@@ -14,7 +14,7 @@ export default function FAQ({
         {items.map((f, i) => (
           <details
             key={i}
-            className="group rounded-2xl border border-border bg-gradient-to-br from-surface-2/90 to-surface/90 p-5 open:border-accent/50"
+            className="group rounded-2xl border border-border bg-surface p-5 open:border-accent/50"
           >
             <summary className="cursor-pointer list-none font-semibold text-foreground flex items-center justify-between gap-4">
               <span>{f.q}</span>

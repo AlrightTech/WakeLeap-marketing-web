@@ -1,44 +1,39 @@
+import Image from "next/image";
 import { buildMetadata, JsonLd, softwareApplicationSchema } from "@/lib/seo";
-import { MIN_ANDROID, MIN_IOS } from "@/lib/site";
-import { AppStoreBadge, PlayStoreBadge } from "@/components/StoreBadges";
+import { APP_STORE_LISTING_NAME, MIN_ANDROID, MIN_IOS, PLAY_STORE_LISTING_NAME } from "@/lib/site";
+import StoreBadges from "@/components/StoreBadges";
 import Section from "@/components/Section";
 import FAQ from "@/components/FAQ";
 import ScreenshotsCarousel from "@/components/ScreenshotsCarousel";
-import { phoneScreenshots, tabletScreenshots } from "@/lib/screenshots";
 
 export const metadata = buildMetadata({
-  title: "Download WakeLeap — Mission Alarm Clock for Android & iOS",
+  title: "Download WakeLeap for iPhone and Android",
   description:
-    "Download WakeLeap (listed as Wayk on Google Play and Wake Up Alarm Clock Missions on the App Store). Available for Android 8.0+ and iOS 15+.",
+    "Get WakeLeap, the alarm clock you switch off by finishing a challenge. Free on the App Store (iOS 15+) and Google Play (Android 8.0+).",
   path: "/download",
-  keywords: ["download wakeleap", "wakeleap download", "mission alarm clock download", "alarm app download", "alarm clock app download", "app store alarm clock"],
+  keywords: ["download wakeleap", "alarm clock app download", "mission alarm clock download"],
 });
 
 const faqs = [
   {
-    q: "Where can I download WakeLeap?",
-    a: "WakeLeap is available on Google Play for Android (listed as Wayk - Mission Alarm Clock App) and on the App Store for iOS (listed as Wake Up Alarm Clock Missions).",
+    q: "What is the app called in the stores?",
+    a: `It is "${APP_STORE_LISTING_NAME}" on the App Store and "${PLAY_STORE_LISTING_NAME}" on Google Play. It used to be called Wayk on Google Play.`,
   },
   {
-    q: "What are the system requirements for WakeLeap?",
-    a: "WakeLeap requires Android 8.0 (API 26) or above, and iOS 15 or above on Apple devices.",
+    q: "Is it free to download?",
+    a: "Yes. The free plan has 5 challenges, 7 alarm sounds, streaks and widgets, with no ads. Premium is optional.",
   },
   {
-    q: "Is WakeLeap free to download?",
-    a: "Yes. WakeLeap is free to download, and all WakeLeap features are free to use. There is no subscription.",
+    q: "Does it work offline?",
+    a: "Yes. Alarms, challenges and photo checks all run on your phone.",
   },
-  {
-    q: "Does WakeLeap work offline?",
-    a: "Yes. The core alarm and Mission system in WakeLeap runs fully offline. An internet connection is only needed for WakeLeap account sync.",
-  },
-  {
-    q: "Which devices support WakeLeap?",
-    a: "WakeLeap supports Android 8.0 (API 26)+ and iOS 15+. WakeLeap runs on phones and small tablets from 4.7 to 7 inches.",
-  },
-  {
-    q: "How does WakeLeap compare to Alarmy?",
-    a: "WakeLeap and Alarmy both require a task to dismiss the alarm. WakeLeap offers five focused mission types, configurable snooze with a disable option.",
-  },
+];
+
+const permissions = [
+  ["Alarms and notifications", "So the alarm can ring at the time you set. On iOS 26 and later this is Apple's alarm permission."],
+  ["Camera", "Only for the photo, object hunt and make your bed challenges."],
+  ["Motion", "Only for challenges that count movement, such as walk."],
+  ["Battery optimisation (Android)", "Optional. It stops some phones from closing the app overnight."],
 ];
 
 export default function DownloadPage() {
@@ -46,109 +41,47 @@ export default function DownloadPage() {
     <>
       <JsonLd data={[softwareApplicationSchema()]} />
       <Section
-        eyebrow="Download WakeLeap"
-        title="Download WakeLeap, the mission-based alarm clock"
-        subtitle="Get WakeLeap on your phone and set your first WakeLeap Mission alarm tonight."
+        level={1}
+        title="Get WakeLeap and set tomorrow's alarm"
+        subtitle="Free on the App Store and Google Play."
       >
-        <div className="grid md:grid-cols-2 gap-6 max-w-4xl">
-          <div className="rounded-2xl border border-border bg-surface p-6">
-            <p className="text-sm text-muted">Get WakeLeap on</p>
-            <p className="mt-1 text-xl font-bold text-foreground">Google Play</p>
-            <p className="mt-3 text-sm text-muted">
-              WakeLeap is available now for Android {MIN_ANDROID}.
+        <div className="flex flex-col gap-10 md:flex-row md:items-center md:justify-between">
+          <div>
+            <StoreBadges size="lg" location="download_page" />
+            <p className="mt-5 text-muted">
+              Needs {MIN_IOS} or {MIN_ANDROID}.
             </p>
-            <div className="mt-5">
-              <PlayStoreBadge size="md" location="download_page" />
-            </div>
           </div>
-          <div className="rounded-2xl border border-border bg-surface p-6">
-            <p className="text-sm text-muted">Download WakeLeap on the</p>
-            <p className="mt-1 text-xl font-bold text-foreground">App Store</p>
-            <p className="mt-3 text-sm text-muted">
-              WakeLeap is available now for iOS {MIN_IOS} (App Store listing: Wake Up Alarm Clock Missions).
+          <div className="hidden items-center gap-5 rounded-3xl border border-border bg-surface p-5 md:flex">
+            <Image
+              src="/qr-download.png"
+              alt="QR code that opens WakeLeap in the App Store or Google Play"
+              width={132}
+              height={132}
+            />
+            <p className="max-w-[12rem] text-sm leading-relaxed text-muted">
+              Reading this on a computer? Scan the code with your phone to open the right store.
             </p>
-            <div className="mt-5">
-              <AppStoreBadge size="md" location="download_page" />
-            </div>
           </div>
-        </div>
-
-        <div className="mt-10">
-          <h3 className="text-lg font-semibold text-foreground">WakeLeap in action</h3>
-          <p className="mt-2 text-sm text-muted">
-            Browse WakeLeap screenshots from Google Play on phones and tablets. Scroll horizontally to see all WakeLeap screenshots.
-          </p>
-          <div className="mt-4 space-y-8">
-            <div>
-              <h4 className="text-base font-semibold text-foreground mb-3">
-                WakeLeap on phones
-              </h4>
-              <ScreenshotsCarousel items={phoneScreenshots} label="phone screenshots" />
-            </div>
-            <div>
-              <h4 className="text-base font-semibold text-foreground mb-3">
-                WakeLeap on tablets
-              </h4>
-              <ScreenshotsCarousel items={tabletScreenshots} label="tablet screenshots" />
-            </div>
-          </div>
-        </div>
-
-        <div className="mt-10 grid md:grid-cols-2 gap-6 max-w-4xl">
-          <div className="rounded-2xl border border-border bg-surface p-6">
-            <h3 className="text-lg font-semibold text-foreground">WakeLeap system requirements</h3>
-            <table className="mt-4 w-full text-sm">
-              <tbody className="divide-y divide-border">
-                {[
-                  ["Android", MIN_ANDROID],
-                  ["iOS", MIN_IOS],
-                  ["Screen sizes", "4.7 to 7 inches (phones and small tablets)"],
-                  ["Orientation", "Portrait and landscape on tablets"],
-                  ["Offline", "WakeLeap core alarm and WakeLeap missions work offline"],
-                ].map((r) => (
-                  <tr key={r[0]}>
-                    <td className="py-2 text-foreground font-medium">{r[0]}</td>
-                    <td className="py-2 text-muted">{r[1]}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <div className="rounded-2xl border border-border bg-surface p-6">
-            <h3 className="text-lg font-semibold text-foreground">WakeLeap QR code</h3>
-            <p className="mt-2 text-sm text-muted">
-              Scan with your phone camera. It opens the App Store on iPhone or Google Play on Android.
-            </p>
-            <div className="mt-4 inline-block rounded-xl bg-white p-2">
-              <img
-                src="/qr-download.png"
-                alt="QR code that opens WakeLeap in the App Store or Google Play"
-                width={160}
-                height={160}
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
-
-        <div className="mt-10 rounded-2xl border border-border bg-surface p-6 max-w-4xl">
-          <h3 className="text-lg font-semibold text-foreground">WakeLeap permissions</h3>
-          <p className="mt-2 text-sm text-muted leading-relaxed">
-            WakeLeap requests alarm scheduling, camera, and notification permissions
-            during onboarding, with clear rationale. Camera and microphone
-            permissions in WakeLeap are requested only when required by an active WakeLeap
-            Mission.
-          </p>
-          <ul className="mt-3 space-y-1 text-sm text-muted">
-            <li>• WakeLeap alarm scheduling (exact alarm permission on Android 12+)</li>
-            <li>• WakeLeap notifications (pre-alarm reminders)</li>
-            <li>• WakeLeap camera (only during photo-based WakeLeap missions)</li>
-            <li>• WakeLeap battery optimization exemption (to avoid missed WakeLeap alarms)</li>
-          </ul>
         </div>
       </Section>
 
-      <Section eyebrow="WakeLeap FAQ" title="WakeLeap download FAQ">
+      <Section title="What it looks like" className="bg-surface">
+        <ScreenshotsCarousel />
+      </Section>
+
+      <Section title="Permissions it asks for">
+        <dl className="max-w-3xl divide-y divide-border">
+          {permissions.map(([t, d]) => (
+            <div key={t} className="grid gap-1 py-4 sm:grid-cols-[14rem_1fr] sm:gap-6">
+              <dt className="font-semibold">{t}</dt>
+              <dd className="text-muted">{d}</dd>
+            </div>
+          ))}
+        </dl>
+      </Section>
+
+      <Section title="Before you download">
         <div className="max-w-3xl">
           <FAQ items={faqs} />
         </div>

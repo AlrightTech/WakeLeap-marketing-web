@@ -20,18 +20,17 @@ export default function Section({
 }) {
   const Heading = level === 1 ? "h1" : "h2";
   return (
-    <section id={id} className={`relative py-16 md:py-24 ${className}`}>
+    <section id={id} className={`relative py-14 md:py-20 ${className}`}>
       <div className="container-x relative z-[1]">
         {(eyebrow || title || subtitle) && (
           <header className="mb-10 max-w-3xl">
             {eyebrow && (
-              <p className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.18em] text-accent">
-                <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
+              <p className="text-sm font-semibold text-accent">
                 {eyebrow}
               </p>
             )}
             {title && (
-              <Heading className="mt-3 text-3xl md:text-4xl font-bold tracking-tight">
+              <Heading className="mt-3 text-balance text-3xl md:text-4xl font-bold tracking-tight">
                 {title}
               </Heading>
             )}

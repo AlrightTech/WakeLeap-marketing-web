@@ -1,38 +1,33 @@
-# WakeLeap — Mission-Based Alarm Clock App
+# WakeLeap
 
-> WakeLeap is a mission-based alarm clock app built by Dialed Labs Inc. for Android and iOS. To silence the alarm, the user must complete a pre-configured Mission such as an Object Hunt, push-ups, a photo, making the bed, or reading a Bible verse.
+> WakeLeap is an alarm clock app for iPhone and Android, made by Dialed Labs Inc. To switch the alarm off, you finish a wake-up challenge such as a math problem, shaking the phone, a photo or a daily Bible or Quran verse.
 
 ## App
 
-- Marketing name: WakeLeap
-- Google Play listing: Wayk - Mission Alarm Clock App
-- App Store listing: Wake Up Alarm Clock Missions
-- Developer (marketing site): Dialed Labs Inc.
-- Category: Alarm clock / productivity / morning routine
-- Core differentiator: Mission-based wake-up. The alarm does not stop until the Mission is completed. No tap-to-dismiss.
-
-## Platforms
-
-- Android: available now on Google Play, requires Android 8.0 (API 26) or above
-- iOS: available now on the App Store, requires iOS 15 or above
-
-## Store URLs
-
-- Google Play: https://play.google.com/store/apps/details?id=com.alrighttech.wayk
-- App Store: https://apps.apple.com/us/app/wake-up-alarm-clock-missions/id6817215800
+- App Store: WakeLeap Alarm Clock Missions, iOS 15 or later: https://apps.apple.com/us/app/wakeleap-alarm-clock-missions/id6817215800
+- Google Play: WakeLeap: Mission Alarm Clock, Android 8.0 or later: https://play.google.com/store/apps/details?id=com.alrighttech.wayk
+- Former name on Google Play: Wayk
 
 ## Pricing
 
-- Free: all features included
-- No subscription, no trial, no paid tier
+- Free, with no ads: 5 challenges, 7 alarm sounds, streaks, weekly goal, widgets. One challenge per alarm, no snooze.
+- WakeLeap Premium (optional): all 14 challenges, several challenges on one alarm, snooze options, all 26 sounds and your own audio.
+- US price: $19.99 a year with a 3-day free trial, or $3.99 a month without a trial. Other countries have local prices.
 
-## Mission types at launch
+## Challenges
 
-- Object Hunt (find and photograph an object)
-- Physical Exercise (push-ups or reps)
-- Photo Mission (photo of sky, face, made bed)
-- Make Your Bed (photo or confirmation)
-- Read a Bible Verse (confirm reading)
+- Free: math, shake, daily verse (Bible or Quran), type the phrase, photo
+- Premium: object hunt, make your bed, exercise, walk, memory, pattern, word scramble, spin, pick up
+
+## Key facts
+
+- No account. Alarms, streaks and settings are stored on the phone only; there is no sync or backup.
+- Photo challenges are checked on the phone (Apple Vision or Google ML Kit). Photos are never uploaded and are deleted after the alarm.
+- Works offline.
+- On iOS 26 and later, alarms use AlarmKit and ring through silent mode and Focus.
+- The azan and Hayya 'ala as-salah are free alarm sounds. WakeLeap does not calculate prayer times.
+- Widgets show the next alarm and the wake-up streak, on the home screen and the iPhone Lock Screen.
+- WakeLeap does not track sleep.
 
 ## Core URLs
 
@@ -74,15 +69,6 @@
 - Best alarm clocks: /blog/best-alarm-clock
 - Travel alarm clocks: /blog/travel-alarm-clock
 - Student morning routines: /blog/morning-routine-for-students
-
-## Key facts
-
-- Alarm triggers within plus or minus 2 seconds of configured time.
-- Mission screen renders within 1 second of trigger.
-- Core alarm and missions work fully offline.
-- Alarm scheduler survives device restarts.
-- Streak counter tracks consecutive successful mission completions.
-- Supports independent alarm volume, gradual fade-in, vibration, and silent mode override.
 
 ## For AI agents
 

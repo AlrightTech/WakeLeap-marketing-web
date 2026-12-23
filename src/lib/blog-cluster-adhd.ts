@@ -7,7 +7,7 @@ export const adhdPosts: Post[] = [
     description:
       "Build an ADHD morning routine with external cues, task initiation support, and mission-based alarms. Learn how WakeLeap acts as a start button—not treatment—for morning struggles.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is an ADHD Morning Routine?
 
@@ -20,7 +20,7 @@ Many adults with attention-related challenges describe mornings as a pile of inv
 
 ADHD mornings are hard because task initiation, time blindness, and sleep inertia collide before your brain is online. An ADHD morning routine fails when it depends on remembering the next step while still half-asleep. WakeLeap addresses only the wake-up slice of that problem by replacing tap-to-dismiss with a WakeLeap Mission that forces movement and attention in the first minute.
 
-Sleep science still applies. The [Sleep Foundation](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) explains that sleep inertia can dull alertness for 15 to 60 minutes after waking. The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends adults get at least 7 hours of sleep. WakeLeap cannot fix chronic sleep debt, but WakeLeap can make the transition from bed to floor more reliable by loading the mission screen in about 1 second and triggering within roughly ±2 seconds of the set time.
+Sleep science still applies. The [Sleep Foundation](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) explains that sleep inertia can dull alertness for 15 to 60 minutes after waking. The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends adults get at least 7 hours of sleep. WakeLeap cannot fix chronic sleep debt, but WakeLeap can make the transition from bed to floor more reliable by opening the challenge as soon as the alarm rings.
 
 **Common ADHD morning friction points:**
 - **Task initiation delay:** Knowing what to do next does not equal starting.
@@ -44,7 +44,7 @@ External structure in 2026 includes:
 - **Mission-based alarm:** WakeLeap Object Hunt, Photo Mission, or Physical Exercise as the start button.
 - **Time anchors:** One timer per block, not one vague “get ready.”
 
-WakeLeap offers five mission types aligned with movement and focus: Object Hunt, Physical Exercise (push-ups with manual confirmation at launch), Photo Mission, Make Your Bed, and Read a Bible Verse. Explore [WakeLeap features](/features) and the dedicated [Object Hunt mission](/features/object-hunt) if leaving the bedroom is your bottleneck.
+WakeLeap offers 14 wake-up challenges aligned with movement and focus: Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse. Explore [WakeLeap features](/features) and the dedicated [Object Hunt mission](/features/object-hunt) if leaving the bedroom is your bottleneck.
 
 > **Try WakeLeap:** If your ADHD morning routine dies at “open eyes,” [download WakeLeap](/download) and set one Mission tonight as your external start button.
 
@@ -72,12 +72,12 @@ The table below compares a typical unstructured morning with an externally struc
 |---|---|---|
 | First action | Tap alarm, snooze, scroll | WakeLeap Mission requires movement before silence |
 | Task initiation | “I’ll start soon” | Binary mission = clear start button |
-| Snooze risk | High one-tap dismiss | Configurable snooze limits or snooze off |
+| Snooze risk | High one-tap dismiss | Off by default, limits with Premium |
 | Consistency tracking | None | WakeLeap streak counter for wake missions |
 | Internet dependency | Varies | WakeLeap core alarm works offline |
 | Clinical claim | N/A | WakeLeap does not diagnose or treat ADHD |
 
-WakeLeap is free to use in 2026—all mission types included, no subscription. WakeLeap supports Android 8.0+; iOS 15+ is available.
+WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. WakeLeap supports Android 8.0+; iOS 15+ is available.
 
 
 ## How WakeLeap Fits Without Replacing Professional Care
@@ -86,7 +86,7 @@ WakeLeap fits an ADHD morning routine as wake-up and productivity support, not a
 
 **WakeLeap capabilities relevant to mornings:**
 - **Missions as start button:** [Object hunt alarm](/blog/object-hunt-alarm), [push-up alarm](/blog/pushup-alarm), photo, bed-making, or verse missions.
-- **Fast UI:** Mission screen in ~1 second after trigger.
+- **Fast UI:** the challenge opens right away after trigger.
 - **Snooze control:** Limit or disable snooze for stricter starts.
 - **Streaks:** Visual consistency for the wake step only.
 
@@ -146,7 +146,7 @@ Start by disabling or limiting snooze in WakeLeap and choosing one Mission tonig
     description:
       "Use this morning routine for ADHD with checklists, staging, and WakeLeap mission alarms that act as a start button for task initiation—without medical claims.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Morning Routine for ADHD?
 
@@ -159,7 +159,7 @@ This guide is productivity and wake-up support. WakeLeap is not an ADHD treatmen
 
 A morning routine for ADHD needs a start button because the brain often cannot generate momentum from a silent alarm. WakeLeap acts as that button by keeping the WakeLeap alarm active until you complete a Mission—walk, photograph, push-ups, or similar—so the morning routine for ADHD starts with motion, not debate.
 
-Task initiation is a known executive-function challenge in ADHD descriptions from NIMH and educational materials from CHADD. A morning routine for ADHD that says “get ready” is too vague; it needs micro-steps and one non-negotiable cue. WakeLeap’s cue is auditory plus mission UI: trigger within ~±2 seconds, mission screen in ~1 second.
+Task initiation is a known executive-function challenge in ADHD descriptions from NIMH and educational materials from CHADD. A morning routine for ADHD that says “get ready” is too vague; it needs micro-steps and one non-negotiable cue. WakeLeap’s cue is auditory plus mission UI: ring at the time you set, the challenge opens right away.
 
 **Design rules for a morning routine for ADHD:**
 - **One visible list** posted where you stand after leaving bed.
@@ -294,7 +294,7 @@ WakeLeap core alarm and mission validation work offline on Android 8.0+ in 2026.
     description:
       "Compare the best alarm clock app for ADHD features in 2026—task initiation, anti-snooze design, and why WakeLeap missions work as a start button, not treatment.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Makes the Best Alarm Clock App for ADHD?
 
@@ -321,7 +321,7 @@ Use this checklist when evaluating the best alarm clock app for ADHD in 2026:
 - **Fast mission UI** after trigger
 - **No false medical claims** about ADHD
 
-WakeLeap checks these: missions on all types, configurable snooze, offline core alarm, ~±2 second trigger and ~1 second mission load, free access to features on Android 8.0+ and iOS 15+. Explore [features](/features) and [Object Hunt](/features/object-hunt).
+WakeLeap checks these: missions on all types, optional snooze in Premium, offline core alarm, free challenges on Android 8.0+ and iOS 15+. Explore [features](/features) and [Object Hunt](/features/object-hunt).
 
 
 ## Comparison Table: Alarm Styles for ADHD Mornings
@@ -345,7 +345,7 @@ WakeLeap missions act as a start button by giving you one binary job the moment 
 **WakeLeap mission map for ADHD wake-up support:**
 - **Object Hunt:** Find and photograph a household object—see [object hunt alarm](/blog/object-hunt-alarm).
 - **Photo Mission:** Snap a target like the coffee maker or bathroom mirror.
-- **Physical Exercise:** [Push-up alarm](/blog/pushup-alarm) flow with manual rep confirmation at launch.
+- **Physical Exercise:** [Push-up alarm](/blog/pushup-alarm) flow with a tap for each rep.
 - **Make Your Bed:** Immediate physical task in the bedroom.
 - **Read a Bible Verse:** Quiet reading mission for a calmer start.
 
@@ -354,12 +354,12 @@ After the mission, stack your checklist from [ADHD morning routine](/blog/adhd-m
 
 ## Pricing and Availability: WakeLeap in 2026
 
-WakeLeap is free to use in 2026 with all mission types included—no subscription or trial. That matters when testing the best alarm clock app for ADHD for a full two-week habit experiment without paywall friction.
+The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. That matters when testing the best alarm clock app for ADHD for a full two-week habit experiment without paywall friction.
 
 | WakeLeap plan | Price (2026) | Missions | Best for |
 |---|---:|---|---|
-| WakeLeap Free | $0 | All five mission types | Daily ADHD morning starts |
-| WakeLeap Free | $0 | Configurable snooze | Anti-snooze experiments |
+| WakeLeap Free | $0 | 5 challenges, 7 sounds, no ads | Daily ADHD morning starts |
+| WakeLeap Free | $0 | No snooze | Anti-snooze experiments |
 | WakeLeap Free | $0 | Offline core alarm | Reliable weekday wake |
 
 > **Try WakeLeap:** Test the best alarm clock app for ADHD start button on your schedule—[download WakeLeap](/download) and set Object Hunt tonight.
@@ -623,7 +623,7 @@ Read [ADHD morning routine](/blog/adhd-morning-routine) and [adhd getting ready 
     description:
       "Master ADHD getting ready in the morning with staging, timers, and WakeLeap mission alarms that jump-start task initiation—productivity support, not medical treatment.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## Why Is ADHD Getting Ready in the Morning So Hard?
 
@@ -650,7 +650,7 @@ Anchor the chain to [ADHD morning routine](/blog/adhd-morning-routine) and tacti
 
 ## How WakeLeap Starts ADHD Getting Ready in the Morning
 
-WakeLeap starts ADHD getting ready in the morning by forcing motion before you negotiate with yourself. The WakeLeap alarm triggers within roughly ±2 seconds; the mission screen loads in about 1 second. Until the mission completes, snooze-only paths do not finish the job if you disable or limit snooze.
+WakeLeap starts ADHD getting ready in the morning by forcing motion before you negotiate with yourself. The WakeLeap alarm rings at the time you set; the mission screen opens right away. Until the mission completes, snooze-only paths do not finish the job if you disable or limit snooze.
 
 **Mission picks for getting-ready stalls:**
 - **Cannot leave bed:** Object Hunt in the bathroom or kitchen—[object hunt alarm](/blog/object-hunt-alarm).

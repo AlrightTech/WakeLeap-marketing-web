@@ -7,6 +7,11 @@ import {
   DEVELOPER,
   PLAY_STORE_URL,
   APP_STORE_URL,
+  APP_STORE_LISTING_NAME,
+  PLAY_STORE_LISTING_NAME,
+  MIN_ANDROID,
+  MIN_IOS,
+  PREMIUM,
 } from "./site";
 
 export function buildMetadata({
@@ -87,26 +92,21 @@ export function webSiteSchema() {
 export function softwareApplicationSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "MobileApplication",
     name: SITE_NAME,
-    alternateName: [
-      "Wayk",
-      "Wayk - Mission Alarm Clock App",
-      "Wake Up Alarm Clock Missions",
-    ],
+    alternateName: [APP_STORE_LISTING_NAME, PLAY_STORE_LISTING_NAME, "Wayk"],
     applicationCategory: "UtilitiesApplication",
-    operatingSystem: "Android 8.0+, iOS 15+",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-      description: "Free to use, with all features included",
-    },
+    operatingSystem: `${MIN_ANDROID}, ${MIN_IOS}`,
+    offers: [
+      { "@type": "Offer", name: "Free", price: "0", priceCurrency: "USD" },
+      { "@type": "Offer", name: "Premium, yearly", price: PREMIUM.yearly.slice(1), priceCurrency: "USD" },
+      { "@type": "Offer", name: "Premium, monthly", price: PREMIUM.monthly.slice(1), priceCurrency: "USD" },
+    ],
     description: SITE_DESCRIPTION,
     url: SITE_URL,
     image: `${SITE_URL}/og.png`,
-    downloadUrl: PLAY_STORE_URL,
-    installUrl: PLAY_STORE_URL,
+    screenshot: `${SITE_URL}/app/ring.webp`,
+    downloadUrl: [APP_STORE_URL, PLAY_STORE_URL],
     sameAs: [PLAY_STORE_URL, APP_STORE_URL],
     author: {
       "@type": "Organization",

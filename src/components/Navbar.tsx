@@ -13,12 +13,12 @@ const navLinks = [
 ];
 
 const downloadCtaClass =
-  "inline-flex items-center rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-background shadow-[0_0_24px_-6px_rgba(245,158,11,0.55)] hover:bg-accent-soft transition";
+  "inline-flex items-center rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-accent-soft transition";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-border/50 bg-background/70 backdrop-blur-xl">
+    <header className="sticky top-0 z-40 w-full border-b border-border/50 bg-background/85 backdrop-blur-xl">
       <a href="#main" className="skip-link">
         Skip to content
       </a>
@@ -54,7 +54,7 @@ export default function Navbar() {
             href="/download"
             className={`hidden sm:inline-flex ${downloadCtaClass}`}
           >
-            Download App
+            Get the app
           </Link>
           <button
             type="button"
@@ -96,7 +96,7 @@ export default function Navbar() {
               onClick={() => setOpen(false)}
               className={`mt-3 justify-center ${downloadCtaClass} py-2.5`}
             >
-              Download App
+              Get the app
             </Link>
           </div>
         </div>

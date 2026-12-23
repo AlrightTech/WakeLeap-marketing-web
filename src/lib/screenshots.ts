@@ -1,35 +1,26 @@
-/** Local WebP Play Store screenshots (max ~828w phones / ~1200w tablets). */
-
+/** Real WakeLeap 1.1.0 screens, captured from the iPhone app. */
 export type Screenshot = {
   src: string;
   alt: string;
-  device: "phone" | "tablet";
+  caption: string;
   width: number;
   height: number;
 };
 
-const phoneShots: Screenshot[] = Array.from({ length: 8 }, (_, i) => {
-  const n = String(i + 1).padStart(2, "0");
-  return {
-    src: `/store/shot-${n}-phone.webp`,
-    alt: `WakeLeap mission alarm clock app screenshot ${i + 1} (phone) from Google Play`,
-    device: "phone" as const,
-    width: 414,
-    height: 896,
-  };
+const shot = (name: string, caption: string, alt: string): Screenshot => ({
+  src: `/app/${name}.webp`,
+  alt,
+  caption,
+  width: 660,
+  height: 1434,
 });
 
-const tabletShots: Screenshot[] = Array.from({ length: 8 }, (_, i) => {
-  const n = String(i + 1).padStart(2, "0");
-  return {
-    src: `/store/shot-${n}-tablet.webp`,
-    alt: `WakeLeap mission alarm clock app screenshot ${i + 1} (tablet) from Google Play`,
-    device: "tablet" as const,
-    width: 900,
-    height: 1200,
-  };
-});
+export const shots = {
+  ring: shot("ring", "The alarm rings", "WakeLeap alarm ringing at 06:30 with two challenges, math and shake, and a Start missions button"),
+  math: shot("math", "Finish the challenge", "WakeLeap math challenge asking 38 minus 13 with four answers while the alarm rings"),
+  home: shot("home", "See your week", "WakeLeap home screen with a 6:30 AM weekday alarm, an 8:00 AM weekend alarm and a 12-day streak"),
+  challenges: shot("challenges", "Pick how you wake up", "WakeLeap challenge list with math, shake, daily verse, type the phrase, photo and object hunt"),
+  sounds: shot("sounds", "Choose your sound", "WakeLeap alarm sound list with gentle, marimba, piano and bell tones"),
+};
 
-export const screenshots: Screenshot[] = [...phoneShots, ...tabletShots];
-export const phoneScreenshots = phoneShots;
-export const tabletScreenshots = tabletShots;
+export const screenshots: Screenshot[] = [shots.challenges, shots.ring, shots.math, shots.home, shots.sounds];

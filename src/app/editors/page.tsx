@@ -18,7 +18,7 @@ const authors = [
 export default function EditorsPage() {
   return (
     <Section
-      eyebrow="Editors"
+      level={1}
       title="Editorial guidelines and author bios"
       subtitle="How WakeLeap content is researched, written, and reviewed."
     >
@@ -27,14 +27,12 @@ export default function EditorsPage() {
         <p>
           Content on the WakeLeap website and blog is written for clarity. Articles
           use plain language at an 8th to 10th grade reading level. Every major
-          page starts sections with a direct answer, includes concrete data and
-          tables where useful, and repeats the app name and subject names instead
-          of vague pronouns.
+          page starts sections with a direct answer, and includes concrete data and
+          tables where useful.
         </p>
         <p>
           Facts about WakeLeap, such as features, pricing, and platform support, are
-          taken from the WakeLeap Software Requirements Document and product
-          specifications. Pricing and availability may change; the pricing page
+          taken from the current version of the app. Pricing and availability may change; the pricing page
           reflects the current plan.
         </p>
         <h3 className="text-lg font-semibold text-foreground">Review process</h3>

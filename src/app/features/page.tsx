@@ -2,98 +2,66 @@ import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
 import { features } from "@/lib/features";
 import Section from "@/components/Section";
-import FAQ from "@/components/FAQ";
+import ScreenshotsCarousel from "@/components/ScreenshotsCarousel";
+import StoreBadges from "@/components/StoreBadges";
 
 export const metadata = buildMetadata({
-  title: "WakeLeap Features — Mission Alarm Clock App for Android & iOS",
+  title: "WakeLeap Features: Challenges, Sounds, Streaks and Widgets",
   description:
-    "Explore WakeLeap features: mission-based alarms, Object Hunt, push-ups, photo missions, make your bed, Bible verse, snooze blocker, alarm sounds, and streaks. The alarm clock app that makes you complete a Mission to silence the alarm.",
+    "14 wake-up challenges, 26 alarm sounds with a free azan, on-device photo checks, daily Bible and Quran verses, streaks and widgets. See what is free and what is Premium.",
   path: "/features",
-  keywords: ["alarm clock app", "alarm app", "clock app", "mission alarm", "snooze blocker", "loud alarm", "best alarm clock app", "wake up early", "alarm app for heavy sleepers", "mission alarm app", "no snooze"],
+  keywords: ["alarm clock app features", "mission alarm", "snooze blocker", "loud alarm", "alarm app for heavy sleepers"],
 });
 
-const faqs = [
-  {
-    q: "What features does WakeLeap include?",
-    a: "WakeLeap includes alarm creation with repeat days and labels, five mission types, sound and volume controls, vibration, gradual fade-in, streak tracking, configurable snooze, and the option to disable snooze. All features are free.",
-  },
-  {
-    q: "Are missions required to dismiss every WakeLeap alarm?",
-    a: "Yes. Every alarm in WakeLeap has exactly one Mission, and the WakeLeap alarm does not stop until that WakeLeap Mission is completed.",
-  },
-  {
-    q: "Does WakeLeap work offline?",
-    a: "Yes. The core alarm and Mission system in WakeLeap runs fully offline. An internet connection is only needed for account sync.",
-  },
-  {
-    q: "Which devices support WakeLeap?",
-    a: "WakeLeap supports Android 8.0 (API 26) and above. WakeLeap is also available on iOS 15 and above from the App Store.",
-  },
-  {
-    q: "Can WakeLeap disable snooze entirely?",
-    a: "Yes. WakeLeap lets you disable snooze entirely so the only way to silence the WakeLeap alarm is completing the WakeLeap Mission.",
-  },
-  {
-    q: "How does WakeLeap compare to Alarmy?",
-    a: "WakeLeap and Alarmy both require a task to dismiss the alarm. WakeLeap offers five focused mission types, configurable snooze with a disable option.",
-  },
+const basics = [
+  ["Repeat days", "Weekdays, weekends or any days you pick."],
+  ["Labels", "Name each alarm, so you know why it rang."],
+  ["Fade-in", "Start quiet and build up to your alarm volume."],
+  ["Vibration", "Sound only, sound and vibration, or vibration only."],
+  ["Stop sound button", "Choose per alarm whether it can be muted during the challenge."],
+  ["Weekly goal", "Set a wake-up time and how many days a week you want to hit it."],
 ];
 
 export default function FeaturesPage() {
   return (
     <>
       <Section
-        eyebrow="WakeLeap alarm clock app features"
-        title="WakeLeap alarm clock app features for waking up for real"
-        subtitle="WakeLeap is a mission-based alarm clock app for Android and iOS. Every WakeLeap alarm has one Mission, and the WakeLeap alarm does not stop until the WakeLeap Mission is done."
+        level={1}
+        title="Everything WakeLeap does to get you up"
+        subtitle="An alarm clock first. The challenges are what make it work."
       >
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((f) => (
-            <Link
-              key={f.slug}
-              href={`/features/${f.slug}`}
-              className="group rounded-2xl border border-border bg-surface p-6 hover:border-accent/60 transition"
-            >
-              <h3 className="text-lg font-semibold text-foreground group-hover:text-accent transition">
-                {f.title}
-              </h3>
-              <p className="mt-2 text-sm text-muted leading-relaxed">
-                {f.description}
-              </p>
-              <span className="mt-4 inline-block text-sm text-accent">
-                Learn more about {f.title} →
-              </span>
-            </Link>
+            <li key={f.slug}>
+              <Link
+                href={`/features/${f.slug}`}
+                className="group flex h-full flex-col rounded-3xl border border-border bg-surface p-6 transition-colors hover:border-accent/50"
+              >
+                <span className={`text-sm font-semibold ${f.premium ? "text-accent" : "text-[#236243]"}`}>
+                  {f.premium ? "Premium" : "Free"}
+                </span>
+                <h2 className="mt-2 text-xl font-bold tracking-tight group-hover:text-accent">{f.title}</h2>
+                <p className="mt-2 leading-relaxed text-muted">{f.description}</p>
+              </Link>
+            </li>
           ))}
-        </div>
+        </ul>
       </Section>
 
-      <Section eyebrow="WakeLeap core alarm features" title="Standard alarm features included in WakeLeap">
-        <div className="grid md:grid-cols-2 gap-6">
-          {[
-            ["Alarm creation in WakeLeap", "Create one or more WakeLeap alarms with a specified time in hours and minutes."],
-            ["Repeat days in WakeLeap", "Repeat WakeLeap alarms on selected days, weekdays, weekends, or custom days."],
-            ["Labels in WakeLeap", "Name each WakeLeap alarm for easy identification."],
-            ["Enable / disable in WakeLeap", "Turn WakeLeap alarms on or off without deleting them."],
-            ["Sounds in WakeLeap", "Standard tones, nature sounds, and high-intensity sounds like airhorn."],
-            ["Volume in WakeLeap", "Independent WakeLeap alarm volume plus gradual fade-in (crescendo)."],
-            ["Silent mode override in WakeLeap", "WakeLeap alarm triggers at full volume even in silent or vibrate mode."],
-            ["Vibration in WakeLeap", "WakeLeap vibration alongside or instead of audio."],
-            ["Streaks in WakeLeap", "WakeLeap streak counter shows consecutive days of successful Mission completion."],
-            ["Themes in WakeLeap", "Light, dark, or system default theme in WakeLeap."],
-          ].map(([t, d]) => (
-            <div key={t} className="rounded-xl border border-border bg-surface p-5">
-              <h3 className="font-semibold text-foreground">{t}</h3>
-              <p className="mt-1 text-sm text-muted leading-relaxed">{d}</p>
+      <Section title="And the basics, done properly" className="bg-surface">
+        <dl className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+          {basics.map(([t, d]) => (
+            <div key={t}>
+              <dt className="font-semibold">{t}</dt>
+              <dd className="mt-1 leading-relaxed text-muted">{d}</dd>
             </div>
           ))}
-        </div>
+        </dl>
       </Section>
 
-      <Section eyebrow="WakeLeap FAQ" title="WakeLeap features FAQ">
-        <div className="max-w-3xl">
-          <FAQ items={faqs} />
-        </div>
+      <Section title="See it on a phone">
+        <ScreenshotsCarousel />
+        <StoreBadges className="mt-10" location="features_hub" />
       </Section>
     </>
   );

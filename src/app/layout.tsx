@@ -21,7 +21,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} — Mission-Based Alarm Clock App`,
+    default: `${SITE_NAME} — Alarm Clock With Wake-Up Challenges`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -36,13 +36,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: `${SITE_NAME} — Mission-Based Alarm Clock App`,
+    title: `${SITE_NAME} — Alarm Clock With Wake-Up Challenges`,
     description: SITE_DESCRIPTION,
     images: [{ url: "/og.png", width: 1200, height: 630, alt: SITE_NAME }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_NAME} — Mission-Based Alarm Clock App`,
+    title: `${SITE_NAME} — Alarm Clock With Wake-Up Challenges`,
     description: SITE_DESCRIPTION,
     images: ["/og.png"],
   },
@@ -65,10 +65,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-background text-foreground">
+      <body className="relative min-h-full flex flex-col bg-background text-foreground">
         <Analytics />
         <JsonLd data={[organizationSchema(), webSiteSchema()]} />
-        <MotifBackground density="site" />
+        <MotifBackground />
         <Navbar />
         <main id="main" className="relative z-[1] flex-1">
           {children}

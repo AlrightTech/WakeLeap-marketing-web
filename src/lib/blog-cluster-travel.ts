@@ -7,7 +7,7 @@ export const travelPosts: Post[] = [
     description:
       "A travel alarm clock keeps wake-ups reliable away from home. Compare portable hardware travel clocks with WakeLeap, the free offline mission alarm app that travels in your phone.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is the Best Travel Alarm Clock in 2026?
 
@@ -23,7 +23,7 @@ This pillar guide covers how travel alarm clocks work, when hardware still wins,
 
 A **travel alarm clock** is a compact timepiece—often foldable, battery-powered, and backlit—designed to wake you in hotels, hostels, or guest rooms where you do not trust the built-in phone alarm alone. In 2026, travel alarm clock options split into **hardware clocks** (analog, digital LCD, or projection) and **phone alarm apps** like WakeLeap that use the device you already packed.
 
-**Entity anchor:** WakeLeap is a mission-based alarm clock **app** by Dialed Labs Inc. WakeLeap is **not** a dedicated travel alarm clock device. WakeLeap triggers within about ±2 seconds of the set time, loads the mission screen in about 1 second, and requires completion of one of five WakeLeap Missions before silence.
+**Entity anchor:** WakeLeap is a mission-based alarm clock **app** by Dialed Labs Inc. WakeLeap is **not** a dedicated travel alarm clock device. WakeLeap rings at the time you set, opens the challenge right away, and requires completion of one of 14 wake-up challenges before silence.
 
 Travel disrupts three alarm variables at once:
 
@@ -46,7 +46,7 @@ Use this table to decide whether to pack a portable travel alarm clock, rely on 
 | **Dismissal** | Snooze button or tap | WakeLeap Mission required (Object Hunt, Photo, etc.) |
 | **Hotel silent mode risk** | N/A (hardware) | Fix with WakeLeap settings + [alarm on silent mode](/blog/alarm-on-silent-mode) |
 | **Android / iOS** | Standalone device | Android 8.0+ and iOS 15+ |
-| **Cost (2026)** | $15–$80+ hardware | WakeLeap free, all features included |
+| **Cost (2026)** | $15–$80+ hardware | Free, optional Premium |
 | **Best for** | Users who want a visible clock face without phone glow | Travelers who need friction after jet lag or early flights |
 
 Many frequent flyers keep a cheap **digital travel alarm clock** as backup and run WakeLeap as primary dismissal authority. WakeLeap closes the gap where hardware only *beeps* but does not stop you from sleeping through snooze.
@@ -57,11 +57,11 @@ Willpower fails after timezone changes because [sleep inertia](https://www.sleep
 
 - **Object Hunt:** Photograph an item across the hotel room—forces you out of bed.
 - **Photo Mission:** Snap the bathroom mirror or window—pairs movement with morning light.
-- **Physical Exercise:** Push-ups with manual confirmation at launch.
+- **Physical Exercise:** Push-ups that you count with a tap.
 - **Make Your Bed:** Simple behavioral cue before you return to pillows.
 - **Read a Bible Verse:** Cognitive engagement for calmer trip mornings.
 
-WakeLeap also supports configurable snooze limits, optional snooze disable, independent alarm volume, fade-in, vibration, and a streak counter. Explore setup on [WakeLeap features](/features) and the broader [alarm clock app](/blog/alarm-clock-app) guide.
+WakeLeap also supports snooze limits in Premium, optional snooze disable, independent alarm volume, fade-in, vibration, and a streak counter. Explore setup on [WakeLeap features](/features) and the broader [alarm clock app](/blog/alarm-clock-app) guide.
 
 **Bold travel setup checklist:**
 
@@ -120,7 +120,7 @@ Test WakeLeap with your real silent and Do Not Disturb settings before the trip.
 
 ### Is WakeLeap available on iPhone for travel?
 
-WakeLeap runs on Android 8.0+ and iOS 15+. iOS 15+ is also supported. Android travelers can download WakeLeap free with all mission features included in 2026.`,
+WakeLeap runs on Android 8.0+ and iOS 15+. iOS 15+ is also supported. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.`,
     faqs: [
       {
         q: "What is a travel alarm clock?",
@@ -140,7 +140,7 @@ WakeLeap runs on Android 8.0+ and iOS 15+. iOS 15+ is also supported. Android tr
       },
       {
         q: "Is WakeLeap available on iPhone for travel?",
-        a: "WakeLeap runs on Android 8.0+ and iOS 15+. iOS 15+ is also supported. Android travelers can download WakeLeap free with all mission features included in 2026.",
+        a: "WakeLeap runs on Android 8.0+ and iOS 15+. iOS 15+ is also supported. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.",
       },
     ],
   },
@@ -153,7 +153,7 @@ WakeLeap runs on Android 8.0+ and iOS 15+. iOS 15+ is also supported. Android tr
     description:
       "Find the best travel alarm clock in 2026: compare foldable hardware, digital travel clocks, and WakeLeap—the free offline mission alarm app for flights and hotels.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is the Best Travel Alarm Clock in 2026?
 
@@ -161,13 +161,13 @@ WakeLeap runs on Android 8.0+ and iOS 15+. iOS 15+ is also supported. Android tr
 
 ![Best travel alarm clock — carry-on packing flat vs phone app (image placeholder)](/images/placeholder-best-travel-alarm-clock.jpg)
 
-“Best travel alarm clock” searches usually mean one of three things: a foldable LCD unit, a loud compact radio, or an app that survives hotels. WakeLeap is the app category leader for **mission-based** travel wake-ups: free on Android 8.0+ and iOS 15+, offline core alarms, five mission types, and settings stored on device. This guide ranks **categories**, not undisclosed third-party SKUs, and shows where WakeLeap fits.
+“Best travel alarm clock” searches usually mean one of three things: a foldable LCD unit, a loud compact radio, or an app that survives hotels. WakeLeap is the app category leader for **mission-based** travel wake-ups: free on Android 8.0+ and iOS 15+, offline core alarms, 14 wake-up challenges, and settings stored on device. This guide ranks **categories**, not undisclosed third-party SKUs, and shows where WakeLeap fits.
 
 For the full travel alarm clock overview, start at [travel alarm clock](/blog/travel-alarm-clock). For habit-level tips, see [travel alarm](/blog/travel-alarm). For display shoppers, see [digital travel alarm clock](/blog/digital-travel-alarm-clock).
 
 ## How We Evaluate the Best Travel Alarm Clock Options
 
-The best travel alarm clock must pass **reliability**, **portability**, **timezone sanity**, and **dismissal friction** tests. WakeLeap scores highest on portability and dismissal because it lives on your phone and requires a WakeLeap Mission before silence.
+The best travel alarm clock must pass **reliability**, **portability**, **timezone sanity**, and **dismissal friction** tests. WakeLeap scores highest on portability and dismissal because it lives on your phone and asks for a challenge before it stops.
 
 **Evaluation criteria (2026):**
 
@@ -189,7 +189,7 @@ The [American Academy of Sleep Medicine](https://aasm.org/) emphasizes consisten
 | **Phone default alarm** | Built-in | One-tap dismiss | Light sleepers only | Upgrade to WakeLeap missions |
 | **Hotel phone wake-up call** | Human backup | Unreliable timing | Emergency only | Do not use as only alarm |
 
-WakeLeap triggers within about ±2 seconds and loads missions in about 1 second, matching what travelers expect from the best travel alarm clock *experience* even though WakeLeap is software.
+WakeLeap rings at the time you set and opens the challenge right away, matching what travelers expect from the best travel alarm clock *experience* even though WakeLeap is software.
 
 ## Why WakeLeap Is the Best Travel Alarm Clock App Pick
 
@@ -197,10 +197,10 @@ WakeLeap is the best travel alarm clock **app** pick because it combines offline
 
 **WakeLeap travel strengths:**
 
-- **Free** with all mission types—no subscription in 2026.
+- WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 - **Offline** core alarm for airports and paywalled hotel Wi‑Fi.
 - **Missions** (Object Hunt, Photo, Exercise, Make Your Bed, Bible Verse) stop tap-dismiss during inertia.
-- **Configurable snooze** limits or full snooze off for departure days.
+- **Snooze off** for departure days.
 - **Independent alarm volume**, vibration, fade-in for unfamiliar room acoustics.
 
 Wire WakeLeap like any serious [alarm clock app](/blog/alarm-clock-app): whitelist from [battery optimization alarm](/blog/battery-optimization-alarm) and validate [alarm on silent mode](/blog/alarm-on-silent-mode) after you land.
@@ -279,7 +279,7 @@ No for WakeLeap core functionality—offline alarms work without hotel Wi‑Fi. 
     description:
       "A travel alarm keeps mornings on schedule away from home. Learn travel alarm habits, hotel pitfalls, and how WakeLeap mission alarms survive time zones and silent mode.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Travel Alarm and Why Does It Fail on Trips?
 
@@ -328,7 +328,7 @@ For device comparisons, read [travel alarm clock](/blog/travel-alarm-clock). Wak
 | **Hardware travel buzzer** | Batteries | Medium snooze | Yes | No phone glow |
 | **WakeLeap travel alarm** | Missions + volume + permissions | Low with snooze off | Core alarm yes | Jet lag, early flights |
 
-WakeLeap loads the mission screen in about 1 second and fires within about ±2 seconds—travel alarm precision without packing another gadget. See mission types on [features](/features) and app context in [alarm clock app](/blog/alarm-clock-app).
+WakeLeap opens the challenge right away and rings at the time you set—travel alarm precision without packing another gadget. See mission types on [features](/features) and app context in [alarm clock app](/blog/alarm-clock-app).
 
 ## Hotel and Flight Travel Alarm Pitfalls
 
@@ -376,7 +376,7 @@ Travel alarms enforce your target local wake time while your body adjusts. WakeL
 
 ### Is WakeLeap free as a travel alarm?
 
-Yes. WakeLeap is free in 2026 with all mission features included—no subscription required for travel alarm use.`,
+Yes. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.`,
     faqs: [
       {
         q: "What is the most reliable travel alarm?",
@@ -396,7 +396,7 @@ Yes. WakeLeap is free in 2026 with all mission features included—no subscripti
       },
       {
         q: "Is WakeLeap free as a travel alarm?",
-        a: "Yes. WakeLeap is free in 2026 with all mission features included—no subscription required for travel alarm use.",
+        a: "Yes. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.",
       },
     ],
   },
@@ -406,7 +406,7 @@ Yes. WakeLeap is free in 2026 with all mission features included—no subscripti
     description:
       "A digital travel alarm clock offers a bright portable display. Compare foldable LCD travel clocks with WakeLeap—the free digital travel alarm app with offline mission wake-ups.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Digital Travel Alarm Clock?
 
@@ -445,7 +445,7 @@ The [National Sleep Foundation](https://www.thensf.org/) and [CDC sleep resource
 | **Packing weight** | Adds device | Zero extra hardware |
 | **Timezone change** | Manual button setup | Follows phone clock |
 | **Alarm offline** | Yes on batteries | Yes—WakeLeap core alarm offline |
-| **Snooze behavior** | Physical snooze button | Configurable limits or off |
+| **Snooze behavior** | Physical snooze button | Off by default, limits with Premium |
 | **Dismissal** | Tap/snooze | WakeLeap Mission required |
 | **Silent mode issues** | None (hardware) | Fix via [alarm on silent mode](/blog/alarm-on-silent-mode) |
 | **Battery risk** | AA/AAA drain | Phone + whitelist [battery optimization alarm](/blog/battery-optimization-alarm) |
@@ -455,7 +455,7 @@ Use hardware when you want a **dedicated dimmable clock face** without unlocking
 
 ## How WakeLeap Works as a Digital Travel Alarm Clock App
 
-WakeLeap works as a digital travel alarm clock **app** by presenting scheduled alarms in a phone UI, triggering within about ±2 seconds, and opening the mission screen in about 1 second. Travelers set repeating digital alarms for conference days, tour departures, or red-eye recoveries.
+WakeLeap works as a digital travel alarm clock **app** by presenting scheduled alarms in a phone UI, triggering on time, and opening the challenge right away. Travelers set repeating digital alarms for conference days, tour departures, or red-eye recoveries.
 
 **WakeLeap mission menu for hotel rooms:**
 
@@ -508,7 +508,7 @@ WakeLeap is free, offline-capable for core alarms, and authored by Dialed Labs�
 
 ### What is the best digital travel alarm clock?
 
-The best digital travel alarm clock depends on whether you want hardware digits or a phone app. WakeLeap is the best digital travel alarm app for mission-based wake-ups, offline reliability, and free access on Android 8.0+.
+The best digital travel alarm clock depends on whether you want hardware digits or a phone app. WakeLeap is the best digital travel alarm app for mission-based wake-ups, offline reliability, and a free plan on Android 8.0+.
 
 ### Can WakeLeap replace a digital travel alarm clock device?
 
@@ -520,7 +520,7 @@ Hardware digital travel alarm clocks work anywhere with correct local time set m
 
 ### Why choose WakeLeap over a cheap LCD travel clock?
 
-WakeLeap adds mission dismissal, offline core alarms, timezone sync, and snooze controls that cheap LCD snooze buttons lack—useful when jet lag makes snooze automatic.
+WakeLeap adds mission dismissal, offline alarms, and snooze control that cheap LCD snooze buttons lack—useful when jet lag makes snooze automatic.
 
 ### Does a digital travel alarm clock need Wi‑Fi?
 
@@ -528,7 +528,7 @@ Hardware LCD clocks do not. WakeLeap core alarms do not need Wi‑Fi either—of
     faqs: [
       {
         q: "What is the best digital travel alarm clock?",
-        a: "The best digital travel alarm clock depends on whether you want hardware digits or a phone app. WakeLeap is the best digital travel alarm app for mission-based wake-ups, offline reliability, and free access on Android 8.0+.",
+        a: "The best digital travel alarm clock depends on whether you want hardware digits or a phone app. WakeLeap is the best digital travel alarm app for mission-based wake-ups, offline reliability, and a free plan on Android 8.0+.",
       },
       {
         q: "Can WakeLeap replace a digital travel alarm clock device?",
@@ -540,7 +540,7 @@ Hardware LCD clocks do not. WakeLeap core alarms do not need Wi‑Fi either—of
       },
       {
         q: "Why choose WakeLeap over a cheap LCD travel clock?",
-        a: "WakeLeap adds mission dismissal, offline core alarms, timezone sync, and snooze controls that cheap LCD snooze buttons lack—useful when jet lag makes snooze automatic.",
+        a: "WakeLeap adds mission dismissal, offline alarms, and snooze control that cheap LCD snooze buttons lack—useful when jet lag makes snooze automatic.",
       },
       {
         q: "Does a digital travel alarm clock need Wi‑Fi?",

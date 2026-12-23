@@ -7,7 +7,7 @@ export const sunrisePosts: Post[] = [
     description:
       "Learn how a sunrise alarm clock supports circadian waking—and why WakeLeap mission alarms close the gap between light-based alertness and out-of-bed action. Compare Hatch, Philips, and Lumie vs WakeLeap.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Sunrise Alarm Clock?
 
@@ -30,7 +30,7 @@ A sunrise alarm clock supports circadian rhythm by delivering increasing light o
 - **Gentler arousal:** Fade-in reduces startle; pair with [gentle alarm clock](/blog/gentle-alarm-clock) habits.
 - **Weekend discipline:** Limit wake-time drift so Monday does not fight your biology.
 
-WakeLeap triggers within approximately ±2 seconds of the set time, loads the mission screen in about 1 second, and runs core WakeLeap alarm logic offline. WakeLeap is free with no subscription or paid tier—all five WakeLeap Mission types ship included.
+WakeLeap rings at the time you set, opens the challenge right away, and runs core WakeLeap alarm logic offline. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 
 
 ## Sunrise Hardware vs WakeLeap Mission Alarms in 2026
@@ -44,7 +44,7 @@ Sunrise hardware lamps excel at in-room light; WakeLeap excels at making dismiss
 | Hatch Restore | Light + sound ecosystem | Medium–High | Low | ~$130–$200 USD + subscription for some content |
 | WakeLeap (phone app) | Fade-in sound + WakeLeap Mission | Low when mission is in another room | High via Object Hunt, Photo Mission, push-ups | Free |
 
-WakeLeap missions include Object Hunt, Physical Exercise (push-ups with manual confirm), Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap offers configurable snooze or full snooze disable, plus a streak counter for mission completion—not for clinical sleep outcomes.
+WakeLeap missions include Object Hunt, Physical Exercise (push-ups with manual confirm), Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap offers optional snooze in Premium or full snooze disable, plus a streak counter for mission completion—not for clinical sleep outcomes.
 
 > **Try WakeLeap:** Stack your sunrise lamp with a mission WakeLeap cannot skip—[download WakeLeap](/download) free on Android 8.0+, pick a Photo Mission in the kitchen, and explore [WakeLeap features](/features) tonight.
 
@@ -102,11 +102,11 @@ WakeLeap replaces the **dismissal and snooze** weak points of phone alarms, not 
 
 ### Is WakeLeap free for all sunrise-style missions?
 
-WakeLeap is free in 2026 with no subscription, trial, or paid tier. All WakeLeap Mission types are included without upsell.
+WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 
 ### How accurate is the WakeLeap alarm for a sunrise schedule?
 
-WakeLeap fires within roughly ±2 seconds of the set time, and the WakeLeap mission screen appears in about 1 second. Core WakeLeap alarm features work offline on Android 8.0+.
+WakeLeap rings at the time you set, and the WakeLeap mission screen opens right away. Core WakeLeap alarm features work offline on Android 8.0+.
 
 ### What should I read next in the sunrise cluster?
 
@@ -123,11 +123,11 @@ Start with [wake up light](/blog/wake-up-light) for therapy-light concepts, [lig
       },
       {
         q: "Is WakeLeap free for all sunrise-style missions?",
-        a: "WakeLeap is free in 2026 with no subscription, trial, or paid tier. All WakeLeap Mission types are included without upsell.",
+        a: "WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.",
       },
       {
         q: "How accurate is the WakeLeap alarm for a sunrise schedule?",
-        a: "WakeLeap fires within roughly ±2 seconds of the set time, and the WakeLeap mission screen appears in about 1 second. Core WakeLeap alarm features work offline on Android 8.0+.",
+        a: "WakeLeap rings at the time you set, and the WakeLeap mission screen opens right away. Core WakeLeap alarm features work offline on Android 8.0+.",
       },
       {
         q: "What should I read next in the sunrise cluster?",
@@ -141,7 +141,7 @@ Start with [wake up light](/blog/wake-up-light) for therapy-light concepts, [lig
     description:
       "Wake up light devices simulate dawn for circadian alerting—but snoozing still happens in bed. See how WakeLeap mission alarms complement wake up light hardware in 2026.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Wake Up Light?
 
@@ -178,7 +178,7 @@ Wake up light hardware competes on lux curves and design; WakeLeap competes on d
 | Hatch Restore 2 | Light + sound + app content | Some premium audio/content | No | High—disable easy phone snooze via WakeLeap |
 | WakeLeap app | Phone fade-in + missions | Free, none | Yes, mission-based | N/A—WakeLeap is the mission layer |
 
-WakeLeap alarm accuracy is about ±2 seconds; mission UI loads in ~1 second; core WakeLeap features work offline. WakeLeap Android support starts at 8.0+; WakeLeap is also on iOS 15+. WakeLeap never bills a subscription.
+Core WakeLeap features work offline. WakeLeap Android support starts at 8.0+; WakeLeap is also on iOS 15+. WakeLeap has a free plan, and Premium is optional.
 
 
 ## When Should You Add WakeLeap to a Wake Up Light Routine?
@@ -225,7 +225,7 @@ Wake up light alone rarely stops snoozing if your phone stays in bed. WakeLeap m
 
 ### Does WakeLeap cost extra on top of a wake up light?
 
-WakeLeap is free with no subscription in 2026. Wake up light hardware is a separate purchase; WakeLeap adds no monthly fee.
+The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. Wake up light hardware is a separate purchase; WakeLeap adds no monthly fee.
 
 ### Where does wake up light fit in the sunrise cluster?
 
@@ -246,7 +246,7 @@ Wake up light explains dawn hardware. The parent guide [sunrise alarm clock](/bl
       },
       {
         q: "Does WakeLeap cost extra on top of a wake up light?",
-        a: "WakeLeap is free with no subscription in 2026. Wake up light hardware is a separate purchase; WakeLeap adds no monthly fee.",
+        a: "WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. Wake up light hardware is a separate purchase; WakeLeap adds no monthly fee.",
       },
       {
         q: "Where does wake up light fit in the sunrise cluster?",
@@ -260,7 +260,7 @@ Wake up light explains dawn hardware. The parent guide [sunrise alarm clock](/bl
     description:
       "A light alarm clock gradually brightens before wake time. Compare lamp-based light alarm clocks with WakeLeap’s mission-based phone alarms so you stay up after the glow peaks.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is a Light Alarm Clock?
 
@@ -283,7 +283,7 @@ A light alarm clock leads with photons; a sound-only alarm leads with decibels. 
 | Circadian signal | Strong indoors | Weak | Indirect; schedule consistency helps |
 | Dismissal | Button on lamp or phone | Tap/snooze | WakeLeap Mission required |
 | Works offline | Lamp yes; smart bulbs vary | Often yes | Core WakeLeap alarm offline |
-| Price | Hardware $60–$200+ | Free built-in | Free, no subscription |
+| Price | Hardware $60–$200+ | Free built-in | Free, optional Premium |
 | Out-of-bed force | Low | Very low | High with Photo/Object Hunt |
 
 After any light alarm clock fires, chain movement using [morning routine](/blog/morning-routine) steps. If you rely on circadian timing, sync your light alarm clock start with [circadian rhythm alarm clock](/blog/circadian-rhythm-alarm-clock) bedtime math.
@@ -313,7 +313,7 @@ Combine a light alarm clock with WakeLeap because dawn simulation raises arousal
 - **Make Your Bed:** Immediate tactile task once the light alarm clock completes.
 - **Read a Bible Verse:** Quiet cognitive start if Audio from the lamp is too intense—see [gentle alarm clock](/blog/gentle-alarm-clock).
 
-WakeLeap fires within ±2 seconds, shows missions in ~1 second, and tracks streaks for completed WakeLeap mornings. WakeLeap is free on Android 8.0+; WakeLeap is also on iOS 15+.
+WakeLeap rings at the time you set, opens the challenge right away, and tracks streaks for completed WakeLeap mornings. WakeLeap is free on Android 8.0+; WakeLeap is also on iOS 15+.
 
 > **Try WakeLeap:** Use your light alarm clock for the glow and WakeLeap for the walk—[download WakeLeap](/download) and test one mission before you adjust lamp timing.
 
@@ -347,7 +347,7 @@ Photo Mission or Object Hunt in another room fits most light alarm clock setups 
 
 ### Is WakeLeap free when I already bought a light alarm clock?
 
-WakeLeap is free with no subscription or trial in 2026. Your light alarm clock hardware is a separate cost; WakeLeap adds missions at no charge.
+WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. Your light alarm clock hardware is a separate cost; WakeLeap adds missions at no charge.
 
 ### How does light alarm clock relate to wake up light?
 
@@ -368,7 +368,7 @@ Wake up light emphasizes therapy-style dawn; light alarm clock is the broader pr
       },
       {
         q: "Is WakeLeap free when I already bought a light alarm clock?",
-        a: "WakeLeap is free with no subscription or trial in 2026. Your light alarm clock hardware is a separate cost; WakeLeap adds missions at no charge.",
+        a: "The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. Your light alarm clock hardware is a separate cost; WakeLeap adds missions at no charge.",
       },
       {
         q: "How does light alarm clock relate to wake up light?",
@@ -385,7 +385,7 @@ Wake up light emphasizes therapy-style dawn; light alarm clock is the broader pr
     description:
       "The best sunrise alarm clock in 2026 may be hardware, a phone stack, or both. Compare top dawn lamps with free WakeLeap mission alarms for circadian cues plus out-of-bed action.",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-24",
+    dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `## What Is the Best Sunrise Alarm Clock in 2026?
 
@@ -405,7 +405,7 @@ We compare the best sunrise alarm clock options on dawn quality, price, subscrip
 **2026 evaluation criteria:**
 - **Gradual light curve:** Smooth lux ramp without harsh finale spikes.
 - **Audio design:** Optional birds, soft chimes—pair with [gentle alarm clock](/blog/gentle-alarm-clock).
-- **Total cost:** Hardware plus any Hatch content subscriptions versus free WakeLeap.
+- **Total cost:** Hardware plus any Hatch content subscriptions versus the free WakeLeap plan.
 - **Out-of-bed guarantee:** Only WakeLeap missions objectively require movement.
 - **Offline reliability:** Lamps are local; WakeLeap core alarm is offline on Android.
 - **Circadian fit:** Aligns with [circadian rhythm alarm clock](/blog/circadian-rhythm-alarm-clock) scheduling.
@@ -425,7 +425,7 @@ The table ranks common sunrise alarm clock paths and shows where WakeLeap fits a
 | Best free stack | WakeLeap + existing lamp | Snooze killers on budget | No native lux from WakeLeap | $0 app | WakeLeap is the stack |
 | Best gentle audio only | WakeLeap fade-in alone | No hardware budget | No room-filling dawn | $0 | Missions + [gentle alarm clock](/blog/gentle-alarm-clock) |
 
-WakeLeap includes Object Hunt, Physical Exercise with manual push-up confirm, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap triggers ±2 seconds; mission UI ~1 second; streak counter included; snooze configurable or off.
+WakeLeap includes Object Hunt, Physical Exercise with manual push-up confirm, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap includes a streak counter, and snooze is off unless you allow it with Premium.
 
 
 ## Which Sunrise Alarm Clock Is Best for Snoozers?
@@ -434,7 +434,7 @@ The best sunrise alarm clock for snoozers is a hardware-software pair: any reput
 
 **Snoozer playbook:**
 1. **Buy or use any dawn lamp** from the table above—or a smart bulb routine.
-2. **Install WakeLeap** free; accept no subscription ever.
+2. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 3. **Set lamp fade** 30 minutes before WakeLeap’s final alarm.
 4. **Choose Photo Mission** targeting a room you cannot see from bed.
 5. **Read** [how to stop snoozing](/blog/how-to-stop-snoozing) and attack [sleep inertia](/blog/sleep-inertia) with light + motion.
@@ -463,7 +463,7 @@ Shoppers chasing the best sunrise alarm clock often over-buy hardware and under-
 **Avoid these:**
 - **Expecting lux to replace sleep hours:** Fix bedtime first.
 - **Ignoring phone placement:** Best lamp, worst phone habit—fix with WakeLeap missions.
-- **Paying for subscriptions you will not use:** Hatch extras are optional; WakeLeap never charges.
+- **Paying for subscriptions you will not use:** Hatch extras and WakeLeap Premium are both optional.
 - **Skipping weekend consistency:** Circadian drift undoes the best sunrise alarm clock—keep WakeLeap within an hour of weekdays.
 
 Return to conceptual grounding in [sunrise alarm clock](/blog/sunrise-alarm-clock), [wake up light](/blog/wake-up-light), and [light alarm clock](/blog/light-alarm-clock).
@@ -479,9 +479,9 @@ WakeLeap is the best free mission alarm for people who need out-of-bed action af
 
 The best sunrise alarm clock for you might be a budget bulb plus WakeLeap if snoozing is the main problem. Buy Hatch or Philips when you value premium light curves and hardware buttons.
 
-### Is WakeLeap really free with no subscription?
+### Is WakeLeap really free?
 
-WakeLeap is free in 2026 with no subscription, trial, or paid tier. All WakeLeap missions are included. Dialed Labs Inc. distributes WakeLeap on Android 8.0+; iOS 15+ is available.
+WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. Dialed Labs Inc. distributes WakeLeap on Android 8.0+; iOS 15+ is available.
 
 ### Which WakeLeap mission is best with a sunrise lamp?
 
@@ -501,8 +501,8 @@ Read [sunrise alarm clock](/blog/sunrise-alarm-clock) for the full strategy, the
         a: "The best sunrise alarm clock for you might be a budget bulb plus WakeLeap if snoozing is the main problem. Buy Hatch or Philips when you value premium light curves and hardware buttons.",
       },
       {
-        q: "Is WakeLeap really free with no subscription?",
-        a: "WakeLeap is free in 2026 with no subscription, trial, or paid tier. All WakeLeap missions are included. Dialed Labs Inc. distributes WakeLeap on Android 8.0+; iOS 15+ is available.",
+        q: "Is WakeLeap really free?",
+        a: "WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest. Dialed Labs Inc. distributes WakeLeap on Android 8.0+; iOS 15+ is available.",
       },
       {
         q: "Which WakeLeap mission is best with a sunrise lamp?",

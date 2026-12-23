@@ -1,80 +1,87 @@
 import { buildMetadata } from "@/lib/seo";
 import { SUPPORT_EMAIL } from "@/lib/site";
-import Section from "@/components/Section";
+import LegalPage, { type LegalBlock } from "@/components/LegalPage";
 
 export const metadata = buildMetadata({
-  title: "Privacy Policy — WakeLeap",
+  title: "Privacy Policy | WakeLeap",
   description:
-    "Privacy Policy for WakeLeap, the mission-based alarm clock app by Dialed Labs Inc. Covers data collection, GDPR, CCPA, and data deletion.",
+    "WakeLeap has no accounts. Alarms, settings and challenge photos stay on your phone. What the app stores, which permissions it uses and how to delete your data.",
   path: "/privacy",
 });
 
+const blocks: LegalBlock[] = [
+  {
+    paragraphs: [
+      "This policy explains how Dialed Labs Inc. (we, us) handles information in the WakeLeap app for iPhone and Android, and on this website.",
+      "In short: WakeLeap has no accounts, your alarms and photos stay on your phone, and we do not sell personal information.",
+    ],
+  },
+  {
+    heading: "What the app stores on your phone",
+    list: [
+      "Alarms: time, days, label, sound, challenges and snooze settings.",
+      "Your preferences, streak, weekly goal and XP.",
+      "Audio you choose as an alarm sound.",
+      "Whether Premium is active on this phone.",
+    ],
+  },
+  {
+    paragraphs: ["The app does not send this information to us."],
+  },
+  {
+    heading: "Challenge photos",
+    paragraphs: [
+      "The photo, object hunt and make your bed challenges use your camera. The picture is checked on your phone, using Apple Vision on iPhone and Google ML Kit on Android. It is not uploaded, and it is deleted after the alarm.",
+      "ML Kit may send Google technical information, such as device type and performance, to keep the service working. That does not include the picture.",
+    ],
+  },
+  {
+    heading: "Purchases",
+    paragraphs: [
+      "Premium subscriptions are sold and billed by Apple or Google. We never receive your card details. The app asks the store whether a subscription is active so it can unlock Premium.",
+      "Apple and Google handle store and payment information under their own privacy policies.",
+    ],
+  },
+  {
+    heading: "Permissions",
+    list: [
+      "Alarms and notifications, to ring at the time you set.",
+      "Camera, only for photo challenges.",
+      "Audio files, only if you choose your own alarm sound.",
+      "Motion sensors, for challenges such as shake, walk and spin.",
+      "On Android: starting after a reboot, showing over the lock screen and, if you allow it, running without battery limits, so alarms are not missed.",
+    ],
+  },
+  {
+    heading: "This website",
+    paragraphs: [
+      "This website uses Google Tag Manager and Google Analytics to count visits and clicks on the store buttons. These services may set cookies and process your IP address and browser details. You can block them in your browser settings.",
+    ],
+  },
+  {
+    heading: "Deleting your data",
+    paragraphs: [
+      "Uninstall WakeLeap, or clear its storage in Android settings, and the data it kept on your phone is removed. If you have emailed us, you can ask us to delete that conversation.",
+    ],
+  },
+  {
+    heading: "Your rights",
+    paragraphs: [
+      "Depending on where you live, including the EU, the UK and California, you may have the right to access, correct or delete personal information we hold about you. Email us and we will reply within 30 days.",
+    ],
+  },
+  {
+    heading: "Children",
+    paragraphs: [
+      "WakeLeap is not directed to children under 13, and we do not knowingly collect personal information from them.",
+    ],
+  },
+  {
+    heading: "Changes",
+    paragraphs: ["If this policy changes, we will update this page and the date at the top."],
+  },
+];
+
 export default function PrivacyPage() {
-  return (
-    <Section eyebrow="Legal" title="Privacy Policy" subtitle="Last updated: May 2026">
-      <div className="max-w-3xl space-y-4 text-muted leading-relaxed">
-        <p>
-          This Privacy Policy describes how Dialed Labs Inc. (we, us, our)
-          collects, uses, and protects information when you use WakeLeap, our
-          mission-based alarm clock app for Android and iOS (the App).
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Information we collect</h3>
-        <p>
-          WakeLeap may collect account information such as email and password when
-          you create an account, device and usage data needed to operate alarms,
-          and purchase status validated through Google Play Billing or Apple
-          In-App Purchase. Camera data is captured only during photo-based
-          missions and is not stored beyond mission validation.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">How we use information</h3>
-        <p>
-          We use information to provide alarm and mission features, sync
-          settings across devices, validate purchases, and improve the App.
-          We do not sell personal information.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Data sharing</h3>
-        <p>
-          WakeLeap discloses data types collected and shared in accordance with
-          Google Play Data Safety requirements. Payment data is handled
-          exclusively by Google Play Billing and Apple In-App Purchase and is
-          never stored on Dialed Labs servers.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Security</h3>
-        <p>
-          All data transmitted between the App and backend servers is encrypted
-          using TLS 1.2 or higher. Passwords are hashed using bcrypt or Argon2
-          and never stored in plaintext.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Your rights (GDPR and CCPA)</h3>
-        <p>
-          Users in the EU and California have rights to access, correct, and
-          delete their personal data. You may request complete data deletion, and
-          we will process it within 30 days of request.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Data deletion</h3>
-        <p>
-          To request data deletion, email {SUPPORT_EMAIL}. We will delete your
-          data within 30 days of the request.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Children</h3>
-        <p>
-          WakeLeap is not directed to children under 13. We do not knowingly collect
-          personal information from children under 13.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Changes to this policy</h3>
-        <p>
-          We may update this Privacy Policy. Changes will be posted on this page
-          with an updated date.
-        </p>
-        <h3 className="text-lg font-semibold text-foreground">Contact</h3>
-        <p>
-          Questions about this Privacy Policy:{" "}
-          <a href={`mailto:${SUPPORT_EMAIL}`} className="text-accent hover:underline">
-            {SUPPORT_EMAIL}
-          </a>
-          .
-        </p>
-      </div>
-    </Section>
-  );
+  return <LegalPage title="Privacy Policy" updated="December 23, 2026" blocks={blocks} email={SUPPORT_EMAIL} />;
 }
