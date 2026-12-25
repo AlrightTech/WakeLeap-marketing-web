@@ -12,8 +12,6 @@ export const gentleWakeAlarmsPosts: Post[] = [
 
 **Bottom line:** **Gentle Wake Up Alarm** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard gentle wake up alarm setup on the default Clock app.
 
-![Gentle Wake Up Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-gentle-wake-up-alarm.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **gentle wake up alarm** must include dismissal friction, not only alarm volume. WakeLeap addresses **gentle wake up alarm** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This pillar maps the full cluster, comparison tables, and when WakeLeap should be your primary **gentle wake up alarm** authority alarm. **Support guides in this gentle wake alarms cluster:**
@@ -123,8 +121,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
 
 **Bottom line:** **Sunrise Simulation Alarm Tips** is a focused tactic within the broader **gentle wake alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns sunrise simulation alarm tips from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Sunrise Simulation Alarm Tips — WakeLeap mission alarm context (image placeholder)](/images/placeholder-sunrise-simulation-alarm-tips.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **sunrise simulation alarm tips** must include dismissal friction, not only alarm volume. WakeLeap addresses **sunrise simulation alarm tips** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **sunrise simulation alarm tips** step by step. **Related in this cluster:** Pillar [gentle wake up alarm](/blog/gentle-wake-up-alarm); also [soft sound alarm morning](/blog/soft-sound-alarm-morning), [gradual volume alarm](/blog/gradual-volume-alarm), [peaceful morning alarm](/blog/peaceful-morning-alarm). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -226,8 +222,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
     content: `## What Is Soft Sound Alarm Morning?
 
 **Bottom line:** **Soft Sound Alarm Morning** is a focused tactic within the broader **gentle wake alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns soft sound alarm morning from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Soft Sound Alarm Morning — WakeLeap mission alarm context (image placeholder)](/images/placeholder-soft-sound-alarm-morning.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **soft sound alarm morning** must include dismissal friction, not only alarm volume. WakeLeap addresses **soft sound alarm morning** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
@@ -331,8 +325,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
 
 **Bottom line:** **Gradual Volume Alarm** is a focused tactic within the broader **gentle wake alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns gradual volume alarm from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Gradual Volume Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-gradual-volume-alarm.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **gradual volume alarm** must include dismissal friction, not only alarm volume. WakeLeap addresses **gradual volume alarm** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **gradual volume alarm** step by step. **Related in this cluster:** Pillar [gentle wake up alarm](/blog/gentle-wake-up-alarm); also [sunrise simulation alarm tips](/blog/sunrise-simulation-alarm-tips), [soft sound alarm morning](/blog/soft-sound-alarm-morning), [peaceful morning alarm](/blog/peaceful-morning-alarm). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -434,8 +426,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
     content: `## What Is Peaceful Morning Alarm?
 
 **Bottom line:** **Peaceful Morning Alarm** is a focused tactic within the broader **gentle wake alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns peaceful morning alarm from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Peaceful Morning Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-peaceful-morning-alarm.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **peaceful morning alarm** must include dismissal friction, not only alarm volume. WakeLeap addresses **peaceful morning alarm** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 

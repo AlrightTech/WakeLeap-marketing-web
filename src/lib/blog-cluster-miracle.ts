@@ -15,8 +15,6 @@ The Miracle Morning is a personal-development morning routine popularized by aut
 
 Hal Elrod's Miracle Morning concept is about owning the first hour with intentional habits. WakeLeap does not replace that philosophy; WakeLeap solves the step before it: getting out of bed reliably on Android 8.0+ and iOS 15+. When WakeLeap requires a Mission before silence, SAVERS can begin on a real clock, not on a delayed one.
 
-![Hal Elrod Miracle Morning SAVERS overview — image placeholder](/images/blog/the-miracle-morning-placeholder.png)
-
 **This cluster covers the Miracle Morning ecosystem:**
 - **[Miracle morning routine](/blog/miracle-morning-routine)** — how to sequence SAVERS after a mission-based wake-up
 - **[5am club routine](/blog/5am-club-routine)** — early rising, 20/20/20 blocks, and snooze-proof alarms
@@ -153,9 +151,6 @@ A miracle morning routine is a repeatable early-day sequence—often built from 
 
 For the full philosophy and cluster map, read [the Miracle Morning](/blog/the-miracle-morning). This article focuses on **how to schedule and stack** a miracle morning routine once WakeLeap gets you vertical.
 
-![Miracle morning routine timeline with SAVERS — image placeholder](/images/blog/miracle-morning-routine-placeholder.png)
-
-
 ## Why Does a Miracle Morning Routine Need a Mission Alarm First?
 
 A miracle morning routine needs a mission alarm first because every SAVERS step assumes you left bed on schedule. Without that gate, the miracle morning routine compresses into nine extra minutes of snooze. WakeLeap requires Make Your Bed, Object Hunt, Photo Mission, Physical Exercise, or Read a Bible Verse before the alarm stops—turning the miracle morning routine's minute zero into action.
@@ -281,9 +276,6 @@ A 5AM Club routine is an early-morning habit system—popularized in leadership 
 
 Sharma's book describes a **20/20/20** split (roughly 20 minutes move, 20 minutes reflect, 20 minutes grow). This article summarizes that structure in general terms without reproducing copyrighted text. For Hal Elrod's SAVERS overlap, see [the Miracle Morning](/blog/the-miracle-morning) and [miracle morning routine](/blog/miracle-morning-routine).
 
-![5am club routine 20-20-20 blocks diagram — image placeholder](/images/blog/5am-club-routine-placeholder.png)
-
-
 ## Why Do 5AM Club Routines Fail Before 5:01 AM?
 
 5AM Club routines fail before 5:01 AM because the phone alarm allows snooze while the brain is still in sleep inertia. A 5AM Club routine assumes you are standing at 5:00; standard alarms assume nothing. WakeLeap keeps ringing until you finish a Mission—Object Hunt, push-ups, Make Your Bed, Photo, or Bible Verse—so the 20/20/20 clock starts on time.
@@ -392,9 +384,6 @@ Yes. The free plan of WakeLeap includes math, shake, photo, phrase and daily ver
 A morning ritual is a small set of intentional actions—breath, gratitude, tea, prayer, stretching, or journaling—performed in the same order after waking. In 2026, a morning ritual differs from a full [miracle morning routine](/blog/miracle-morning-routine) because it can fit in 10 to 20 minutes. WakeLeap, a free mission alarm by Dialed Labs Inc., ensures the morning ritual begins when you are standing, not when you almost woke up.
 
 Morning rituals appear across wellness, faith, and productivity cultures, including frameworks like Hal Elrod's Miracle Morning ([the Miracle Morning](/blog/the-miracle-morning)) and early-hour club habits ([5am club routine](/blog/5am-club-routine)). WakeLeap does not define your ritual; WakeLeap guards the threshold.
-
-![Morning ritual sequence with WakeLeap mission — image placeholder](/images/blog/morning-ritual-placeholder.png)
-
 
 ## Why Do Morning Rituals Die in Bed?
 

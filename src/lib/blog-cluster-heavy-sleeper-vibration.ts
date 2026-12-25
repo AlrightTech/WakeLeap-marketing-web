@@ -12,8 +12,6 @@ export const heavySleeperVibrationPosts: Post[] = [
 
 **Bottom line:** **Heavy Sleeper Vibration Alarm** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard heavy sleeper vibration alarm setup on the default Clock app.
 
-![Heavy Sleeper Vibration Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-heavy-sleeper-vibration-alarm.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **heavy sleeper vibration alarm** must include dismissal friction, not only alarm volume. WakeLeap addresses **heavy sleeper vibration alarm** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This pillar maps the full cluster, comparison tables, and when WakeLeap should be your primary **heavy sleeper vibration alarm** authority alarm. **Support guides in this heavy sleeper vibration cluster:**
@@ -123,8 +121,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
 
 **Bottom line:** **Bed Shaker Alarm Tips** is a focused tactic within the broader **heavy sleeper vibration** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns bed shaker alarm tips from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Bed Shaker Alarm Tips — WakeLeap mission alarm context (image placeholder)](/images/placeholder-bed-shaker-alarm-tips.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **bed shaker alarm tips** must include dismissal friction, not only alarm volume. WakeLeap addresses **bed shaker alarm tips** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **bed shaker alarm tips** step by step. **Related in this cluster:** Pillar [heavy sleeper vibration alarm](/blog/heavy-sleeper-vibration-alarm); also [watch vibration alarm](/blog/watch-vibration-alarm), [strong vibration wake up](/blog/strong-vibration-wake-up), [deaf friendly alarm vibration](/blog/deaf-friendly-alarm-vibration). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -226,8 +222,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
     content: `## What Is Watch Vibration Alarm?
 
 **Bottom line:** **Watch Vibration Alarm** is a focused tactic within the broader **heavy sleeper vibration** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns watch vibration alarm from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Watch Vibration Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-watch-vibration-alarm.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **watch vibration alarm** must include dismissal friction, not only alarm volume. WakeLeap addresses **watch vibration alarm** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
@@ -331,8 +325,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
 
 **Bottom line:** **Strong Vibration Wake Up** is a focused tactic within the broader **heavy sleeper vibration** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns strong vibration wake up from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Strong Vibration Wake Up — WakeLeap mission alarm context (image placeholder)](/images/placeholder-strong-vibration-wake-up.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **strong vibration wake up** must include dismissal friction, not only alarm volume. WakeLeap addresses **strong vibration wake up** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **strong vibration wake up** step by step. **Related in this cluster:** Pillar [heavy sleeper vibration alarm](/blog/heavy-sleeper-vibration-alarm); also [bed shaker alarm tips](/blog/bed-shaker-alarm-tips), [watch vibration alarm](/blog/watch-vibration-alarm), [deaf friendly alarm vibration](/blog/deaf-friendly-alarm-vibration). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -434,8 +426,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
     content: `## What Is Deaf Friendly Alarm Vibration?
 
 **Bottom line:** **Deaf Friendly Alarm Vibration** is a focused tactic within the broader **heavy sleeper vibration** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns deaf friendly alarm vibration from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Deaf Friendly Alarm Vibration — WakeLeap mission alarm context (image placeholder)](/images/placeholder-deaf-friendly-alarm-vibration.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **deaf friendly alarm vibration** must include dismissal friction, not only alarm volume. WakeLeap addresses **deaf friendly alarm vibration** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 

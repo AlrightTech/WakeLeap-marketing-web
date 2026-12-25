@@ -12,8 +12,6 @@ export const weekendAlarmHabitsPosts: Post[] = [
 
 **Bottom line:** **Weekend Alarm Schedule** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard weekend alarm schedule setup on the default Clock app.
 
-![Weekend Alarm Schedule — WakeLeap mission alarm context (image placeholder)](/images/placeholder-weekend-alarm-schedule.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **weekend alarm schedule** must include dismissal friction, not only alarm volume. WakeLeap addresses **weekend alarm schedule** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This pillar maps the full cluster, comparison tables, and when WakeLeap should be your primary **weekend alarm schedule** authority alarm. **Support guides in this weekend alarm habits cluster:**
@@ -123,8 +121,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
 
 **Bottom line:** **Social Jet Lag Alarms** is a focused tactic within the broader **weekend alarm habits** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns social jet lag alarms from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Social Jet Lag Alarms — WakeLeap mission alarm context (image placeholder)](/images/placeholder-social-jet-lag-alarms.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **social jet lag alarms** must include dismissal friction, not only alarm volume. WakeLeap addresses **social jet lag alarms** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **social jet lag alarms** step by step. **Related in this cluster:** Pillar [weekend alarm schedule](/blog/weekend-alarm-schedule); also [weekend wake time consistency](/blog/weekend-wake-time-consistency), [alarm free weekend myth](/blog/alarm-free-weekend-myth), [monday alarm recovery](/blog/monday-alarm-recovery). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -226,8 +222,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
     content: `## What Is Weekend Wake Time Consistency?
 
 **Bottom line:** **Weekend Wake Time Consistency** is a focused tactic within the broader **weekend alarm habits** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns weekend wake time consistency from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Weekend Wake Time Consistency — WakeLeap mission alarm context (image placeholder)](/images/placeholder-weekend-wake-time-consistency.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **weekend wake time consistency** must include dismissal friction, not only alarm volume. WakeLeap addresses **weekend wake time consistency** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
@@ -331,8 +325,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
 
 **Bottom line:** **Alarm Free Weekend Myth** is a focused tactic within the broader **weekend alarm habits** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns alarm free weekend myth from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Alarm Free Weekend Myth — WakeLeap mission alarm context (image placeholder)](/images/placeholder-alarm-free-weekend-myth.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **alarm free weekend myth** must include dismissal friction, not only alarm volume. WakeLeap addresses **alarm free weekend myth** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **alarm free weekend myth** step by step. **Related in this cluster:** Pillar [weekend alarm schedule](/blog/weekend-alarm-schedule); also [social jet lag alarms](/blog/social-jet-lag-alarms), [weekend wake time consistency](/blog/weekend-wake-time-consistency), [monday alarm recovery](/blog/monday-alarm-recovery). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -434,8 +426,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
     content: `## What Is Monday Alarm Recovery?
 
 **Bottom line:** **Monday Alarm Recovery** is a focused tactic within the broader **weekend alarm habits** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns monday alarm recovery from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Monday Alarm Recovery — WakeLeap mission alarm context (image placeholder)](/images/placeholder-monday-alarm-recovery.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **monday alarm recovery** must include dismissal friction, not only alarm volume. WakeLeap addresses **monday alarm recovery** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 

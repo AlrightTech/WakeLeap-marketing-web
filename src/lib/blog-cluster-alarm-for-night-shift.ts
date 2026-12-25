@@ -12,8 +12,6 @@ export const nightShiftAlarmPosts: Post[] = [
 
 **Bottom line:** **Alarm For Night Shift** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard alarm for night shift setup on the default Clock app.
 
-![Alarm For Night Shift — WakeLeap mission alarm context (image placeholder)](/images/placeholder-alarm-for-night-shift.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **alarm for night shift** must include dismissal friction, not only alarm volume. WakeLeap addresses **alarm for night shift** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This pillar maps the full cluster, comparison tables, and when WakeLeap should be your primary **alarm for night shift** authority alarm. **Support guides in this alarm for night shift cluster:**
@@ -123,8 +121,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
 
 **Bottom line:** **Night Shift Wake Up Tips** is a focused tactic within the broader **alarm for night shift** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns night shift wake up tips from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Night Shift Wake Up Tips — WakeLeap mission alarm context (image placeholder)](/images/placeholder-night-shift-wake-up-tips.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **night shift wake up tips** must include dismissal friction, not only alarm volume. WakeLeap addresses **night shift wake up tips** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **night shift wake up tips** step by step. **Related in this cluster:** Pillar [alarm for night shift](/blog/alarm-for-night-shift); also [sleep schedule night shift alarm](/blog/sleep-schedule-night-shift-alarm), [alarm after night shift](/blog/alarm-after-night-shift), [rotating shift alarm plan](/blog/rotating-shift-alarm-plan). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -226,8 +222,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
     content: `## What Is Sleep Schedule Night Shift Alarm?
 
 **Bottom line:** **Sleep Schedule Night Shift Alarm** is a focused tactic within the broader **alarm for night shift** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns sleep schedule night shift alarm from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Sleep Schedule Night Shift Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-sleep-schedule-night-shift-alarm.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **sleep schedule night shift alarm** must include dismissal friction, not only alarm volume. WakeLeap addresses **sleep schedule night shift alarm** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
@@ -331,8 +325,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
 
 **Bottom line:** **Alarm After Night Shift** is a focused tactic within the broader **alarm for night shift** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns alarm after night shift from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Alarm After Night Shift — WakeLeap mission alarm context (image placeholder)](/images/placeholder-alarm-after-night-shift.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **alarm after night shift** must include dismissal friction, not only alarm volume. WakeLeap addresses **alarm after night shift** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **alarm after night shift** step by step. **Related in this cluster:** Pillar [alarm for night shift](/blog/alarm-for-night-shift); also [night shift wake up tips](/blog/night-shift-wake-up-tips), [sleep schedule night shift alarm](/blog/sleep-schedule-night-shift-alarm), [rotating shift alarm plan](/blog/rotating-shift-alarm-plan). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -434,8 +426,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
     content: `## What Is Rotating Shift Alarm Plan?
 
 **Bottom line:** **Rotating Shift Alarm Plan** is a focused tactic within the broader **alarm for night shift** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns rotating shift alarm plan from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Rotating Shift Alarm Plan — WakeLeap mission alarm context (image placeholder)](/images/placeholder-rotating-shift-alarm-plan.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **rotating shift alarm plan** must include dismissal friction, not only alarm volume. WakeLeap addresses **rotating shift alarm plan** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 

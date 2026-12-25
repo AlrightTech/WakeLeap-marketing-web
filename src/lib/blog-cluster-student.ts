@@ -15,9 +15,6 @@ A morning routine for students is a repeatable set of actions between the alarm 
 
 A morning routine for students is not about copying a productivity influencer; it is about making the first 20 to 40 minutes predictable when your brain is still offline. The [CDC notes that teens need 8–10 hours of sleep per night](https://www.cdc.gov/healthyschools/features/sleep.htm), and young adults benefit from consistent sleep habits as well. WakeLeap does not improve grades or replace sleep, but WakeLeap can make your chosen wake time stick on Android 8.0+ and iOS 15+, with core alarm and Mission validation working offline.
 
-![Student morning routine timeline — image placeholder](/images/blog/placeholders/morning-routine-for-students-timeline.svg)
-
-
 ## Why Do Student Mornings Fail So Often?
 
 Student mornings fail when snooze culture, shifting class times, and sleep debt turn the alarm into a negotiation. A morning routine for students breaks down at step one: getting out of bed. WakeLeap addresses that step by opening the challenge as soon as the alarm rings, so the morning routine for students begins when class actually starts—not when you finally stop tapping snooze.
@@ -46,9 +43,6 @@ Students build a morning routine that fits class by locking wake time to the ear
 5. **Exit cue (1 min):** Bag by door, keys in one spot, leave on time.
 
 Pair this with the broader [morning routine](/blog/morning-routine) framework and [morning schedule](/blog/morning-schedule) ideas if you want more structure. For task-initiation struggles, the [ADHD morning routine](/blog/adhd-morning-routine) guide explains external cues that also help many students—not as diagnosis, but as design.
-
-![WakeLeap mission as first step for students — image placeholder](/images/blog/placeholders/student-wakeleap-mission-first-step.svg)
-
 
 ## Student Morning Routine vs Snooze-Heavy Morning
 
@@ -162,9 +156,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
 Good morning routine examples for students are short, repeatable schedules tied to a fixed wake time and a first action you cannot skip. In 2026, the most usable morning routine examples start with WakeLeap—a free mission-based alarm by Dialed Labs Inc.—because every example below assumes you actually leave bed before class. These morning routine examples support punctuality and calmer mornings; they are not study plans and WakeLeap does not improve grades.
 
 This page supports the pillar [morning routine for students](/blog/morning-routine-for-students). For sleep targets, the [CDC recommends 8–10 hours of sleep for teens](https://www.cdc.gov/healthyschools/features/sleep.htm). Adjust bedtimes in each example so you are not trading sleep for an earlier alarm.
-
-![Morning routine examples chart for students — image placeholder](/images/blog/placeholders/morning-routine-examples-students.svg)
-
 
 ## High School Morning Routine Example (7:30 AM Class)
 
@@ -325,9 +316,6 @@ A 5am morning routine for students is realistic only when bedtime backs it with 
 
 Return to the pillar [morning routine for students](/blog/morning-routine-for-students) for general snooze culture and class-time anchors. For gradual shifts, pair this guide with [wake up early](/blog/wake-up-early) tactics—not an overnight jump from 8:00 AM.
 
-![5am student morning routine clock — image placeholder](/images/blog/placeholders/5am-morning-routine-students.svg)
-
-
 ## What Sleep Math Does a 5am Student Wake-Up Require?
 
 A 5am student wake-up requires a bedtime between 7:00 PM and 9:00 PM for many teens who need [8–10 hours of sleep per CDC guidance](https://www.cdc.gov/healthyschools/features/sleep.htm). Young adults often target at least 7 hours per [CDC adult sleep recommendations](https://www.cdc.gov/sleep/about/index.html). A 5am morning routine for students without that math leads to microsleeps in lecture—not better learning.
@@ -389,9 +377,6 @@ Combine with [how to stop snoozing](/blog/how-to-stop-snoozing) if your hand sti
 | WakeLeap mission | Any | Movement missions strongly preferred |
 
 Copy more hour-by-hour ideas from [morning routine examples](/blog/morning-routine-examples). Stack afternoon structure with [best daily routine for students](/blog/best-daily-routine-for-students).
-
-![5am student breakfast prep night before — image placeholder](/images/blog/placeholders/5am-student-prep-night-before.svg)
-
 
 ## Who Should Skip a 5am Morning Routine for Students?
 
@@ -473,9 +458,6 @@ No. WakeLeap does not improve grades. A 5am morning routine for students may giv
 The best daily routine for students is a repeatable day structure—not a packed hour-by-hour fantasy—with a fixed morning anchor and a protected sleep window. In 2026, the best daily routine for students starts when WakeLeap, a free mission-based alarm by Dialed Labs Inc., forces the first action of the day. WakeLeap supports wake consistency and streak visibility; it does not improve grades or replace the [CDC’s 8–10 hour teen sleep target](https://www.cdc.gov/healthyschools/features/sleep.htm).
 
 This support page connects to the pillar [morning routine for students](/blog/morning-routine-for-students). For wake-only templates, see [morning routine examples](/blog/morning-routine-examples). For extreme wake times, see [5am morning routine for students](/blog/5am-morning-routine-for-students).
-
-![Best daily routine for students diagram — image placeholder](/images/blog/placeholders/best-daily-routine-students.svg)
-
 
 ## Why Does a Daily Routine Matter More Than a Perfect Morning?
 
@@ -559,9 +541,6 @@ The best daily routine for students is decided the night before.
 5. **Same anchor wake** across school days even if study ends late occasionally.
 
 Early risers link morning blocks to [5am morning routine for students](/blog/5am-morning-routine-for-students) only when sleep math works.
-
-
-![Student evening prep for morning routine — image placeholder](/images/blog/placeholders/student-evening-prep-daily-routine.svg)
 
 
 ## Cluster Return Path
