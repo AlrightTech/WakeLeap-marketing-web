@@ -1,0 +1,103 @@
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deploy at a time; a newer push waits for the running one.
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  SITE: wakeleap
+  SITE_PORT: 4005
+  SITE_URL: https://wakeleap.com
+  DEPLOY_USER: deploy-wakeleap
+
+jobs:
+  build:
+    name: Check and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      # Also type-checks. CMS posts are not needed here: the server loads them.
+      - run: npx next build
+
+      - name: Pack the release
+        run: |
+          cp -r public .next/standalone/public
+          cp -r .next/static .next/standalone/.next/static
+          cp -r deploy .next/standalone/deploy
+          test -f .next/standalone/server.js
+          tar -czf release.tar.gz -C .next/standalone .
+          ls -lh release.tar.gz
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: release
+          path: release.tar.gz
+          retention-days: 7
+
+  deploy:
+    name: Deploy to the VPS
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: release
+
+      - name: Set up SSH
+        env:
+          SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          # This repository is public, so the server's address and its public SSH host key
+          # (pinned so the upload can't go to another machine) are secrets too.
+          DEPLOY_HOST: ${{ secrets.VPS_HOST }}
+          DEPLOY_HOST_KEY: ${{ secrets.VPS_HOST_KEY }}
+        run: |
+          if [ -z "$SSH_KEY" ] || [ -z "$DEPLOY_HOST" ] || [ -z "$DEPLOY_HOST_KEY" ]; then
+            echo "::error::Add the repository secrets VPS_SSH_KEY, VPS_HOST and VPS_HOST_KEY (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          echo "$DEPLOY_HOST $DEPLOY_HOST_KEY" > ~/.ssh/known_hosts
+          printf 'Host vps\n  HostName %s\n  User %s\n  IdentityFile ~/.ssh/deploy_key\n  IdentitiesOnly yes\n  StrictHostKeyChecking yes\n' \
+            "$DEPLOY_HOST" "$DEPLOY_USER" > ~/.ssh/config
+
+      - name: Check free disk space on the server
+        run: |
+          free_mb=$(ssh vps df -Pm /var/www | awk 'NR==2 {print $4}')
+          echo "$free_mb MB free"
+          if [ "$free_mb" -lt 1500 ]; then
+            echo "::error::Only $free_mb MB free on the server. Clear old releases first."
+            exit 1
+          fi
+
+      - name: Upload, test and switch
+        run: |
+          release="$(date -u +%Y%m%d-%H%M%S)-${GITHUB_SHA::7}"
+          dir="/var/www/deploys/$SITE/releases/$release"
+          ssh vps "mkdir -p '$dir' && tar -xzf - -C '$dir'" < release.tar.gz
+          ssh vps "bash '$dir/deploy/activate.sh' '$SITE' '$SITE_PORT' '$release'"
+
+      - name: Check the public site
+        run: curl -fsS -o /dev/null -w '%{http_code}\n' --retry 3 "$SITE_URL/"
