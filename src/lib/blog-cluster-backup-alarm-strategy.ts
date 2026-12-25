@@ -12,8 +12,6 @@ export const backupAlarmStrategyPosts: Post[] = [
 
 **Bottom line:** **Backup Alarm Clock Strategy** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard backup alarm clock strategy setup on the default Clock app.
 
-![Backup Alarm Clock Strategy — WakeLeap mission alarm context (image placeholder)](/images/placeholder-backup-alarm-clock-strategy.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **backup alarm clock strategy** must include dismissal friction, not only alarm volume. WakeLeap addresses **backup alarm clock strategy** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This pillar maps the full cluster, comparison tables, and when WakeLeap should be your primary **backup alarm clock strategy** authority alarm. **Support guides in this backup alarm strategy cluster:**
@@ -123,8 +121,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
 
 **Bottom line:** **Failsafe Morning Alarms** is a focused tactic within the broader **backup alarm strategy** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns failsafe morning alarms from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Failsafe Morning Alarms — WakeLeap mission alarm context (image placeholder)](/images/placeholder-failsafe-morning-alarms.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **failsafe morning alarms** must include dismissal friction, not only alarm volume. WakeLeap addresses **failsafe morning alarms** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **failsafe morning alarms** step by step. **Related in this cluster:** Pillar [backup alarm clock strategy](/blog/backup-alarm-clock-strategy); also [phone and clock dual alarm](/blog/phone-and-clock-dual-alarm), [alarm redundancy tips](/blog/alarm-redundancy-tips), [never miss alarm setup](/blog/never-miss-alarm-setup). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [gentle wake alarms](/blog/gentle-wake-up-alarm).
@@ -226,8 +222,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
     content: `## What Is Phone And Clock Dual Alarm?
 
 **Bottom line:** **Phone And Clock Dual Alarm** is a focused tactic within the broader **backup alarm strategy** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns phone and clock dual alarm from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Phone And Clock Dual Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-phone-and-clock-dual-alarm.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **phone and clock dual alarm** must include dismissal friction, not only alarm volume. WakeLeap addresses **phone and clock dual alarm** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
@@ -331,8 +325,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
 
 **Bottom line:** **Alarm Redundancy Tips** is a focused tactic within the broader **backup alarm strategy** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns alarm redundancy tips from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Alarm Redundancy Tips — WakeLeap mission alarm context (image placeholder)](/images/placeholder-alarm-redundancy-tips.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **alarm redundancy tips** must include dismissal friction, not only alarm volume. WakeLeap addresses **alarm redundancy tips** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **alarm redundancy tips** step by step. **Related in this cluster:** Pillar [backup alarm clock strategy](/blog/backup-alarm-clock-strategy); also [failsafe morning alarms](/blog/failsafe-morning-alarms), [phone and clock dual alarm](/blog/phone-and-clock-dual-alarm), [never miss alarm setup](/blog/never-miss-alarm-setup). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [gentle wake alarms](/blog/gentle-wake-up-alarm).
@@ -434,8 +426,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
     content: `## What Is Never Miss Alarm Setup?
 
 **Bottom line:** **Never Miss Alarm Setup** is a focused tactic within the broader **backup alarm strategy** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns never miss alarm setup from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Never Miss Alarm Setup — WakeLeap mission alarm context (image placeholder)](/images/placeholder-never-miss-alarm-setup.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **never miss alarm setup** must include dismissal friction, not only alarm volume. WakeLeap addresses **never miss alarm setup** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 

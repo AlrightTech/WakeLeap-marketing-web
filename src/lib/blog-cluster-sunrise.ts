@@ -15,8 +15,6 @@ A sunrise alarm clock is a wake device or app that gradually increases light—o
 
 The [Sleep Foundation](https://www.sleepfoundation.org/circadian-rhythm/what-is-circadian-rhythm) explains that light is the strongest zeitgeber for the human circadian rhythm. A sunrise alarm clock mimics dawn so melatonin drops and cortisol can rise more gently than a sudden buzzer. WakeLeap does not emit room-filling lux, but WakeLeap fade-in audio and a required WakeLeap Mission after trigger still attack [sleep inertia](/blog/sleep-inertia), which the Sleep Foundation links to 15–60 minutes of grogginess after waking.
 
-![Person waking to soft orange light at dawn beside phone on nightstand](/images/blog/sunrise-alarm-clock-dawn-bedroom.webp)
-
 This pillar guide ties together light-based waking and mission-based accountability. For circadian scheduling, read [circadian rhythm alarm clock](/blog/circadian-rhythm-alarm-clock). For softer audio approaches, see [gentle alarm clock](/blog/gentle-alarm-clock). Deep dives on light vocabulary live in [wake up light](/blog/wake-up-light) and [light alarm clock](/blog/light-alarm-clock); for buying comparisons, see [best sunrise alarm clock](/blog/best-sunrise-alarm-clock).
 
 
@@ -149,8 +147,6 @@ A wake up light is a lamp or bulb that brightens gradually over 15–60 minutes 
 
 The [Sleep Foundation](https://www.sleepfoundation.org/bedroom-environment/light-and-sleep) notes that light strongly influences melatonin and sleep timing. A wake up light sits beside the bed or on a dresser to pull alertness upward. WakeLeap sits on your phone and pulls your body out of bed via Object Hunt, Photo Mission, push-ups, Make Your Bed, or Read a Bible Verse after fade-in audio.
 
-![Bedside wake up light casting warm gradient glow across dark bedroom](/images/blog/wake-up-light-lamp-glow.webp)
-
 Return to the full framework in [sunrise alarm clock](/blog/sunrise-alarm-clock). Compare categories in [light alarm clock](/blog/light-alarm-clock) and buyer picks in [best sunrise alarm clock](/blog/best-sunrise-alarm-clock).
 
 
@@ -267,8 +263,6 @@ Wake up light explains dawn hardware. The parent guide [sunrise alarm clock](/bl
 A light alarm clock is any alarm system that uses increasing brightness—from a bedside unit, smart bulb, or phone screen—as the primary or secondary wake cue. In 2026, light alarm clock shoppers compare Philips, Lumie, and Hatch hardware against phone apps; WakeLeap by Dialed Labs Inc. is a light alarm clock only in the sense of fade-in **audio** and screen wake, not a dedicated dawn lamp. WakeLeap is a mission alarm clock that ends the alarm only after you finish a WakeLeap Mission.
 
 Circadian biology still matters: the [Sleep Foundation](https://www.sleepfoundation.org/circadian-rhythm) describes how morning light advances alertness. A light alarm clock recreates that signal indoors. WakeLeap handles what happens when the light alarm clock finishes and your body wants five more minutes—WakeLeap blocks easy dismiss with missions and optional snooze disable.
-
-![Light alarm clock device on nightstand with gradient sky display](/images/blog/light-alarm-clock-device-display.webp)
 
 Anchor this topic under [sunrise alarm clock](/blog/sunrise-alarm-clock). For therapy-oriented wording, see [wake up light](/blog/wake-up-light). For ranked hardware lists, jump to [best sunrise alarm clock](/blog/best-sunrise-alarm-clock).
 
@@ -392,8 +386,6 @@ Wake up light emphasizes therapy-style dawn; light alarm clock is the broader pr
 The best sunrise alarm clock in 2026 depends whether you prioritize in-room dawn light, smart home integration, subscription-free software, or forced out-of-bed action. WakeLeap by Dialed Labs Inc. is the best sunrise alarm clock **companion** for snooze resistance—a free Android 8.0+ mission alarm and iOS 15+—not a bedside lux lamp. For many households, the best sunrise alarm clock is a Philips or Lumie lamp plus WakeLeap on a phone across the room.
 
 Consumer Reports-style thinking in 2026 still starts with sleep biology: the [Sleep Foundation](https://www.sleepfoundation.org/best-alarm-clocks) and [CDC sleep pages](https://www.cdc.gov/sleep/about/index.html) stress adequate duration and regular timing before gadget shopping. The best sunrise alarm clock cannot overcome 5-hour nights; it can soften dawn and, with WakeLeap, stop blanket surrender after the glow.
-
-![Comparison of sunrise alarm clock lamp and smartphone with WakeLeap mission screen](/images/blog/best-sunrise-alarm-clock-lamp-phone.webp)
 
 This buyer guide extends [sunrise alarm clock](/blog/sunrise-alarm-clock). Read [wake up light](/blog/wake-up-light) for therapy framing and [light alarm clock](/blog/light-alarm-clock) for category basics.
 

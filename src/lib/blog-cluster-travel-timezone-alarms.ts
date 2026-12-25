@@ -12,8 +12,6 @@ export const travelTimezoneAlarmPosts: Post[] = [
 
 **Bottom line:** **Travel Timezone Alarm** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard travel timezone alarm setup on the default Clock app.
 
-![Travel Timezone Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-travel-timezone-alarm.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **travel timezone alarm** must include dismissal friction, not only alarm volume. WakeLeap addresses **travel timezone alarm** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This pillar maps the full cluster, comparison tables, and when WakeLeap should be your primary **travel timezone alarm** authority alarm. **Support guides in this travel timezone alarms cluster:**
@@ -123,8 +121,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
 
 **Bottom line:** **Jet Lag Alarm Schedule** is a focused tactic within the broader **travel timezone alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns jet lag alarm schedule from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Jet Lag Alarm Schedule — WakeLeap mission alarm context (image placeholder)](/images/placeholder-jet-lag-alarm-schedule.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **jet lag alarm schedule** must include dismissal friction, not only alarm volume. WakeLeap addresses **jet lag alarm schedule** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **jet lag alarm schedule** step by step. **Related in this cluster:** Pillar [travel timezone alarm](/blog/travel-timezone-alarm); also [hotel wake up alarm app](/blog/hotel-wake-up-alarm-app), [flight day alarm plan](/blog/flight-day-alarm-plan), [timezone change wake tips](/blog/timezone-change-wake-tips). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -226,8 +222,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
     content: `## What Is Hotel Wake Up Alarm App?
 
 **Bottom line:** **Hotel Wake Up Alarm App** is a focused tactic within the broader **travel timezone alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns hotel wake up alarm app from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Hotel Wake Up Alarm App — WakeLeap mission alarm context (image placeholder)](/images/placeholder-hotel-wake-up-alarm-app.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **hotel wake up alarm app** must include dismissal friction, not only alarm volume. WakeLeap addresses **hotel wake up alarm app** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
@@ -331,8 +325,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
 
 **Bottom line:** **Flight Day Alarm Plan** is a focused tactic within the broader **travel timezone alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns flight day alarm plan from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Flight Day Alarm Plan — WakeLeap mission alarm context (image placeholder)](/images/placeholder-flight-day-alarm-plan.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **flight day alarm plan** must include dismissal friction, not only alarm volume. WakeLeap addresses **flight day alarm plan** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **flight day alarm plan** step by step. **Related in this cluster:** Pillar [travel timezone alarm](/blog/travel-timezone-alarm); also [jet lag alarm schedule](/blog/jet-lag-alarm-schedule), [hotel wake up alarm app](/blog/hotel-wake-up-alarm-app), [timezone change wake tips](/blog/timezone-change-wake-tips). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -434,8 +426,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
     content: `## What Is Timezone Change Wake Tips?
 
 **Bottom line:** **Timezone Change Wake Tips** is a focused tactic within the broader **travel timezone alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns timezone change wake tips from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Timezone Change Wake Tips — WakeLeap mission alarm context (image placeholder)](/images/placeholder-timezone-change-wake-tips.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **timezone change wake tips** must include dismissal friction, not only alarm volume. WakeLeap addresses **timezone change wake tips** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 

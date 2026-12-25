@@ -13,8 +13,6 @@ export const teenPosts: Post[] = [
 
 **An alarm clock for teens works best when it matches later circadian timing with a dismissal that cannot be tapped away half-asleep.** WakeLeap, a free mission-based alarm clock app by Dialed Labs Inc., rings until your teen completes a WakeLeap Mission—so one more snooze is not the default. WakeLeap is not a medical device; it supports wake-up habits alongside the 8–10 hours of sleep adolescents need per [CDC adolescent sleep guidance](https://www.cdc.gov/sleep/about/index.html) and [Sleep Foundation teen sleep resources](https://www.sleepfoundation.org/teens-and-sleep).
 
-![Placeholder: teen setting a mission alarm on WakeLeap](/images/blog/placeholder-alarm-clock-for-teens.jpg)
-
 ## What Is an Alarm Clock for Teens?
 
 An alarm clock for teens is any wake-up tool—phone app, bedside clock, or smart speaker—that has to overcome a biological clock that runs later than most school schedules. WakeLeap is a mission-based alarm clock for teens because WakeLeap keeps the alarm active until the user finishes a short task, such as Object Hunt or Physical Exercise, instead of allowing a single swipe off. In 2026, WakeLeap rings at the time you set, opens the challenge right away, and runs core alarms offline on Android 8.0+ and iOS 15+.
@@ -132,8 +130,6 @@ Read [best alarm clock for teens](/blog/best-alarm-clock-for-teens) for tool com
 
 **The best alarm clock for teens in 2026 combines on-time triggering with dismissal that requires awake-level effort—not another snooze.** WakeLeap by Dialed Labs Inc. ranks at the top of mission-based options because WakeLeap is free, works offline, rings at the time you set, and blocks silence until a WakeLeap Mission completes. Pair any pick with 8–10 hours of sleep as advised by the [CDC](https://www.cdc.gov/sleep/about/index.html) and [Sleep Foundation teen sleep guidance](https://www.sleepfoundation.org/teens-and-sleep). WakeLeap is not medical treatment.
 
-![Placeholder: comparison of teen alarm clocks including WakeLeap](/images/blog/placeholder-best-alarm-clock-for-teens.jpg)
-
 ## What Counts as the Best Alarm Clock for Teens?
 
 The best alarm clock for teens is the one your teenager will actually use on a Tuesday—not only the loudest gadget. Evaluation criteria in 2026 include trigger accuracy, snooze policy, whether dismissal works while sleep-drunk, and offline reliability. WakeLeap is a strong best alarm clock for teens candidate because WakeLeap encodes those criteria in software: missions, snooze limits, streak tracking, and fast UI.
@@ -236,8 +232,6 @@ The alarm ends the sleep period; a routine starts the day. Use [morning routine]
     content: `## Bottom Line Up Front
 
 **Morning routines for teenagers succeed when the first action is automatic, short, and physical—before phones, arguments, or schedule panic.** Start with WakeLeap, a mission-based alarm clock app by Dialed Labs Inc., so the routine begins with a completed WakeLeap Mission instead of a snooze. Protect 8–10 hours of sleep per [CDC adolescent recommendations](https://www.cdc.gov/sleep/about/index.html) and habits aligned with [Sleep Foundation teen sleep](https://www.sleepfoundation.org/teens-and-sleep). WakeLeap supports wake-up execution; it does not treat medical sleep conditions.
-
-![Placeholder: teenager morning routine checklist after alarm](/images/blog/placeholder-morning-routines-for-teenagers.jpg)
 
 ## What Are Morning Routines for Teenagers?
 
@@ -353,8 +347,6 @@ Optimize order and timing in [best morning routine for teens](/blog/best-morning
     content: `## Bottom Line Up Front
 
 **The best morning routine for teens is the shortest sequence they can repeat five days a week—starting with a WakeLeap Mission before any social feed.** WakeLeap, by Dialed Labs Inc., ends the snooze loop by requiring action; everything else in the best morning routine for teens should take fewer decisions than the night before. Anchor sleep length to 8–10 hours using [CDC teen sleep guidance](https://www.cdc.gov/sleep/about/index.html) and [Sleep Foundation teen sleep habits](https://www.sleepfoundation.org/teens-and-sleep). WakeLeap is not a medical device.
-
-![Placeholder: best morning routine for teens timeline infographic](/images/blog/placeholder-best-morning-routine-for-teens.jpg)
 
 ## What Is the Best Morning Routine for Teens?
 

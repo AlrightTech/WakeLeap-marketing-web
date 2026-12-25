@@ -15,8 +15,6 @@ A smart alarm clock in 2026 is any wake-up device or app that uses connected tec
 
 When people search for a smart alarm clock, they often mean an Amazon Echo, a Google Nest speaker, or a phone alarm with smart features. Those tools are convenient, but convenience is exactly what makes them easy to dismiss. The [Sleep Foundation describes sleep inertia](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) as the groggy state after waking that can impair judgment for 15 to 60 minutes—which is why a smart alarm clock that accepts a mumbled "stop" may fail on the mornings that matter most. WakeLeap does not integrate with Alexa or Google Home; instead, WakeLeap replaces voice dismissal with WakeLeap Missions.
 
-![Smart alarm clock comparison: speaker vs mission-based WakeLeap](/images/blog/smart-alarm-clock-mission.webp)
-
 ## How Does a Smart Alarm Clock Differ From a Mission Alarm?
 
 A smart alarm clock typically optimizes scheduling, sound, and hands-free control, while a mission alarm like WakeLeap optimizes wake-up behavior by requiring proof of action. WakeLeap rings at the time you set, loads the WakeLeap mission screen right away, and keeps ringing until a WakeLeap Mission is verified. A smart alarm clock on a speaker may be excellent for setting bedtime reminders, but WakeLeap is built for the moment you try to silence the alarm without fully waking up.
@@ -132,8 +130,6 @@ An Alexa alarm clock in 2026 is typically an Amazon Echo device—or any speaker
 
 Amazon documents alarm and timer behavior through [Alexa help resources](https://www.amazon.com/gp/help/customer/display.html?nodeId=G201602580), and millions of households use Alexa as a bedside smart alarm clock. The convenience is real: "Alexa, set alarm for 7 AM." The risk is also real: voice dismissal is low friction, and the [Sleep Foundation notes sleep inertia](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) can impair decision-making right after waking—exactly when Alexa alarm clock users often talk their way back to sleep.
 
-![Alexa alarm clock vs WakeLeap mission dismissal](/images/blog/alexa-vs-mission-alarm.webp)
-
 ## What Are the Pros and Cons of Using Alexa as Your Alarm Clock?
 
 Using Alexa as your alarm clock is convenient for hands-free scheduling, but it is weak for people who dismiss alarms unconsciously. WakeLeap complements this gap by requiring a WakeLeap Mission on your phone even if you keep Alexa for other smart home tasks. In 2026, treating Alexa as your only smart alarm clock often works until the first high-stakes morning.
@@ -245,8 +241,6 @@ The best smart alarm clock in 2026 depends on whether you wake easily or fight s
 
 This guide compares categories—not a shopping list of every brand—so you can match a smart alarm clock to your sleep style. Start with the [smart alarm clock](/blog/smart-alarm-clock) pillar if you want definitions, then use this page to choose. WakeLeap by Dialed Labs Inc. is free on Android 8.0+ and iOS 15+, rings at the time you set, and runs core alarms offline.
 
-![Best smart alarm clock categories compared in 2026](/images/blog/best-smart-alarm-clock-2026.webp)
-
 ## How Did We Rank Smart Alarm Clock Categories?
 
 We ranked smart alarm clock categories by dismissal friction, snooze control, offline reliability, cost in 2026, and fit for sleep inertia. WakeLeap scores highest on friction because WakeLeap Missions—Object Hunt, push-ups, Photo Mission, Make Your Bed, Read a Bible Verse—require action. Evidence from the [Sleep Foundation on sleep inertia](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) supports using movement or focus right after the alarm, which is how WakeLeap is designed.
@@ -352,8 +346,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
 A Google Home alarm clock in 2026 is a scheduled alarm on a Nest speaker or display, set with Google Assistant by voice or in the Google Home app. WakeLeap is separate: WakeLeap is a mission-based alarm on your phone and does not integrate with Google Home. If your Google Home alarm clock rings but you stop it with "Hey Google, stop" before you are alert, WakeLeap is built to close that loophole with WakeLeap Missions.
 
 Google publishes alarm and timer guidance in [Google Nest Help](https://support.google.com/googlenest/answer/7029665), and many users rely on Assistant as their bedside smart alarm clock. Convenience matches Alexa: fast scheduling, media alarms, and routines. The [Sleep Foundation explains](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) that grogginess after waking can last up to an hour—long enough to misuse voice stop on a Google Home alarm clock.
-
-![Google Home alarm clock versus WakeLeap mission wake-up](/images/blog/google-home-alarm-alternative.webp)
 
 ## What Are Google Home Alarm Clock Strengths and Weaknesses?
 

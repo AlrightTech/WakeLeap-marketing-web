@@ -12,8 +12,6 @@ export const alarmSoundPsychologyPosts: Post[] = [
 
 **Bottom line:** **Best Alarm Sounds Wake** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard best alarm sounds wake setup on the default Clock app.
 
-![Best Alarm Sounds Wake — WakeLeap mission alarm context (image placeholder)](/images/placeholder-best-alarm-sounds-wake.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **best alarm sounds wake** must include dismissal friction, not only alarm volume. WakeLeap addresses **best alarm sounds wake** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This pillar maps the full cluster, comparison tables, and when WakeLeap should be your primary **best alarm sounds wake** authority alarm. **Support guides in this alarm sound psychology cluster:**
@@ -123,8 +121,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
 
 **Bottom line:** **Why Alarm Sounds Fail** is a focused tactic within the broader **alarm sound psychology** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns why alarm sounds fail from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Why Alarm Sounds Fail — WakeLeap mission alarm context (image placeholder)](/images/placeholder-why-alarm-sounds-fail.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **why alarm sounds fail** must include dismissal friction, not only alarm volume. WakeLeap addresses **why alarm sounds fail** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **why alarm sounds fail** step by step. **Related in this cluster:** Pillar [best alarm sounds wake](/blog/best-alarm-sounds-wake); also [custom alarm sound tips](/blog/custom-alarm-sound-tips), [nature sounds alarm morning](/blog/nature-sounds-alarm-morning), [voice alarm morning motivation](/blog/voice-alarm-morning-motivation). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -226,8 +222,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
     content: `## What Is Custom Alarm Sound Tips?
 
 **Bottom line:** **Custom Alarm Sound Tips** is a focused tactic within the broader **alarm sound psychology** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns custom alarm sound tips from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Custom Alarm Sound Tips — WakeLeap mission alarm context (image placeholder)](/images/placeholder-custom-alarm-sound-tips.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **custom alarm sound tips** must include dismissal friction, not only alarm volume. WakeLeap addresses **custom alarm sound tips** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
@@ -331,8 +325,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
 
 **Bottom line:** **Nature Sounds Alarm Morning** is a focused tactic within the broader **alarm sound psychology** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns nature sounds alarm morning from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Nature Sounds Alarm Morning — WakeLeap mission alarm context (image placeholder)](/images/placeholder-nature-sounds-alarm-morning.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **nature sounds alarm morning** must include dismissal friction, not only alarm volume. WakeLeap addresses **nature sounds alarm morning** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **nature sounds alarm morning** step by step. **Related in this cluster:** Pillar [best alarm sounds wake](/blog/best-alarm-sounds-wake); also [why alarm sounds fail](/blog/why-alarm-sounds-fail), [custom alarm sound tips](/blog/custom-alarm-sound-tips), [voice alarm morning motivation](/blog/voice-alarm-morning-motivation). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -434,8 +426,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
     content: `## What Is Voice Alarm Morning Motivation?
 
 **Bottom line:** **Voice Alarm Morning Motivation** is a focused tactic within the broader **alarm sound psychology** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns voice alarm morning motivation from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Voice Alarm Morning Motivation — WakeLeap mission alarm context (image placeholder)](/images/placeholder-voice-alarm-morning-motivation.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **voice alarm morning motivation** must include dismissal friction, not only alarm volume. WakeLeap addresses **voice alarm morning motivation** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 

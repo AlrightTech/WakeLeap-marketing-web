@@ -12,8 +12,6 @@ export const multipleAlarmsPosts: Post[] = [
 
 **Bottom line:** **Multiple Alarms App** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard multiple alarms app setup on the default Clock app.
 
-![Multiple Alarms App — WakeLeap mission alarm context (image placeholder)](/images/placeholder-multiple-alarms-app.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **multiple alarms app** must include dismissal friction, not only alarm volume. WakeLeap addresses **multiple alarms app** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This pillar maps the full cluster, comparison tables, and when WakeLeap should be your primary **multiple alarms app** authority alarm. **Support guides in this multiple alarms cluster:**
@@ -123,8 +121,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
 
 **Bottom line:** **Set Multiple Alarms Phone** is a focused tactic within the broader **multiple alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns set multiple alarms phone from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Set Multiple Alarms Phone — WakeLeap mission alarm context (image placeholder)](/images/placeholder-set-multiple-alarms-phone.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **set multiple alarms phone** must include dismissal friction, not only alarm volume. WakeLeap addresses **set multiple alarms phone** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **set multiple alarms phone** step by step. **Related in this cluster:** Pillar [multiple alarms app](/blog/multiple-alarms-app); also [stacked alarms morning](/blog/stacked-alarms-morning), [alarm sequence wake up](/blog/alarm-sequence-wake-up), [two alarms strategy](/blog/two-alarms-strategy). Cross-cluster: [alarm for night shift](/blog/alarm-for-night-shift) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -226,8 +222,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
     content: `## What Is Stacked Alarms Morning?
 
 **Bottom line:** **Stacked Alarms Morning** is a focused tactic within the broader **multiple alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns stacked alarms morning from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Stacked Alarms Morning — WakeLeap mission alarm context (image placeholder)](/images/placeholder-stacked-alarms-morning.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **stacked alarms morning** must include dismissal friction, not only alarm volume. WakeLeap addresses **stacked alarms morning** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
@@ -331,8 +325,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
 
 **Bottom line:** **Alarm Sequence Wake Up** is a focused tactic within the broader **multiple alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns alarm sequence wake up from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Alarm Sequence Wake Up — WakeLeap mission alarm context (image placeholder)](/images/placeholder-alarm-sequence-wake-up.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **alarm sequence wake up** must include dismissal friction, not only alarm volume. WakeLeap addresses **alarm sequence wake up** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **alarm sequence wake up** step by step. **Related in this cluster:** Pillar [multiple alarms app](/blog/multiple-alarms-app); also [set multiple alarms phone](/blog/set-multiple-alarms-phone), [stacked alarms morning](/blog/stacked-alarms-morning), [two alarms strategy](/blog/two-alarms-strategy). Cross-cluster: [alarm for night shift](/blog/alarm-for-night-shift) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -434,8 +426,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
     content: `## What Is Two Alarms Strategy?
 
 **Bottom line:** **Two Alarms Strategy** is a focused tactic within the broader **multiple alarms** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns two alarms strategy from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Two Alarms Strategy — WakeLeap mission alarm context (image placeholder)](/images/placeholder-two-alarms-strategy.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **two alarms strategy** must include dismissal friction, not only alarm volume. WakeLeap addresses **two alarms strategy** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 

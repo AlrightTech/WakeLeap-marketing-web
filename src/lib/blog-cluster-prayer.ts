@@ -11,8 +11,6 @@ export const prayerPosts: Post[] = [
     author: "Dialed Labs Editorial Team",
     content: `**Bottom line:** A prayer alarm is only useful if you actually get out of bed. WakeLeap, a free mission-based alarm clock by Dialed Labs Inc., replaces tap-to-dismiss with tasks—including Read a Bible Verse—so your first conscious act supports intentional mornings across Christian and broader faith routines. WakeLeap is not an Islamic adhan or prayer-times calculator; dedicated prayer-time apps still own that job, while WakeLeap complements them with snooze-resistant accountability.
 
-![Placeholder: WakeLeap prayer alarm with Read a Bible Verse mission on screen](/images/blog/prayer-alarm-placeholder.jpg)
-
 ## What Is a Prayer Alarm?
 
 A prayer alarm is a wake-up alarm tied to spiritual practice—morning prayer, scripture, meditation, or gratitude—so faith is not squeezed out by snooze. In 2026, the best prayer alarm pairs a fixed wake time with an action that proves you are awake, because sleep science shows groggy dismissal does not support new habits. WakeLeap treats the prayer alarm as a mission: the alarm keeps ringing until you complete a WakeLeap Mission, such as Read a Bible Verse, Object Hunt, or Make Your Bed.
@@ -116,8 +114,6 @@ Complete a WakeLeap Mission first, then follow a [morning routine](/blog/morning
     author: "Dialed Labs Editorial Team",
     content: `**Bottom line:** A prayer alarm clock should prove you woke up, not just that sound played. WakeLeap by Dialed Labs Inc. is a mission-based prayer alarm clock app for Android 8.0+ and iOS 15+ that keeps ringing until you complete a task—ideal for faith mornings when a bedside clock’s snooze button wins. See the full [prayer alarm](/blog/prayer-alarm) guide for the whole cluster.
 
-![Placeholder: Prayer alarm clock comparison — bedside clock versus WakeLeap mission screen](/images/blog/prayer-alarm-clock-placeholder.jpg)
-
 ## What Is a Prayer Alarm Clock?
 
 A prayer alarm clock is any clock or app scheduled for spiritual mornings—Fajr, lauds, personal devotion, or family prayer. In 2026, a prayer alarm clock on your nightstand often fails because physical snooze buttons are too easy. A prayer alarm clock on your phone fails for the same reason. WakeLeap redefines the prayer alarm clock as a **mission clock**: no silence until you read a verse, photograph a target, or complete another WakeLeap Mission.
@@ -208,8 +204,6 @@ Yes. WakeLeap is free to use with five wake-up challenges, and an optional Premi
     author: "Dialed Labs Editorial Team",
     content: `**Bottom line:** A morning prayer alarm succeeds when wake-up accountability matches how deeply you sleep. WakeLeap from Dialed Labs Inc. provides snooze-resistant missions at your chosen dawn time; for Islamic Fajr, pair it with a prayer-times app because WakeLeap is not an adhan replacement. Start with the [prayer alarm](/blog/prayer-alarm) pillar for the full picture.
 
-![Placeholder: Morning prayer alarm at dawn — phone showing WakeLeap mission before quiet prayer](/images/blog/morning-prayer-alarm-placeholder.jpg)
-
 ## What Is a Morning Prayer Alarm?
 
 A morning prayer alarm is a scheduled wake focused on the first spiritual act of the day—whether that is salah, the Divine Office, journaling with God, or breath prayer. In 2026, a morning prayer alarm fails when it shares the same snooze button as work alarms. WakeLeap separates intention from autopilot by requiring a WakeLeap Mission before the morning prayer alarm stops.
@@ -294,8 +288,6 @@ Read [prayer alarm app](/blog/prayer-alarm-app) and the main [prayer alarm](/blo
     author: "Dialed Labs Editorial Team",
     content: `**Bottom line:** Most prayer alarm app searches mix three different products—prayer-time calculators, devotional content apps, and alarm clocks. WakeLeap is a free mission alarm app by Dialed Labs Inc. that holds you accountable to wake; it is not a full adhan or prayer-times suite. For strategy, see [prayer alarm](/blog/prayer-alarm).
 
-![Placeholder: Prayer alarm app comparison chart on phone — WakeLeap versus standard alarm](/images/blog/prayer-alarm-app-placeholder.jpg)
-
 ## What Is a Prayer Alarm App?
 
 A prayer alarm app is mobile software meant to wake you for spiritual practice. In 2026, categories blur: some prayer alarm app listings are Quran or Bible readers with alarms; others are global salah calendars. WakeLeap occupies a distinct lane—the **accountability alarm**—with Read a Bible Verse, Object Hunt, Physical Exercise, Photo Mission, and Make Your Bed.
@@ -378,8 +370,6 @@ Heavy sleepers: Object Hunt or Physical Exercise. Scripture-first: Read a Bible 
     dateModified: "2026-12-23",
     author: "Dialed Labs Editorial Team",
     content: `**Bottom line:** Spiritual morning rituals fail when the transition from sleep to practice has no structure. WakeLeap by Dialed Labs Inc. supplies the first structured step—a mission that ends only when you act—so rituals for prayer, meditation, gratitude, or service can begin awake. Anchor the alarm layer in [prayer alarm](/blog/prayer-alarm); expand the hour with [morning ritual](/blog/morning-ritual) and [morning routine](/blog/morning-routine) guides.
-
-![Placeholder: Spiritual morning rituals — journal, prayer mat, and WakeLeap mission complete](/images/blog/spiritual-morning-rituals-placeholder.jpg)
 
 ## What Are Spiritual Morning Rituals?
 

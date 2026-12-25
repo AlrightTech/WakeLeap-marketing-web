@@ -12,8 +12,6 @@ export const focusTimerAlarmPosts: Post[] = [
 
 **Bottom line:** **Focus Timer With Alarm** is a structured approach to stacking, timing, and completing wake-ups so oversleeping and accidental dismissals happen less often. **WakeLeap** by **Dialed Labs Inc.** is a free **mission-based alarm app** on Android 8.0+ and iOS 15+ that works offline for core alarms and requires a WakeLeap Mission before the alarm stops—stronger friction than a standard focus timer with alarm setup on the default Clock app.
 
-![Focus Timer With Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-focus-timer-with-alarm.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **focus timer with alarm** must include dismissal friction, not only alarm volume. WakeLeap addresses **focus timer with alarm** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This pillar maps the full cluster, comparison tables, and when WakeLeap should be your primary **focus timer with alarm** authority alarm. **Support guides in this focus timer alarm cluster:**
@@ -123,8 +121,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
 
 **Bottom line:** **Pomodoro Alarm App** is a focused tactic within the broader **focus timer alarm** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns pomodoro alarm app from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Pomodoro Alarm App — WakeLeap mission alarm context (image placeholder)](/images/placeholder-pomodoro-alarm-app.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **pomodoro alarm app** must include dismissal friction, not only alarm volume. WakeLeap addresses **pomodoro alarm app** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **pomodoro alarm app** step by step. **Related in this cluster:** Pillar [focus timer with alarm](/blog/focus-timer-with-alarm); also [study timer alarm](/blog/study-timer-alarm), [deep work alarm breaks](/blog/deep-work-alarm-breaks), [desk alarm focus sessions](/blog/desk-alarm-focus-sessions). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -226,8 +222,6 @@ WakeLeap is free to download with five challenges and no ads, and Premium adds t
     content: `## What Is Study Timer Alarm?
 
 **Bottom line:** **Study Timer Alarm** is a focused tactic within the broader **focus timer alarm** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns study timer alarm from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Study Timer Alarm — WakeLeap mission alarm context (image placeholder)](/images/placeholder-study-timer-alarm.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **study timer alarm** must include dismissal friction, not only alarm volume. WakeLeap addresses **study timer alarm** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
@@ -331,8 +325,6 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
 
 **Bottom line:** **Deep Work Alarm Breaks** is a focused tactic within the broader **focus timer alarm** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns deep work alarm breaks from a passive beep into an action: complete a WakeLeap Mission before silence.
 
-![Deep Work Alarm Breaks — WakeLeap mission alarm context (image placeholder)](/images/placeholder-deep-work-alarm-breaks.jpg)
-
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **deep work alarm breaks** must include dismissal friction, not only alarm volume. WakeLeap addresses **deep work alarm breaks** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
 This guide links back to the pillar and shows how WakeLeap implements **deep work alarm breaks** step by step. **Related in this cluster:** Pillar [focus timer with alarm](/blog/focus-timer-with-alarm); also [pomodoro alarm app](/blog/pomodoro-alarm-app), [study timer alarm](/blog/study-timer-alarm), [desk alarm focus sessions](/blog/desk-alarm-focus-sessions). Cross-cluster: [multiple alarms app](/blog/multiple-alarms-app) and [backup alarm strategy](/blog/backup-alarm-clock-strategy).
@@ -434,8 +426,6 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
     content: `## What Is Desk Alarm Focus Sessions?
 
 **Bottom line:** **Desk Alarm Focus Sessions** is a focused tactic within the broader **focus timer alarm** topic—how you schedule, label, and follow through on wake-ups in 2026. **WakeLeap** is a mission-based alarm app that turns desk alarm focus sessions from a passive beep into an action: complete a WakeLeap Mission before silence.
-
-![Desk Alarm Focus Sessions — WakeLeap mission alarm context (image placeholder)](/images/placeholder-desk-alarm-focus-sessions.jpg)
 
 Roughly **1 in 3 U.S. adults** do not get enough sleep per [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html), and [Sleep Foundation sleep inertia research](https://www.sleepfoundation.org/how-sleep-works/sleep-inertia) shows grogginess can last 15–60 minutes after waking—why **desk alarm focus sessions** must include dismissal friction, not only alarm volume. WakeLeap addresses **desk alarm focus sessions** with missions (Object Hunt, Photo Mission, Physical Exercise, Make Your Bed, Read a Bible Verse), independent alarm volume, vibration, fade-in, and rings at the time you set.
 
