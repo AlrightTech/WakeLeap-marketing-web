@@ -81,7 +81,7 @@ export const comparisons: Comparison[] = [
     ],
     rows: [
       ["How the alarm ends", "Finish a challenge", "One tap"],
-      ["Snooze", "Off, or your own limits with Premium", "Usually on by default"],
+      ["Snooze", "Off, or your own limits", "Usually on by default"],
       ["Rings on silent", "Yes on iOS 26 and later, and on most Android phones", "Yes"],
       ["Streak", "Yes", "No"],
       ["Sounds", "26, 7 of them free", "Your phone's tones"],

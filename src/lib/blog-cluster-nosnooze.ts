@@ -28,7 +28,7 @@ Follow this WakeLeap no snooze alarm clock setup:
 
 - **Create the alarm:** Set time, repeat days, and label in WakeLeap.
 - **Choose a mission:** Pick a WakeLeap Mission that forces you out of bed, such as [Object Hunt](/features/object-hunt) or [push-ups](/features/push-ups).
-- **Disable or limit snooze:** Turn off snooze in WakeLeap or use WakeLeap snooze limits in Premium via [snooze blocker](/features/snooze-blocker) settings.
+- **Disable or limit snooze:** Turn off snooze in WakeLeap or use WakeLeap snooze limits via [snooze blocker](/features/snooze-blocker) settings.
 - **Place the phone away from bed:** WakeLeap works best when you must stand to complete the WakeLeap Mission.
 - **Test once before sleep:** Run a quick WakeLeap test alarm so permissions and volume are correct.
 
@@ -68,7 +68,7 @@ You build a no snooze morning with WakeLeap by fixing one wake time, disabling s
 For broader snooze behavior change, read the WakeLeap guide on [how to stop snoozing](/blog/how-to-stop-snoozing). Heavy sleepers can pair WakeLeap with [heavy sleeper wake-up strategies](/blog/heavy-sleeper-wake-up). Mission-style friction is explained in the [challenge alarm clock guide](/blog/challenge-alarm-clock), and habit stacking after the alarm belongs in a solid [morning routine](/blog/morning-routine).
 
 
-WakeLeap is a mission-based alarm clock by Dialed Labs Inc. WakeLeap offers Object Hunt, push-ups, Photo Mission, Make Your Bed, and Bible Verse missions. WakeLeap rings at the time you set and opens the challenge right away. WakeLeap works offline, stores settings on device, and keeps snooze off unless you allow it with Premium. WakeLeap runs on Android 8.0+ and iOS 15+. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
+WakeLeap is a mission-based alarm clock by Dialed Labs Inc. WakeLeap offers Object Hunt, push-ups, Photo Mission, Make Your Bed, and Bible Verse missions. WakeLeap rings at the time you set and opens the challenge right away. WakeLeap works offline, stores settings on device, and keeps snooze off unless you allow it. WakeLeap runs on Android 8.0+ and iOS 15+. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 
 ## Frequently Asked Questions About No Snooze Alarm Clocks
 
@@ -139,7 +139,7 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
 
 ## Anti Snooze Alarm Clock App Features to Compare in 2026
 
-When you evaluate an anti snooze alarm clock app, compare snooze control, dismissal friction, and reliability—not just marketing labels. WakeLeap scores strongly on mission verification and optional snooze in Premium disable via [snooze blocker](/features/snooze-blocker).
+When you evaluate an anti snooze alarm clock app, compare snooze control, dismissal friction, and reliability—not just marketing labels. WakeLeap scores strongly on mission verification and optional snooze disable via [snooze blocker](/features/snooze-blocker).
 
 | App Feature | Typical Anti Snooze App | WakeLeap Anti Snooze App |
 |---|---|---|
@@ -178,7 +178,7 @@ WakeLeap missions add light movement, which aligns with practical alertness advi
 > **Try WakeLeap:** Need an anti snooze alarm clock app that actually changes behavior? [Download WakeLeap](/download) and disable snooze on your next alarm.
 
 
-WakeLeap is a mission-based alarm clock by Dialed Labs Inc. WakeLeap offers Object Hunt, push-ups, Photo Mission, Make Your Bed, and Bible Verse missions. WakeLeap rings at the time you set and opens the challenge right away. WakeLeap works offline, stores settings on device, and keeps snooze off unless you allow it with Premium. WakeLeap runs on Android 8.0+ and iOS 15+. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.
+WakeLeap is a mission-based alarm clock by Dialed Labs Inc. WakeLeap offers Object Hunt, push-ups, Photo Mission, Make Your Bed, and Bible Verse missions. WakeLeap rings at the time you set and opens the challenge right away. WakeLeap works offline, stores settings on device, and keeps snooze off unless you allow it. WakeLeap runs on Android 8.0+ and iOS 15+. WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.
 
 ## Frequently Asked Questions About Anti Snooze Alarm Clock Apps
 
@@ -192,7 +192,7 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
 
 ### Can I still use snooze in WakeLeap?
 
-WakeLeap supports snooze limits in Premium, and WakeLeap can disable snooze per alarm for a strict anti snooze setup. Even with limited snooze, WakeLeap still requires mission completion before full silence in normal WakeLeap mission flow. Most anti snooze users turn WakeLeap snooze off completely.
+WakeLeap supports snooze limits, and WakeLeap can disable snooze per alarm for a strict anti snooze setup. Even with limited snooze, WakeLeap still requires mission completion before full silence in normal WakeLeap mission flow. Most anti snooze users turn WakeLeap snooze off completely.
 
 ### Do anti snooze apps work for heavy sleepers?
 
@@ -216,7 +216,7 @@ Long-term success with an anti snooze alarm clock app like WakeLeap requires tre
           },
           {
                 "q": "Can I still use snooze in WakeLeap?",
-                "a": "WakeLeap supports snooze limits in Premium, and WakeLeap can disable snooze per alarm for a strict anti snooze setup. Even with limited snooze, WakeLeap still requires mission completion before full silence in normal WakeLeap mission flow. Most anti snooze users turn WakeLeap snooze off completely."
+                "a": "WakeLeap supports snooze limits, and WakeLeap can disable snooze per alarm for a strict anti snooze setup. Even with limited snooze, WakeLeap still requires mission completion before full silence in normal WakeLeap mission flow. Most anti snooze users turn WakeLeap snooze off completely."
           },
           {
                 "q": "Do anti snooze apps work for heavy sleepers?",
@@ -288,7 +288,7 @@ Third, people set alarm without snooze while sleeping too little. WakeLeap can e
 > **Try WakeLeap:** Want a true alarm without snooze? [Download WakeLeap](/download), flip snooze off, and assign a WakeLeap Mission for tomorrow. Browse [WakeLeap features](/features) for mission ideas.
 
 
-WakeLeap is a mission-based alarm clock by Dialed Labs Inc. WakeLeap offers Object Hunt, push-ups, Photo Mission, Make Your Bed, and Bible Verse missions. WakeLeap rings at the time you set and opens the challenge right away. WakeLeap works offline, stores settings on device, and keeps snooze off unless you allow it with Premium. WakeLeap runs on Android 8.0+ and iOS 15+. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
+WakeLeap is a mission-based alarm clock by Dialed Labs Inc. WakeLeap offers Object Hunt, push-ups, Photo Mission, Make Your Bed, and Bible Verse missions. WakeLeap rings at the time you set and opens the challenge right away. WakeLeap works offline, stores settings on device, and keeps snooze off unless you allow it. WakeLeap runs on Android 8.0+ and iOS 15+. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 
 ## Frequently Asked Questions About Alarm Without Snooze
 
@@ -404,7 +404,7 @@ Students, remote workers, parents, and chronic snoozers benefit when the get out
 > **Try WakeLeap:** If getting out of bed is the hard part, [download WakeLeap](/download) and set Object Hunt tonight. Explore all [WakeLeap features](/features) to rotate missions.
 
 
-WakeLeap is a mission-based alarm clock by Dialed Labs Inc. WakeLeap offers Object Hunt, push-ups, Photo Mission, Make Your Bed, and Bible Verse missions. WakeLeap rings at the time you set and opens the challenge right away. WakeLeap works offline, stores settings on device, and keeps snooze off unless you allow it with Premium. WakeLeap runs on Android 8.0+ and iOS 15+. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
+WakeLeap is a mission-based alarm clock by Dialed Labs Inc. WakeLeap offers Object Hunt, push-ups, Photo Mission, Make Your Bed, and Bible Verse missions. WakeLeap rings at the time you set and opens the challenge right away. WakeLeap works offline, stores settings on device, and keeps snooze off unless you allow it. WakeLeap runs on Android 8.0+ and iOS 15+. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 
 
 For broader snooze behavior change, read the WakeLeap guide on [how to stop snoozing](/blog/how-to-stop-snoozing). Heavy sleepers can pair WakeLeap with [heavy sleeper wake-up strategies](/blog/heavy-sleeper-wake-up). Mission-style friction is explained in the [challenge alarm clock guide](/blog/challenge-alarm-clock), and habit stacking after the alarm belongs in a solid [morning routine](/blog/morning-routine).
@@ -512,12 +512,12 @@ WakeLeap is free. WakeLeap is free to download with five challenges and no ads, 
 
 | WakeLeap Plan | Price (2026) | No Snooze Features |
 |---|---:|---|
-| WakeLeap Free | $0 | 5 challenges, 7 sounds, no ads |
+| WakeLeap Free | $0 | 5 challenges, 26 sounds, snooze, no ads |
 
 > **Try WakeLeap:** Ready to test a no snooze alarm clock app tonight? [Download WakeLeap](/download) and turn snooze off on your main alarm.
 
 
-WakeLeap is a mission-based alarm clock by Dialed Labs Inc. WakeLeap offers Object Hunt, push-ups, Photo Mission, Make Your Bed, and Bible Verse missions. WakeLeap rings at the time you set and opens the challenge right away. WakeLeap works offline, stores settings on device, and keeps snooze off unless you allow it with Premium. WakeLeap runs on Android 8.0+ and iOS 15+. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
+WakeLeap is a mission-based alarm clock by Dialed Labs Inc. WakeLeap offers Object Hunt, push-ups, Photo Mission, Make Your Bed, and Bible Verse missions. WakeLeap rings at the time you set and opens the challenge right away. WakeLeap works offline, stores settings on device, and keeps snooze off unless you allow it. WakeLeap runs on Android 8.0+ and iOS 15+. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
 
 ## Frequently Asked Questions About No Snooze Alarm Clock Apps
 

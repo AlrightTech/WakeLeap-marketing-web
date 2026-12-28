@@ -3,16 +3,16 @@ import { PREMIUM } from "@/lib/site";
 
 const free = [
   "5 wake-up challenges: math, shake, daily verse, type the phrase and photo",
-  "7 alarm sounds, including the azan and Hayya 'ala as-salah",
+  "Several challenges on one alarm",
+  "All 26 alarm sounds, including the azan and Hayya 'ala as-salah",
+  "Snooze: off, or with your own limits",
   "Streaks, weekly goal and widgets",
-  "Snooze stays off, so you get up",
 ];
 
 const premium = [
   "All 14 wake-up challenges",
-  "Several challenges on one alarm",
-  "Snooze with your own limits",
-  "All 26 sounds, plus your own music",
+  "Object hunt, make your bed, exercise, walk, memory and more",
+  "Your own music or audio as the alarm sound",
 ];
 
 function List({ items }: { items: string[] }) {

@@ -7,7 +7,7 @@ export default function BlogCta({ location = "blog_inline" }: { location?: strin
     <aside className="my-10 max-w-3xl rounded-2xl border border-accent/30 bg-accent/5 p-6">
       <p className="text-lg font-semibold text-foreground">Set a challenge alarm for tomorrow.</p>
       <p className="mt-2 text-sm text-muted">
-        Math, shake, photo, phrase and daily verse challenges are free. Premium adds nine more, plus snooze options and every sound.
+        Math, shake, photo, phrase and daily verse challenges are free, and so are snooze and all 26 sounds. Premium adds nine more challenges.
       </p>
       <div className="mt-5">
         <StoreBadges size="sm" location={location} />

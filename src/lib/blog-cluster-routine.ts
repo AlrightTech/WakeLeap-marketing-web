@@ -20,7 +20,7 @@ A morning routine works because it turns the first minutes of the day into a pre
 
 A morning routine matters in 2026 because it protects your attention, energy, and time before messages, meetings, and notifications take over. A morning routine gives you a small window of control, and WakeLeap makes that window harder to waste by preventing tap-to-dismiss wake-ups. When WakeLeap requires a Mission, the morning routine begins with deliberate action instead of half-asleep scrolling.
 
-The health case for a morning routine is grounded in sleep science. The [Centers for Disease Control and Prevention (CDC)](https://www.cdc.gov/sleep/about/index.html) recommends that adults get at least 7 hours of sleep per night, and a consistent morning routine helps reinforce the wake time that makes that target realistic. The [American Academy of Sleep Medicine's Sleep Education program](https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/) also emphasizes regular sleep schedules as a core healthy sleep habit. WakeLeap fits into this morning routine by making the wake time non-negotiable through snooze that stays off unless you allow it with Premium.
+The health case for a morning routine is grounded in sleep science. The [Centers for Disease Control and Prevention (CDC)](https://www.cdc.gov/sleep/about/index.html) recommends that adults get at least 7 hours of sleep per night, and a consistent morning routine helps reinforce the wake time that makes that target realistic. The [American Academy of Sleep Medicine's Sleep Education program](https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/) also emphasizes regular sleep schedules as a core healthy sleep habit. WakeLeap fits into this morning routine by making the wake time non-negotiable through snooze that stays off unless you allow it.
 
 **Key reasons a morning routine works:**
 - **Reduced decision fatigue:** A morning routine pre-decides the first actions, so you spend less willpower before work.
@@ -56,7 +56,7 @@ The table below compares a common unstructured morning with a WakeLeap-supported
 | First action | Phone checking in bed | the challenge opens right away for immediate action |
 | Movement | Optional and often skipped | Physical Exercise, Object Hunt, or Make Your Bed Mission |
 | Consistency tracking | No visible record | WakeLeap streak counter tracks consecutive completions |
-| Flexibility | Chaotic or rigid | snooze turned off, or limited with Premium entirely |
+| Flexibility | Chaotic or rigid | snooze turned off, or limited entirely |
 
 A good morning routine also adapts to your goal. If you struggle with [sleep inertia](/blog/sleep-inertia), choose a WakeLeap Physical Exercise or Object Hunt Mission. If you want a calmer start, a WakeLeap Read a Bible Verse or Photo Mission can fit your morning routine. For people who need help [waking up early](/blog/wake-up-early) or who identify as a [heavy sleeper](/blog/heavy-sleeper-wake-up), WakeLeap's mission-based flow is more active than a standard alarm. If task initiation is the hard part, see the WakeLeap [ADHD morning routine](/blog/adhd-morning-routine) guide for external-structure setups.
 
@@ -67,7 +67,7 @@ WakeLeap supports your morning routine by turning the alarm from a passive notif
 **WakeLeap features that fit a morning routine:**
 - **14 wake-up challenges:** Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse give your morning routine variety.
 - **Fast trigger:** WakeLeap rings at the time you set, and the mission screen opens right away.
-- **Snooze control:** WakeLeap supports snooze limits in Premium, and snooze can be disabled for a stricter morning routine.
+- **Snooze control:** WakeLeap supports snooze limits, and snooze can be disabled for a stricter morning routine.
 - **Streak counter:** WakeLeap tracks consistency so you can see your morning routine progress.
 - **Free tier:** WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.
 
@@ -96,7 +96,7 @@ A morning routine should be as long as you can consistently complete, usually 15
 The best first step in a morning routine is getting out of bed immediately after the alarm. WakeLeap supports this by requiring a Mission before the alarm stops, so you complete an action like Object Hunt or Make Your Bed. This first step gives your morning routine momentum.
 
 ### Can WakeLeap help me stop snoozing during my morning routine?
-Yes, WakeLeap can help you stop snoozing during your morning routine by using snooze that stays off unless you allow it with Premium. WakeLeap requires a Mission before the alarm stops, which makes the morning routine start with action. For more strategies, see [how to stop snoozing](/blog/how-to-stop-snoozing).
+Yes, WakeLeap can help you stop snoozing during your morning routine by using snooze that stays off unless you allow it. WakeLeap requires a Mission before the alarm stops, which makes the morning routine start with action. For more strategies, see [how to stop snoozing](/blog/how-to-stop-snoozing).
 
 ### Does WakeLeap work offline for a morning routine?
 Yes, WakeLeap core alarm and Mission validation work offline, so your morning routine can run without internet. WakeLeap stores settings on device and works on Android 8.0+ and iOS 15+. Internet is only needed to download the app or buy Premium, not the core morning routine alarm.
@@ -115,7 +115,7 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
       },
       {
         q: "Can WakeLeap help me stop snoozing during my morning routine?",
-        a: "Yes, WakeLeap can help you stop snoozing during your morning routine by using snooze that stays off unless you allow it with Premium. WakeLeap requires a Mission before the alarm stops, which makes the morning routine start with action. For more strategies, see how to stop snoozing.",
+        a: "Yes, WakeLeap can help you stop snoozing during your morning routine by using snooze that stays off unless you allow it. WakeLeap requires a Mission before the alarm stops, which makes the morning routine start with action. For more strategies, see how to stop snoozing.",
       },
       {
         q: "Does WakeLeap work offline for a morning routine?",
@@ -192,7 +192,7 @@ WakeLeap makes a daily routine easier to maintain by reducing the chance that th
 
 **WakeLeap features that support a daily routine:**
 - **Mission variety:** WakeLeap includes Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and Read a Bible Verse.
-- **Configurable snooze:** WakeLeap keeps snooze off, and Premium lets you allow it with limits.
+- **Configurable snooze:** WakeLeap keeps snooze off, and you can allow it with limits.
 - **Streak counter:** WakeLeap tracks consecutive completions, giving your daily routine a visible progress signal.
 - **Offline reliability:** WakeLeap core alarm and Mission validation work offline; settings stay on device.
 - **Free access:** WakeLeap is free to download with five challenges and no ads, and Premium adds the rest.
@@ -208,7 +208,7 @@ In 2026, flexible schedules make daily routine maintenance harder, but also more
 **Daily routine adjustment rules:**
 - **Keep the anchor:** Use WakeLeap at the same wake time when possible.
 - **Change one block:** Adjust exercise, planning, or breakfast before redesigning the whole daily routine.
-- **Use snooze intentionally:** WakeLeap snooze limits in Premium can help during transitions, but disable snooze when rebuilding consistency.
+- **Use snooze intentionally:** WakeLeap snooze limits can help during transitions, but disable snooze when rebuilding consistency.
 - **Review weekly:** Check your WakeLeap streak and daily routine outcomes every 7 days.
 
 ## FAQ: Daily Routine Questions
@@ -219,7 +219,7 @@ A daily routine is easier to maintain when you have clear answers about structur
 A daily routine covers the full day, while a morning routine focuses on the first part of the day. WakeLeap can anchor both because it makes the wake-up step consistent. A strong morning routine often becomes the foundation of a reliable daily routine.
 
 ### How long does it take to build a daily routine?
-A daily routine usually takes several weeks of repetition before it feels automatic, and consistency matters more than intensity. WakeLeap supports this process with a streak counter and snooze limits in Premium. In 2026, starting with a small daily routine is more sustainable than trying to change everything at once.
+A daily routine usually takes several weeks of repetition before it feels automatic, and consistency matters more than intensity. WakeLeap supports this process with a streak counter and snooze limits. In 2026, starting with a small daily routine is more sustainable than trying to change everything at once.
 
 ### Can WakeLeap help with a daily routine if I am a heavy sleeper?
 Yes, WakeLeap can help with a daily routine if you are a heavy sleeper because it requires a Mission before the alarm stops. WakeLeap Missions like Object Hunt or Physical Exercise add movement, which can be more effective than a standard alarm. You can also review [heavy sleeper wake-up tips](/blog/heavy-sleeper-wake-up).
@@ -237,7 +237,7 @@ The best WakeLeap Mission for a daily routine depends on your goal. Object Hunt 
       },
       {
         q: "How long does it take to build a daily routine?",
-        a: "A daily routine usually takes several weeks of repetition before it feels automatic, and consistency matters more than intensity. WakeLeap supports this process with a streak counter and snooze limits in Premium. In 2026, starting with a small daily routine is more sustainable than trying to change everything at once.",
+        a: "A daily routine usually takes several weeks of repetition before it feels automatic, and consistency matters more than intensity. WakeLeap supports this process with a streak counter and snooze limits. In 2026, starting with a small daily routine is more sustainable than trying to change everything at once.",
       },
       {
         q: "Can WakeLeap help with a daily routine if I am a heavy sleeper?",
@@ -305,12 +305,12 @@ If you want to place these morning habits into a full [morning routine](/blog/mo
 
 Morning habits help heavy sleepers when they combine movement, accountability, and reduced snooze opportunities. A heavy sleeper often needs more than sound; they need a behavior that forces alertness. WakeLeap is useful for morning habits in this case because it requires active completion before the alarm stops.
 
-For heavy sleepers, the best morning habits in 2026 include physical movement, immediate light exposure, and avoiding multiple snooze cycles. The [American Academy of Sleep Medicine's Sleep Education](https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/) highlights regular schedules and healthy sleep habits, which are especially important when waking is difficult. WakeLeap can support these morning habits with snooze limits in Premium or by disabling snooze completely.
+For heavy sleepers, the best morning habits in 2026 include physical movement, immediate light exposure, and avoiding multiple snooze cycles. The [American Academy of Sleep Medicine's Sleep Education](https://sleepeducation.org/healthy-sleep/healthy-sleep-habits/) highlights regular schedules and healthy sleep habits, which are especially important when waking is difficult. WakeLeap can support these morning habits with snooze limits or by disabling snooze completely.
 
 **Morning habits for heavy sleepers:**
 - **Choose an active WakeLeap Mission:** Object Hunt or Physical Exercise creates movement before silence.
 - **Place the phone strategically:** Use WakeLeap Object Hunt so the morning habit requires getting up.
-- **Limit snooze:** WakeLeap snooze limits in Premium prevent the morning habit from becoming a snooze routine.
+- **Limit snooze:** WakeLeap snooze limits prevent the morning habit from becoming a snooze routine.
 - **Use light and water:** Pair WakeLeap completion with curtains open and a glass of water.
 - **Track streaks:** WakeLeap's streak counter reinforces morning habits by making consistency visible.
 
@@ -339,7 +339,7 @@ Morning habits work best when they are simple, repeatable, and supported by the 
 The best morning habits to start with are a fixed wake time, getting out of bed immediately, and one simple follow-up action like drinking water. WakeLeap supports these morning habits by requiring a Mission before the alarm stops. Starting small makes morning habits easier to maintain in 2026.
 
 ### How does WakeLeap help build morning habits?
-WakeLeap helps build morning habits by turning the alarm into an active task. WakeLeap offers 14 wake-up challenges, snooze limits in Premium, snooze disable, and a streak counter. These features make morning habits more consistent because the first action is required, not optional.
+WakeLeap helps build morning habits by turning the alarm into an active task. WakeLeap offers 14 wake-up challenges, snooze limits, snooze disable, and a streak counter. These features make morning habits more consistent because the first action is required, not optional.
 
 ### Which WakeLeap Mission is best for morning habits?
 The best WakeLeap Mission for morning habits depends on your goal. Physical Exercise and Object Hunt are strong morning habits for energy, Make Your Bed creates order, Photo Mission encourages movement, and Read a Bible Verse supports reflection. WakeLeap lets you match morning habits to your routine.
@@ -357,7 +357,7 @@ No, you do not need internet for core WakeLeap morning habits. WakeLeap core ala
       },
       {
         q: "How does WakeLeap help build morning habits?",
-        a: "WakeLeap helps build morning habits by turning the alarm into an active task. WakeLeap offers 14 wake-up challenges, snooze limits in Premium, snooze disable, and a streak counter. These features make morning habits more consistent because the first action is required, not optional.",
+        a: "WakeLeap helps build morning habits by turning the alarm into an active task. WakeLeap offers 14 wake-up challenges, snooze limits, snooze disable, and a streak counter. These features make morning habits more consistent because the first action is required, not optional.",
       },
       {
         q: "Which WakeLeap Mission is best for morning habits?",
@@ -398,7 +398,7 @@ The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends at least 7 hour
 - **Time clarity:** A morning schedule shows exactly where the first hour goes.
 - **Lower stress:** A morning schedule reduces last-minute rushing.
 - **Better momentum:** A morning schedule that starts with action creates early progress.
-- **Fewer snooze loops:** WakeLeap can disable snooze or set snooze limits in Premium to protect the morning schedule.
+- **Fewer snooze loops:** WakeLeap can disable snooze or set snooze limits to protect the morning schedule.
 
 ## How Do You Create a Morning Schedule?
 
@@ -432,7 +432,7 @@ This morning schedule template can be adapted for different lifestyles. Students
 
 ## How Can WakeLeap Keep Your Morning Schedule on Track?
 
-WakeLeap keeps your morning schedule on track by protecting the start time and preventing passive dismissal. A morning schedule collapses when the first block slips by 10 or 20 minutes. WakeLeap reduces that risk by requiring a Mission before the alarm stops, with snooze limits in Premium or snooze disabled.
+WakeLeap keeps your morning schedule on track by protecting the start time and preventing passive dismissal. A morning schedule collapses when the first block slips by 10 or 20 minutes. WakeLeap reduces that risk by requiring a Mission before the alarm stops, with snooze limits or snooze disabled.
 
 WakeLeap is built by Dialed Labs Inc. and works on Android 8.0+ and iOS 15+. Its core alarm and Mission validation work offline, and settings are stored on device, which makes WakeLeap dependable for a morning schedule. WakeLeap is free to use with five wake-up challenges, and an optional Premium subscription unlocks all 14.
 
@@ -466,7 +466,7 @@ A morning schedule is easier to follow when you know how to structure the first 
 A good morning schedule for the first hour includes wake-up, hydration, light or movement, getting ready, and a short planning block. WakeLeap can anchor the first 5 minutes by requiring a Mission before the alarm stops. The best morning schedule is simple enough to repeat every day in 2026.
 
 ### How do I stick to a morning schedule?
-You stick to a morning schedule by keeping the wake time consistent, limiting snooze, and making the first block automatic. WakeLeap helps by requiring a Mission, offering snooze limits in Premium, and tracking streaks. Reviewing your morning schedule weekly also makes it easier to maintain.
+You stick to a morning schedule by keeping the wake time consistent, limiting snooze, and making the first block automatic. WakeLeap helps by requiring a Mission, offering snooze limits, and tracking streaks. Reviewing your morning schedule weekly also makes it easier to maintain.
 
 ### Can WakeLeap replace a regular alarm in my morning schedule?
 Yes, WakeLeap can replace a regular alarm in your morning schedule because it functions as a mission-based alarm clock. WakeLeap rings at the time you set, opens the challenge right away, and requires a Mission before silence. This makes WakeLeap a stronger anchor for a morning schedule than a dismiss-only alarm.
@@ -484,7 +484,7 @@ Yes, WakeLeap core alarm and Mission validation work offline, so your morning sc
       },
       {
         q: "How do I stick to a morning schedule?",
-        a: "You stick to a morning schedule by keeping the wake time consistent, limiting snooze, and making the first block automatic. WakeLeap helps by requiring a Mission, offering snooze limits in Premium, and tracking streaks. Reviewing your morning schedule weekly also makes it easier to maintain.",
+        a: "You stick to a morning schedule by keeping the wake time consistent, limiting snooze, and making the first block automatic. WakeLeap helps by requiring a Mission, offering snooze limits, and tracking streaks. Reviewing your morning schedule weekly also makes it easier to maintain.",
       },
       {
         q: "Can WakeLeap replace a regular alarm in my morning schedule?",

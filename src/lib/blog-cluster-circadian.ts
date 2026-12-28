@@ -282,7 +282,7 @@ Compare what cycle apps typically offer versus what WakeLeap adds so you build a
 | Wake window | Flexible end time | Exact user-set time |
 | Fade-in or gentle start | Varies | WakeLeap fade-in available |
 | Dismissal | Tap, swipe, or shake | WakeLeap Mission required |
-| Snooze control | Varies | Off by default, limits with Premium |
+| Snooze control | Varies | Off by default, or your own limits |
 | Offline alarm | Varies | WakeLeap core alarm offline |
 | Stay-awake design | Usually low | High via missions |
 
@@ -602,7 +602,7 @@ WakeLeap does not track sleep stages. WakeLeap gentle waking is fade-in plus use
 
 ### How does WakeLeap compare to phone default gradual alarms?
 
-Default gradual alarms often still allow instant dismiss. WakeLeap adds mission friction and optional snooze in Premium behavior. See [wake up early](/blog/wake-up-early) for full routine context.
+Default gradual alarms often still allow instant dismiss. WakeLeap adds mission friction and optional snooze behavior. See [wake up early](/blog/wake-up-early) for full routine context.
 `,
     faqs: [
       {
@@ -623,7 +623,7 @@ Default gradual alarms often still allow instant dismiss. WakeLeap adds mission 
       },
       {
         q: "How does WakeLeap compare to phone default gradual alarms?",
-        a: "Default gradual alarms often still allow instant dismiss. WakeLeap adds mission friction and optional snooze in Premium behavior. See wake up early guidance for full routine context.",
+        a: "Default gradual alarms often still allow instant dismiss. WakeLeap adds mission friction and optional snooze behavior. See wake up early guidance for full routine context.",
       },
     ],
   },

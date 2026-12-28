@@ -35,7 +35,7 @@ The [CDC](https://www.cdc.gov/sleep/about/index.html) recommends adults get at l
 
 WakeLeap works as a prayer alarm by requiring a Mission before silence. WakeLeap offers Object Hunt, Physical Exercise, Photo Mission, Make Your Bed, and **Read a Bible Verse**—you read the displayed verse and confirm to dismiss. That confirmation step is the accountability layer many prayer alarm seekers want.
 
-WakeLeap core alarm and Mission validation work offline; settings stay on device. WakeLeap supports snooze that stays off unless you allow it with Premium. A streak counter tracks consecutive mission completions. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. Explore [WakeLeap features](/features) for full mission details.
+WakeLeap core alarm and Mission validation work offline; settings stay on device. WakeLeap supports snooze that stays off unless you allow it. A streak counter tracks consecutive mission completions. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional. Explore [WakeLeap features](/features) for full mission details.
 
 For narrower guides, see the [prayer alarm clock](/blog/prayer-alarm-clock) overview, [morning prayer alarm](/blog/morning-prayer-alarm) timing tips, [prayer alarm app](/blog/prayer-alarm-app) comparisons, and [spiritual morning rituals](/blog/spiritual-morning-rituals) beyond a single verse. Build the hour after waking with a [morning routine](/blog/morning-routine) or [morning ritual](/blog/morning-ritual) framework.
 
@@ -308,7 +308,7 @@ Sleep science still applies across categories. The [American Academy of Sleep Me
 
 ## Why Choose WakeLeap as Your Prayer Alarm App?
 
-WakeLeap is free, offline-capable for core alarms, and built for people who **intend** morning prayer but **execute** snooze. Features include offline alarms, a streak counter, and optional snooze in Premium.
+WakeLeap is free, offline-capable for core alarms, and built for people who **intend** morning prayer but **execute** snooze. Features include offline alarms, a streak counter, and optional snooze.
 
 **WakeLeap prayer alarm app strengths:**
 - **Read a Bible Verse** for Christian-focused starts.

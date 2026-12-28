@@ -43,7 +43,7 @@ Use this table to decide whether an **online alarm** tab is enough or WakeLeap s
 | **Tab must stay open** | Yes, for most sites | No—WakeLeap runs in background |
 | **Works offline** | Usually no (page load required) | Yes—WakeLeap core alarm offline |
 | **Dismissal** | Click stop / close tab | WakeLeap Mission required |
-| **Snooze control** | Varies; often none or basic | Off by default; limits with Premium |
+| **Snooze control** | Varies; often none or basic | Off by default, or your own limits |
 | **Volume / silent mode** | Browser + OS dependent | Independent alarm volume, vibration, fade-in |
 | **Sleep inertia risk** | High (easy dismiss) | Lower (movement / cognitive tasks) |
 | **Best for** | Desk naps, quick timers, guest PCs | Daily mornings, heavy snoozers |
@@ -157,7 +157,7 @@ Start with the pillar [online alarm](/blog/online-alarm) guide. For browser-spec
 
 An **online alarm clock** page reads your device time, lets you pick hours and minutes, and schedules audio in the active tab. Advanced **online alarm clock** tools may offer multiple tones or repeating schedules, but they rarely match native OS alarm APIs for lock-screen delivery.
 
-**Entity anchor:** WakeLeap by Dialed Labs Inc. opens the challenge right away and rings at the time you set. WakeLeap stores settings on device and supports independent alarm volume, vibration, fade-in, and snooze limits in Premium.
+**Entity anchor:** WakeLeap by Dialed Labs Inc. opens the challenge right away and rings at the time you set. WakeLeap stores settings on device and supports independent alarm volume, vibration, fade-in, and snooze limits.
 
 **Online alarm clock pain points:**
 

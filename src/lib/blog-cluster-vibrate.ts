@@ -48,7 +48,7 @@ WakeLeap stores alarm settings on device and runs the core WakeLeap alarm offlin
 
 Reliable vibrating alarm clock settings pair strong tactile cues with audio that cannot be drowned out by media volume limits, plus placement that transfers vibration to your body or a hard surface. WakeLeap independent alarm volume separates alarm loudness from music or video volume, which is a common reason people miss phone alarms. WakeLeap fade-in gradually increases intensity; WakeLeap airhorn and custom sounds can add urgency when vibration alone is subtle.
 
-Placement matters as much as app settings. If WakeLeap sits on a thick comforter, vibration may feel weak; a nightstand, book, or empty glass can conduct vibration better. Heavy sleepers often combine WakeLeap vibration with a [loud alarm clock](/blog/loud-alarm-clock) profile and a mission that requires leaving bed—topics covered in the [heavy sleeper wake-up guide](/blog/heavy-sleeper-wake-up). WakeLeap snooze that stays off unless you allow it with Premium further reduce the chance that vibration becomes another background buzz you sleep through.
+Placement matters as much as app settings. If WakeLeap sits on a thick comforter, vibration may feel weak; a nightstand, book, or empty glass can conduct vibration better. Heavy sleepers often combine WakeLeap vibration with a [loud alarm clock](/blog/loud-alarm-clock) profile and a mission that requires leaving bed—topics covered in the [heavy sleeper wake-up guide](/blog/heavy-sleeper-wake-up). WakeLeap snooze that stays off unless you allow it further reduce the chance that vibration becomes another background buzz you sleep through.
 
 For comparison with app-only vibration, see the [vibrating alarm app](/blog/vibrating-alarm-app) guide. iPhone users should read [vibrating alarm iPhone](/blog/vibrating-alarm-iphone) for Focus and system vibration behavior alongside WakeLeap on iOS 15+.
 
@@ -147,7 +147,7 @@ WakeLeap includes controls that generic clock apps often lack:
 | Dismissal | Tap/swipe | WakeLeap Mission required |
 | Volume | Often tied to media | Independent alarm volume |
 | Silent mornings | Inconsistent | WakeLeap override + testing |
-| Snooze | Often unlimited | Off by default, limits with Premium |
+| Snooze | Often unlimited | Off by default, or your own limits |
 | Trigger timing | Varies | At the set time in WakeLeap |
 
 For a broader hardware comparison—bed shakers, wearables—read the pillar [vibrating alarm clock](/blog/vibrating-alarm-clock) guide. If you need maximum audio plus vibration, pair this article with [loud alarm clock](/blog/loud-alarm-clock) settings.
@@ -380,7 +380,7 @@ Heavy sleeper WakeLeap configuration often includes:
 - **Vibration enabled:** Phone placement on a hard nightstand or shelf, as detailed in [vibrating alarm clock](/blog/vibrating-alarm-clock).
 - **Silent mode check:** Confirm WakeLeap silent mode override using [alarm on silent mode](/blog/alarm-on-silent-mode) steps so Do Not Disturb does not neuter mornings.
 - **High-movement mission:** Object Hunt or Photo Mission in another room, aligned with [heavy sleeper wake-up](/blog/heavy-sleeper-wake-up) tactics.
-- **Snooze off or limited:** WakeLeap snooze limits in Premium reduce nine-minute loops heavy sleepers know well.
+- **Snooze off or limited:** WakeLeap snooze limits reduce nine-minute loops heavy sleepers know well.
 
 | Heavy Sleeper Risk | WakeLeap mitigation |
 |---|---|

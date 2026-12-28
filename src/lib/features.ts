@@ -25,18 +25,18 @@ export const features: Feature[] = [
     body: [
       "A mission alarm clock asks you to complete a task before the alarm is over. A normal alarm stops with one tap, which is easy to do without really waking up. A task takes attention or movement, and that is usually enough to get you out of sleep.",
       "In WakeLeap you choose the challenge when you set the alarm. Math, shake, type the phrase, photo and the daily verse are free. Premium adds object hunt, make your bed, exercise, walk, memory, pattern, word scramble, spin and pick up.",
-      "If one task isn't enough, Premium lets you line up several on the same alarm. You finish them one after the other.",
+      "If one task isn't enough, line up several on the same alarm, free of charge. You finish them one after the other.",
     ],
     bullets: [
       "14 challenges, 5 of them free",
       "Brain, body, motion and faith categories",
-      "Several challenges on one alarm with Premium",
+      "Several challenges on one alarm, free",
       "Works without the internet",
     ],
     faqs: [
       {
         q: "Which challenge is best for heavy sleepers?",
-        a: "One that gets you out of bed. Photo is free and can send you to the kitchen or the bathroom. With Premium, object hunt and walk do the same, and you can add a math problem on top.",
+        a: "One that gets you out of bed. Photo is free and can send you to the kitchen or the bathroom. You can add a math problem on top for free. With Premium, object hunt and walk also get you moving.",
       },
       {
         q: "Can I mute the alarm while I do the challenge?",
@@ -55,7 +55,7 @@ export const features: Feature[] = [
       "When the alarm rings, WakeLeap shows an arithmetic problem and four possible answers. Pick the right one and the alarm stops.",
       "It is the quickest challenge to set up and works well when you can't get out of bed straight away, for example when you share a room.",
     ],
-    bullets: ["Free", "About 15 seconds", "No camera or movement needed", "Can be combined with other challenges in Premium"],
+    bullets: ["Free", "About 15 seconds", "No camera or movement needed", "Can be combined with other challenges"],
     faqs: [
       {
         q: "Is the math alarm free?",
@@ -159,18 +159,18 @@ export const features: Feature[] = [
     shot: "sounds",
     title: "Alarm sounds",
     h1: "26 alarm sounds, from soft piano to siren",
-    description: "Gentle tones, melodies, nature and loud alarms. Seven are free, and Premium adds the rest plus your own music.",
+    description: "Gentle tones, melodies, nature and loud alarms. All 26 are free, and Premium adds your own music.",
     premium: false,
     body: [
       "Pick a sound for each alarm: something soft for the weekend, an airhorn for the 5 AM flight. You can listen to every sound before you choose it.",
-      "The free sounds are Default, Gentle Wake, Marimba Morning, Forest Morning, Airhorn, the azan and Hayya 'ala as-salah. Premium opens all 26 and lets you use a song or recording from your phone.",
+      "All 26 built-in sounds are free, including Gentle Wake, Marimba Morning, Forest Morning, Airhorn, the azan and Hayya 'ala as-salah. Premium lets you use a song or recording from your phone.",
       "Fade-in starts the alarm quietly and builds up to the volume you set.",
     ],
-    bullets: ["7 free sounds, 26 with Premium", "Your own music with Premium", "Fade-in", "Separate alarm volume"],
+    bullets: ["26 free sounds", "Your own music with Premium", "Fade-in", "Separate alarm volume"],
     faqs: [
       {
         q: "Which sound is the loudest?",
-        a: "Try the high intensity group. Airhorn is free, and Premium adds a siren, a fire bell and more.",
+        a: "Try the high intensity group. It has the airhorn, a siren, a fire bell and more, all free.",
       },
     ],
   },
@@ -198,17 +198,17 @@ export const features: Feature[] = [
     shot: "ring",
     title: "No-snooze alarm",
     h1: "A no-snooze alarm, unless you decide otherwise",
-    description: "Free alarms have no snooze at all. Premium lets you allow it, with limits you set the night before.",
+    description: "Snooze is off until you allow it, with limits you set the night before. Free.",
     premium: false,
     body: [
       "Snooze is off by default. The only way to finish the alarm is to finish the challenge.",
-      "If you do want a few extra minutes, Premium lets you allow snooze and decide its length, from 1 to 30 minutes, and how many times you can use it. You make that choice in the evening, when you're awake enough to be honest.",
+      "If you do want a few extra minutes, you can allow snooze and decide its length, from 1 to 30 minutes, and how many times you can use it. You make that choice in the evening, when you're awake enough to be honest.",
     ],
-    bullets: ["No snooze on free alarms", "Snooze of 1 to 30 minutes with Premium", "Up to 10 snoozes, or fewer", "Set separately for each alarm"],
+    bullets: ["Free, and off by default", "Snooze of 1 to 30 minutes if you allow it", "Up to 10 snoozes, or fewer", "Set separately for each alarm"],
     faqs: [
       {
         q: "Can I turn snooze on for free?",
-        a: "No, snooze is part of Premium. Free alarms end with the challenge.",
+        a: "Yes. Switch on Allow snooze when you set the alarm, then choose how long and how many times. Leave it off and the alarm ends only with the challenge.",
       },
     ],
   },

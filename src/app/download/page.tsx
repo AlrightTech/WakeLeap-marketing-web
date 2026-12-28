@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: "Is it free to download?",
-    a: "Yes. The free plan has 5 challenges, 7 alarm sounds, streaks and widgets, with no ads. Premium is optional.",
+    a: "Yes. The free plan has 5 challenges, all 26 alarm sounds, snooze, streaks and widgets, with no ads. Premium is optional.",
   },
   {
     q: "Does it work offline?",

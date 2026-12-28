@@ -41,7 +41,7 @@ This pillar maps the full cluster, comparison tables, and when WakeLeap should b
 | Factor | Basic phone alarms | WakeLeap + best alarm sounds wake |
 |---|---|---|
 | **Dismissal** | Tap / swipe | WakeLeap Mission required |
-| **Snooze** | Often unlimited | Off by default, limits with Premium |
+| **Snooze** | Often unlimited | Off by default, or your own limits |
 | **Offline** | Usually yes | WakeLeap core alarm offline |
 | **Sleep inertia** | Easy half-asleep dismiss | Movement / cognitive missions |
 | **Backup stacking** | Manual only | WakeLeap labels + multiple alarms |

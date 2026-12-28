@@ -1,4 +1,4 @@
-/** The 14 wake-up challenges in WakeLeap 1.1.0, in the order the app shows them. */
+/** The 14 wake-up challenges in WakeLeap 1.1.2, in the order the app shows them. */
 export type Challenge = {
   id: string;
   name: string;
@@ -36,10 +36,10 @@ export const premiumChallenges = challenges.filter((c) => c.premium);
 export const planRows: { label: string; free: string | boolean; premium: string | boolean }[] = [
   { label: "Alarms with repeat days and labels", free: "Unlimited", premium: "Unlimited" },
   { label: "Wake-up challenges", free: "5", premium: "All 14" },
-  { label: "Challenges on one alarm", free: "1", premium: "Several in a row" },
-  { label: "Alarm sounds", free: "7, including the azan", premium: "All 26" },
+  { label: "Challenges on one alarm", free: "Several in a row", premium: "Several in a row" },
+  { label: "Alarm sounds", free: "All 26, including the azan", premium: "All 26" },
   { label: "Your own music or audio", free: false, premium: true },
-  { label: "Snooze", free: "Always off", premium: "Off, or your own limits" },
+  { label: "Snooze", free: "Off, or your own limits", premium: "Off, or your own limits" },
   { label: "Daily Bible or Quran verse", free: true, premium: true },
   { label: "Morning streak and weekly goal", free: true, premium: true },
   { label: "Home and Lock Screen widgets", free: true, premium: true },

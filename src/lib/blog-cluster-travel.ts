@@ -59,7 +59,7 @@ Willpower fails after timezone changes because [sleep inertia](https://www.sleep
 - **Make Your Bed:** Simple behavioral cue before you return to pillows.
 - **Read a Bible Verse:** Cognitive engagement for calmer trip mornings.
 
-WakeLeap also supports snooze limits in Premium, optional snooze disable, independent alarm volume, fade-in, vibration, and a streak counter. Explore setup on [WakeLeap features](/features) and the broader [alarm clock app](/blog/alarm-clock-app) guide.
+WakeLeap also supports snooze limits, optional snooze disable, independent alarm volume, fade-in, vibration, and a streak counter. Explore setup on [WakeLeap features](/features) and the broader [alarm clock app](/blog/alarm-clock-app) guide.
 
 **Bold travel setup checklist:**
 
@@ -437,7 +437,7 @@ The [National Sleep Foundation](https://www.thensf.org/) and [CDC sleep resource
 | **Packing weight** | Adds device | Zero extra hardware |
 | **Timezone change** | Manual button setup | Follows phone clock |
 | **Alarm offline** | Yes on batteries | Yes—WakeLeap core alarm offline |
-| **Snooze behavior** | Physical snooze button | Off by default, limits with Premium |
+| **Snooze behavior** | Physical snooze button | Off by default, or your own limits |
 | **Dismissal** | Tap/snooze | WakeLeap Mission required |
 | **Silent mode issues** | None (hardware) | Fix via [alarm on silent mode](/blog/alarm-on-silent-mode) |
 | **Battery risk** | AA/AAA drain | Phone + whitelist [battery optimization alarm](/blog/battery-optimization-alarm) |

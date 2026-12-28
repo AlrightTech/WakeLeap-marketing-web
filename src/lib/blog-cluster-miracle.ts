@@ -193,7 +193,7 @@ WakeLeap missions map to SAVERS by supplying movement, order, or reading before 
 - **Physical Exercise Mission:** Push-ups.
 - **Read a Bible Verse Mission:** Reading anchor; swap your own book after the mission.
 
-WakeLeap supports snooze that stays off unless you allow it with Premium, a streak counter, offline core alarms, and Android 8.0+ and iOS 15+. See [features](/features) for the full list.
+WakeLeap supports snooze that stays off unless you allow it, a streak counter, offline core alarms, and Android 8.0+ and iOS 15+. See [features](/features) for the full list.
 
 
 ## Miracle Morning Routine vs Snooze-Heavy Morning
@@ -343,7 +343,7 @@ No. WakeLeap is an independent app by Dialed Labs. WakeLeap solves wake-up accou
 Physical Exercise and Object Hunt fit best. Make Your Bed works if you need a gentler entry. Photo Mission helps if you want light exposure in the move block.
 
 ### Can I use snooze during the 5 AM shift?
-WakeLeap allows snooze limits in Premium, but during a 5AM Club transition many users disable snooze for 7 to 14 days. Snooze defeats the purpose of a fixed 5:00 start.
+WakeLeap allows snooze limits, but during a 5AM Club transition many users disable snooze for 7 to 14 days. Snooze defeats the purpose of a fixed 5:00 start.
 
 ### Is WakeLeap free for 5 AM Club members?
 Yes. The free plan of WakeLeap includes math, shake, photo, phrase and daily verse challenges; Premium is optional.
@@ -363,7 +363,7 @@ Yes. The free plan of WakeLeap includes math, shake, photo, phrase and daily ver
       },
       {
         q: "Can I use snooze during the 5 AM shift?",
-        a: "WakeLeap allows snooze limits in Premium, but during a 5AM Club transition many users disable snooze for 7 to 14 days. Snooze defeats the purpose of a fixed 5:00 start.",
+        a: "WakeLeap allows snooze limits, but during a 5AM Club transition many users disable snooze for 7 to 14 days. Snooze defeats the purpose of a fixed 5:00 start.",
       },
       {
         q: "Is WakeLeap free for 5 AM Club members?",

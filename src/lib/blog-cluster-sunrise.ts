@@ -42,7 +42,7 @@ Sunrise hardware lamps excel at in-room light; WakeLeap excels at making dismiss
 | Hatch Restore | Light + sound ecosystem | Medium–High | Low | ~$130–$200 USD + subscription for some content |
 | WakeLeap (phone app) | Fade-in sound + WakeLeap Mission | Low when mission is in another room | High via Object Hunt, Photo Mission, push-ups | Free |
 
-WakeLeap missions include Object Hunt, Physical Exercise (push-ups with manual confirm), Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap offers optional snooze in Premium or full snooze disable, plus a streak counter for mission completion—not for clinical sleep outcomes.
+WakeLeap missions include Object Hunt, Physical Exercise (push-ups with manual confirm), Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap offers optional snooze or full snooze disable, plus a streak counter for mission completion—not for clinical sleep outcomes.
 
 > **Try WakeLeap:** Stack your sunrise lamp with a mission WakeLeap cannot skip—[download WakeLeap](/download) free on Android 8.0+, pick a Photo Mission in the kitchen, and explore [WakeLeap features](/features) tonight.
 
@@ -417,7 +417,7 @@ The table ranks common sunrise alarm clock paths and shows where WakeLeap fits a
 | Best free stack | WakeLeap + existing lamp | Snooze killers on budget | No native lux from WakeLeap | $0 app | WakeLeap is the stack |
 | Best gentle audio only | WakeLeap fade-in alone | No hardware budget | No room-filling dawn | $0 | Missions + [gentle alarm clock](/blog/gentle-alarm-clock) |
 
-WakeLeap includes Object Hunt, Physical Exercise with manual push-up confirm, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap includes a streak counter, and snooze is off unless you allow it with Premium.
+WakeLeap includes Object Hunt, Physical Exercise with manual push-up confirm, Photo Mission, Make Your Bed, and Read a Bible Verse. WakeLeap includes a streak counter, and snooze is off unless you allow it.
 
 
 ## Which Sunrise Alarm Clock Is Best for Snoozers?

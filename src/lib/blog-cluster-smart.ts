@@ -38,7 +38,7 @@ The [Centers for Disease Control and Prevention](https://www.cdc.gov/sleep/about
 |---|---|---|
 | Set alarm by voice | Yes | Set in WakeLeap app on phone |
 | Dismiss by voice | Often yes | No—complete WakeLeap Mission |
-| Snooze control | Varies | Off by default, limits with Premium |
+| Snooze control | Varies | Off by default, or your own limits |
 | Offline reliability | Needs power/network context | WakeLeap core alarm works offline |
 | Wake-up friction | Low (voice stop) | High (movement/cognition) |
 | Price (2026) | Speaker hardware cost | Free, optional Premium |
@@ -257,7 +257,7 @@ The [National Heart, Lung, and Blood Institute](https://www.nhlbi.nih.gov/health
 
 ## Which Smart Alarm Clock Is Best for Snoozers?
 
-The best smart alarm clock for snoozers is a mission-based app like WakeLeap, not a voice-first speaker alone. Snoozers need a smart alarm clock that blocks one-tap and one-word dismiss paths. WakeLeap snooze that stays off unless you allow it with Premium settings align with tactics in [how to stop snoozing](/blog/how-to-stop-snoozing).
+The best smart alarm clock for snoozers is a mission-based app like WakeLeap, not a voice-first speaker alone. Snoozers need a smart alarm clock that blocks one-tap and one-word dismiss paths. WakeLeap snooze that stays off unless you allow it settings align with tactics in [how to stop snoozing](/blog/how-to-stop-snoozing).
 
 | User Type | Best Smart Alarm Clock Pick | Why in 2026 | WakeLeap Angle |
 |---|---|---|---|

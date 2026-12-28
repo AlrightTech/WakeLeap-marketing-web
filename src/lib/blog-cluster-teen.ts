@@ -53,7 +53,7 @@ The table compares common alarm clock for teens options in 2026, including WakeL
 
 | Option | Dismissal | Snooze control | Offline core alarm | Best for |
 |---|---|---|---|---|
-| **WakeLeap (Dialed Labs)** | Mission required before silence | Off by default; limits with Premium | Yes | Snoozers who need movement |
+| **WakeLeap (Dialed Labs)** | Mission required before silence | Off by default, or your own limits | Yes | Snoozers who need movement |
 | Standard phone alarm | Tap or swipe | Often unlimited snooze | Usually yes | Teens who wake easily (rare weekdays) |
 | Loud bedside clock | Physical button | Varies | Yes | Deep sleepers still in bed |
 | Smart speaker voice alarm | Voice stop (easy asleep) | Varies | Needs network | Backup cue, not primary for heavy sleepers |

@@ -7,7 +7,7 @@ import { PREMIUM } from "@/lib/site";
 
 export const metadata = buildMetadata({
   title: "WakeLeap Pricing: Free Alarm Clock, Optional Premium",
-  description: `WakeLeap is free with 5 wake-up challenges and no ads. Premium unlocks all 14, combos, snooze and every sound: ${PREMIUM.yearly} a year with a ${PREMIUM.trialDays}-day free trial, or ${PREMIUM.monthly} a month.`,
+  description: `WakeLeap is free, with snooze, all 26 sounds and no ads. Premium unlocks all 14 challenges and your own music: ${PREMIUM.yearly} a year with a ${PREMIUM.trialDays}-day free trial, or ${PREMIUM.monthly} a month.`,
   path: "/pricing",
   keywords: ["free alarm clock app", "alarm app without ads", "wakeleap premium", "wakeleap price"],
 });
@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "What happens if I stop paying?",
-    a: "The app keeps working with everything in the free plan: 5 challenges, 7 sounds, streaks and widgets.",
+    a: "The app keeps working with everything in the free plan: 5 challenges, all 26 sounds, snooze, streaks and widgets.",
   },
   {
     q: "I got a new phone. How do I get Premium back?",
@@ -52,7 +52,7 @@ export default function PricingPage() {
       <Section
         level={1}
         title="A free alarm clock, with Premium for tougher mornings"
-        subtitle="Everything you need to stop snoozing is free. Premium adds more challenges and more control."
+        subtitle="Everything you need to stop snoozing is free. Premium adds nine more challenges and your own music."
       >
         <PlanCards location="pricing_hero" />
       </Section>

@@ -178,7 +178,7 @@ You build habit cues for a morning stretch routine by linking every stretch bloc
 - **Reward cue:** Coffee or shower only after morning stretch routine step 6.
 - **Social cue:** Optional streak share after WakeLeap mission.
 
-Integrate with [morning routine](/blog/morning-routine) and [challenge alarm clock](/blog/challenge-alarm-clock) tactics when snoozing persists. WakeLeap allows snooze that stays off unless you allow it with Premium.
+Integrate with [morning routine](/blog/morning-routine) and [challenge alarm clock](/blog/challenge-alarm-clock) tactics when snoozing persists. WakeLeap allows snooze that stays off unless you allow it.
 
 ## What Mistakes Break a Morning Stretch Routine?
 

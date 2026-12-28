@@ -72,7 +72,7 @@ The table below compares a typical unstructured morning with an externally struc
 |---|---|---|
 | First action | Tap alarm, snooze, scroll | WakeLeap Mission requires movement before silence |
 | Task initiation | “I’ll start soon” | Binary mission = clear start button |
-| Snooze risk | High one-tap dismiss | Off by default, limits with Premium |
+| Snooze risk | High one-tap dismiss | Off by default, or your own limits |
 | Consistency tracking | None | WakeLeap streak counter for wake missions |
 | Internet dependency | Varies | WakeLeap core alarm works offline |
 | Clinical claim | N/A | WakeLeap does not diagnose or treat ADHD |
@@ -321,7 +321,7 @@ Use this checklist when evaluating the best alarm clock app for ADHD in 2026:
 - **Fast mission UI** after trigger
 - **No false medical claims** about ADHD
 
-WakeLeap checks these: missions on all types, optional snooze in Premium, offline core alarm, free challenges on Android 8.0+ and iOS 15+. Explore [features](/features) and [Object Hunt](/features/object-hunt).
+WakeLeap checks these: missions on all types, optional snooze, offline core alarm, free challenges on Android 8.0+ and iOS 15+. Explore [features](/features) and [Object Hunt](/features/object-hunt).
 
 
 ## Comparison Table: Alarm Styles for ADHD Mornings
@@ -358,8 +358,8 @@ The free plan of WakeLeap includes math, shake, photo, phrase and daily verse ch
 
 | WakeLeap plan | Price (2026) | Missions | Best for |
 |---|---:|---|---|
-| WakeLeap Free | $0 | 5 challenges, 7 sounds, no ads | Daily ADHD morning starts |
-| WakeLeap Free | $0 | No snooze | Anti-snooze experiments |
+| WakeLeap Free | $0 | 5 challenges, 26 sounds, snooze, no ads | Daily ADHD morning starts |
+| WakeLeap Free | $0 | Snooze off by default | Anti-snooze experiments |
 | WakeLeap Free | $0 | Offline core alarm | Reliable weekday wake |
 
 > **Try WakeLeap:** Test the best alarm clock app for ADHD start button on your schedule—[download WakeLeap](/download) and set Object Hunt tonight.

@@ -56,7 +56,7 @@ The [CDC sleep guidance](https://www.cdc.gov/sleep/about/index.html) recommends 
 
 ### When is a math alarm clock enough?
 
-A math alarm clock may be enough if you wake easily, rarely return to sleep after dismissal, and only need a small barrier to tapping “off.” WakeLeap still offers value through snooze limits in Premium and streak tracking, but WakeLeap missions shine when bed retention is the core issue.
+A math alarm clock may be enough if you wake easily, rarely return to sleep after dismissal, and only need a small barrier to tapping “off.” WakeLeap still offers value through snooze limits and streak tracking, but WakeLeap missions shine when bed retention is the core issue.
 
 ### When should you choose WakeLeap instead?
 
@@ -83,7 +83,7 @@ You can combine ideas without relying only on arithmetic. Some people use a math
 
 - **Audit your failure mode:** If you solve math then sleep, pick WakeLeap Object Hunt or Photo Mission.
 - **Pick a distant target:** Bathroom mirror, kitchen appliance, or hallway object works well in WakeLeap.
-- **Limit snooze:** WakeLeap supports snooze that stays off unless you allow it with Premium for accountability.
+- **Limit snooze:** WakeLeap supports snooze that stays off unless you allow it for accountability.
 - **Download and test:** [Download WakeLeap](/download) and run a test alarm before your first school or work morning.
 
 Explore mission details on [WakeLeap features](/features) and compare mission types in the [challenge alarm clock guide](/blog/challenge-alarm-clock).
@@ -338,7 +338,7 @@ The [CDC sleep resources](https://www.cdc.gov/sleep/index.html) highlight consis
 | Dismissal method | Correct numeric answer | Complete a Mission |
 | In-bed dismissal possible | Often yes | Missions require action; not designed for in-bed off |
 | Mission types | Math only | Object Hunt, Photo, push-ups, Make Your Bed, Bible verse |
-| Snooze control | Varies; sometimes unlimited | Off by default; limits with Premium |
+| Snooze control | Varies; sometimes unlimited | Off by default, or your own limits |
 | Trigger accuracy | Varies by device/OS | At the set time in WakeLeap |
 | Offline core alarm | Often yes | Yes for WakeLeap core |
 | Price (2026) | Ads / IAP / subscription common | Free, optional Premium |
@@ -485,7 +485,7 @@ WakeLeap growth among former puzzle app users often follows a pattern: puzzle su
 | Primary friction | On-device games / scans | Missions in physical space |
 | Requires leaving bed | Only if user designs it | Built into Photo / Hunt / exercise missions |
 | Number of challenge types | Many mini-games | 5 structured missions |
-| Snooze | Often allowed with penalties | Off by default; limits with Premium |
+| Snooze | Often allowed with penalties | Off by default, or your own limits |
 | Loud / silent override | Varies | Independent volume, silent override, vibration |
 | Offline alarm | Usually supported | WakeLeap core offline |
 | Cost | Freemium common | Free, optional Premium |

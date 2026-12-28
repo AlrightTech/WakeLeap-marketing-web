@@ -35,7 +35,7 @@ const homeFaqs = [
   },
   {
     q: "Is WakeLeap free?",
-    a: `Yes, the app is free to download and use, with 5 challenges, 7 alarm sounds, streaks and widgets, and no ads. WakeLeap Premium adds the other 9 challenges, several challenges on one alarm, snooze options, every sound and your own music. In the US it costs ${PREMIUM.yearly} a year with a ${PREMIUM.trialDays}-day free trial, or ${PREMIUM.monthly} a month.`,
+    a: `Yes, the app is free to download and use, with 5 challenges, several of them on one alarm if you like, all 26 alarm sounds, snooze, streaks and widgets, and no ads. WakeLeap Premium adds the other 9 challenges and your own music. In the US it costs ${PREMIUM.yearly} a year with a ${PREMIUM.trialDays}-day free trial, or ${PREMIUM.monthly} a month.`,
   },
   {
     q: "Can I silence the alarm while I do the challenge?",
@@ -102,8 +102,8 @@ export default function Home() {
           ))}
         </ul>
         <p className="mt-8 max-w-2xl text-muted">
-          Still sleeping through it? Premium lets you put several challenges on one alarm, so a sum is followed by a walk
-          to the kitchen.
+          Still sleeping through it? Put several challenges on one alarm, so a sum is followed by a photo of
+          the kitchen.
         </p>
       </Section>
 

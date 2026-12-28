@@ -41,7 +41,7 @@ Standard alarms fail many heavy sleepers because the brain can dismiss them duri
 | WakeLeap push-up alarm | Complete push-ups | Yes | Low | Fitness-focused users |
 | WakeLeap object hunt alarm | Find and photograph an object | Yes | Low | People who need to leave bed |
 
-WakeLeap gives you control over snooze behavior. WakeLeap supports snooze limits in Premium, and WakeLeap can also disable snooze entirely so the WakeLeap picture alarm clock mission is the only dismissal path.
+WakeLeap gives you control over snooze behavior. WakeLeap supports snooze limits, and WakeLeap can also disable snooze entirely so the WakeLeap picture alarm clock mission is the only dismissal path.
 
 ## How Do You Set Up a Picture Alarm Clock in WakeLeap?
 
@@ -72,7 +72,7 @@ WakeLeap is a free picture alarm clock. WakeLeap is free to use with five wake-u
 |---|---:|---|---|
 | WakeLeap Free | $0 | Basic alarms and selected mission access | Trying WakeLeap |
 | WakeLeap Free | $0 | All mission access | Testing WakeLeap missions |
-| WakeLeap Free | $0 | 5 challenges, 7 sounds, no ads | Daily WakeLeap users |
+| WakeLeap Free | $0 | 5 challenges, 26 sounds, snooze, no ads | Daily WakeLeap users |
 
 > **Try WakeLeap:** If you want a picture alarm clock that makes you get up, [download WakeLeap](/download) and set your first WakeLeap Photo Mission tonight.
 
@@ -192,7 +192,7 @@ The push-up alarm is part of WakeLeap Premium. WakeLeap is free to download with
 |---|---|---|
 | Basic WakeLeap alarms | Included | Included |
 | WakeLeap push-up alarm mission | Part of Premium |
-| Snooze limits | Limited | With Premium |
+| Snooze limits | Limited | Yes, free |
 | Price | $0 | Free |
 
 > **Try WakeLeap:** Ready to turn your alarm into action? [Download WakeLeap](/download) and set up a WakeLeap push-up alarm for tomorrow morning.
@@ -397,14 +397,14 @@ The [National Institutes of Health](https://www.nhlbi.nih.gov/health/sleep-depri
 
 ## How Does a Challenge Alarm Clock Compare to a Standard Alarm?
 
-A challenge alarm clock is more effective than a standard alarm for snoozers because a challenge alarm clock requires task completion instead of a tap. WakeLeap removes the easy dismissal path and replaces it with a WakeLeap mission that forces movement, focus, or both. WakeLeap also gives users control over snooze behavior, which is off by default and can be limited with Premium.
+A challenge alarm clock is more effective than a standard alarm for snoozers because a challenge alarm clock requires task completion instead of a tap. WakeLeap removes the easy dismissal path and replaces it with a WakeLeap mission that forces movement, focus, or both. WakeLeap also gives users control over snooze behavior, which is off by default and can be limited.
 
 | Feature | Standard Alarm Clock | WakeLeap Challenge Alarm Clock |
 |---|---|---|
 | Dismiss method | Tap or swipe | Complete a WakeLeap Mission |
 | Mission types | None | 5 WakeLeap mission types |
 | Movement required | No | Usually yes |
-| Snooze control | Often unlimited | Off by default, limits with Premium |
+| Snooze control | Often unlimited | Off by default, or your own limits |
 | Trigger accuracy | Varies by app/device | At the set time in WakeLeap |
 | Offline core alarm | Varies | Yes, WakeLeap core alarm works offline |
 
@@ -439,7 +439,7 @@ WakeLeap is free to use with five wake-up challenges, and an optional Premium su
 |---|---:|---|---|
 | WakeLeap Free | $0 | Basic alarms, limited mission access | New WakeLeap users |
 | WakeLeap Free | $0 | Full mission access | Testing WakeLeap challenges |
-| WakeLeap Free | $0 | 5 challenges, 7 sounds, no ads | Daily WakeLeap users |
+| WakeLeap Free | $0 | 5 challenges, 26 sounds, snooze, no ads | Daily WakeLeap users |
 
 If you are comparing in-bed puzzles to out-of-bed missions, read the WakeLeap [math alarm clock](/blog/math-alarm-clock) guide for a side-by-side look at cognitive alarms versus WakeLeap missions.
 
