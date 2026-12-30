@@ -28,7 +28,7 @@ export default function AboutPage() {
             your phone. The free version is a complete alarm clock, and Premium pays for the work.
           </p>
           <p>
-            WakeLeap is made by {DEVELOPER} It was called Wayk on Google Play until late 2026.
+            WakeLeap is made by {DEVELOPER}
           </p>
           <p>
             Questions, bugs or ideas? Write to{" "}

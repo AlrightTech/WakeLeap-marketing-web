@@ -94,7 +94,7 @@ export function softwareApplicationSchema() {
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     name: SITE_NAME,
-    alternateName: [APP_STORE_LISTING_NAME, PLAY_STORE_LISTING_NAME, "Wayk"],
+    alternateName: [APP_STORE_LISTING_NAME, PLAY_STORE_LISTING_NAME],
     applicationCategory: "UtilitiesApplication",
     operatingSystem: `${MIN_ANDROID}, ${MIN_IOS}`,
     offers: [

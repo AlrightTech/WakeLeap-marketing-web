@@ -6,7 +6,6 @@
 
 - App Store: WakeLeap Alarm Clock Missions, iOS 15 or later: https://apps.apple.com/us/app/wakeleap-alarm-clock-missions/id6817215800
 - Google Play: WakeLeap: Mission Alarm Clock, Android 8.0 or later: https://play.google.com/store/apps/details?id=com.alrighttech.wayk
-- Former name on Google Play: Wayk
 
 ## Pricing
 

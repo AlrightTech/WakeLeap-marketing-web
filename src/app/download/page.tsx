@@ -17,7 +17,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: "What is the app called in the stores?",
-    a: `It is "${APP_STORE_LISTING_NAME}" on the App Store and "${PLAY_STORE_LISTING_NAME}" on Google Play. It used to be called Wayk on Google Play.`,
+    a: `It is "${APP_STORE_LISTING_NAME}" on the App Store and "${PLAY_STORE_LISTING_NAME}" on Google Play.`,
   },
   {
     q: "Is it free to download?",
